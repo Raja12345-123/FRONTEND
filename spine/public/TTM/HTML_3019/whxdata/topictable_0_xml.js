@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"UTF-8\"?><ck><di ky=\"0\" rd=\"Technical_Training_Manual_3019/Technical_Training_Manual_3019.htm|Technical Training Manual_3019\" ct=\"    Technical Training Manual EATS Pro 3019 43.001. Product Familiarization 43.001.1 General Layout  ...\" bc=\"\"/></ck>";

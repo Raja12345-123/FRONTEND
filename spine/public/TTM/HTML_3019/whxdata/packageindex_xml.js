@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"utf-8\"?><cki><ck fm=\"%\" to=\"abov\"/><ck fm=\"acc\" to=\"coolant\"/><ck fm=\"cooler\" to=\"hfm\"/><ck fm=\"high\" to=\"off\"/><ck fm=\"oil\" to=\"sur\"/><ck fm=\"surfac\" to=\"•\"/></cki>";

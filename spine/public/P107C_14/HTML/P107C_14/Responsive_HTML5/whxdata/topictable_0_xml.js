@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"UTF-8\"?><ck><di ky=\"0\" rd=\"P107C-14/P107C-14.htm|P107C-14\" ct=\"    Diagnostic Manual TRANSMISSION 6000 Series_Pro 6048 P107C-14 Speed limiter / Range Inhibitor Val ...\" bc=\"\"/></ck>";

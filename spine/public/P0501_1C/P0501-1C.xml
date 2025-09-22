@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?Fm Condition InformationOnly Blue STRIKETHROUGH show AsIs?>
+<?Fm BoolCondExpr "Comment"OR"InformationOnly" State 0?>
+<Chapter ManualType="41" InfoType="Descriptive" Aggregate="36"
+    AggregateType="MDE8" Language="EN" Version="1.0"
+    Date="28-07-2025"><ChapterInfo><Title>Diagnostic Manual</Title></ChapterInfo>
+<Sect1><Title>EATS_BSVI_ACM</Title>
+<Model>3000 Series_Pro 3019</Model>
+<InformalTable><TGroup><TBody><TRow><TCell>P0501-1C</TCell><TCell>Vehicle
+speed sensor performance error</TCell><TCell>Vehicle speed sensor</TCell></TRow></TBody></TGroup></InformalTable>
+<Sect2 InfoType="General Information"><Title>Overview:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Error occurring 
+Condition</TCell><TCell>Effect on the vehicle</TCell><TCell>Probable
+causes</TCell></TRow></THead><TBody><TRow><TCell><Para>Error occurs
+if, </Para>
+<ItemizedList><ListItem><Para>The vehicle speed sensor circuit voltage
+out of range.</Para></ListItem></ItemizedList></TCell><TCell>
+<ItemizedList><ListItem><Para>Lamp status: MIL: ON.</Para></ListItem>
+<ListItem><Para>Poor pickup.</Para></ListItem></ItemizedList></TCell>
+<TCell><ItemizedList><ListItem><Para>VSS sensor Connector not connected
+properly.</Para></ListItem>
+<ListItem><Para>VSS Signal wire short to ground.</Para></ListItem>
+<ListItem><Para>Front harness faulty.</Para></ListItem>
+<ListItem><Para>VSS Sensor faulty.</Para></ListItem>
+<ListItem><Para>EMS faulty.</Para></ListItem></ItemizedList></TCell></TRow></TBody></TGroup></InformalTable></Sect2>
+<Sect2 InfoType="Descriptive"><Title> Component and Connector
+Information:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Component location</TCell>
+<TCell>Component view</TCell></TRow></THead><TBody><TRow><TCell>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430207.jpg"
+    entity="Graphic3" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="0" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell>
+<TCell><InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430208.jpg"
+    entity="Graphic4" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="0" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell></TRow>
+<TRow><TCell>It is located near gear transmission.</TCell><TCell>It
+is located near gear transmission.</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalTable><TGroup><THead><TRow><TCell>ECU K Connector</TCell>
+<TCell>Sensor Connector</TCell></TRow></THead><TBody><TRow><TCell>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430211.jpg"
+    entity="Graphic5" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell>
+<TCell><InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430212.jpg"
+    entity="Graphic6" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell></TRow></TBody></TGroup></InformalTable></Sect2>
+<Sect2 InfoType="Flowcharts"><Title>Troubleshooting Information:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>General Check Points</TCell></TRow></THead>
+<TBody><TRow><TCell>Check the DP sensor connectors are properly
+connected and locked into position.</TCell></TRow><TRow><TCell>Check
+proper EATS hose line connection properly fitted and not to be interchanged.</TCell></TRow>
+<TRow><TCell>Check for any physical damage, leakage or Crystallization
+on the DPF inlet and outlet surface.</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430209.svg"
+    entity="Graphic7" impsize="7.018in 8.815in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="aleft" cropped="1"
+    float="0" width="7.018in" height="8.815in" angle="0.000"
+    nsoffset="0.000in"/></InformalFigure>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430210.svg"
+    entity="Graphic8" impsize="7.047in 3.740in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="aleft" cropped="1"
+    float="0" width="7.047in" height="3.740in" angle="0.000"
+    nsoffset="0.000in"/></InformalFigure></Sect2>
+<Sect2 InfoType="Fault Isolation"><Title>Circuit Information:</Title>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430213.jpg"
+    entity="Graphic9" impsize="7.008in 4.134in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="aleft" cropped="1"
+    float="0" width="7.008in" height="4.134in" angle="0.000"
+    nsoffset="0.000in"/></InformalFigure>
+<InformalTable Tableinfo="41430213"><TGroup><THead><TRow><TCell>Sensor
+pin </TCell><TCell>ECU-K </TCell><TCell>Wiring color code</TCell>
+<TCell>Wiring function</TCell></TRow></THead><TBody><TRow><TCell>1</TCell>
+<TCell>K73</TCell><TCell>0.75 P/G</TCell><TCell>Supply</TCell></TRow>
+<TRow><TCell>2</TCell><TCell>K35</TCell><TCell>0.5 Br/G</TCell><TCell>Ground</TCell></TRow>
+<TRow><TCell>3</TCell><TCell>K34</TCell><TCell>0.5 O/R</TCell><TCell>Signal</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalTable Tableinfo="41430213"><TGroup><THead><TRow><TCell>Type
+of inspection</TCell><TCell>Pre-condition</TCell><TCell>From pin
+no </TCell><TCell>To pin no</TCell><TCell>Expected result</TCell></TRow></THead>
+<TBody><TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell>
+<TCell>1</TCell><TCell>K73</TCell><TCell>Beep from Multi meter</TCell></TRow>
+<TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>2</TCell>
+<TCell>K35</TCell><TCell>Beep from Multi meter</TCell></TRow><TRow>
+<TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>3</TCell>
+<TCell>K34</TCell><TCell>Beep from Multi meter</TCell></TRow><TRow>
+<TCell>Supply Voltage</TCell><TCell>Ignition On</TCell><TCell>1</TCell>
+<TCell> Ground</TCell><TCell>11.75 V – 12.75 V</TCell></TRow><TRow>
+<TCell>Signal voltage</TCell><TCell>Ignition On</TCell><TCell>2</TCell>
+<TCell>Ground</TCell><TCell>0.25V – 4.75 V</TCell></TRow><TRow><TCell>Resistance</TCell>
+<TCell>Ignition Off</TCell><TCell>2</TCell><TCell>3</TCell><TCell>10k
+ohms</TCell></TRow></TBody></TGroup></InformalTable></Sect2></Sect1></Chapter>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?Fm Condition InformationOnly Blue STRIKETHROUGH show AsIs?>
+<?Fm BoolCondExpr "Comment"OR"InformationOnly" State 0?>
+<Chapter ManualType="41" InfoType="Descriptive" Aggregate="36"
+    AggregateType="MDE8" Language="EN" Version="1.0"
+    Date="28-07-2025"><ChapterInfo><Title>Diagnostic Manual</Title></ChapterInfo>
+<Sect1><Title>EATS_BSVI_ACM</Title>
+<Model>3000 Series_Pro 3019</Model>
+<InformalTable><TGroup><TBody><TRow><TCell>P200C-85</TCell><TCell>DPF
+temp (T5) sensor signal plausibility error </TCell><TCell>T5 Sensor </TCell></TRow></TBody></TGroup></InformalTable>
+<Sect2 InfoType="General Information"><Title>Overview:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Error occurring 
+Condition</TCell><TCell>Effect on the vehicle</TCell><TCell>Probable
+causes</TCell></TRow></THead><TBody><TRow><TCell><Para>Error occurs
+if, </Para>
+<ItemizedList><ListItem><Para>The DPF temp (T5) sensor detected
+above 700 deg. C.</Para></ListItem></ItemizedList></TCell><TCell>
+<ItemizedList><ListItem><Para>Lamp status: MIL: ON.</Para></ListItem>
+<ListItem><Para>Reduced Engine Performance.</Para></ListItem>
+<ListItem><Para>Lower Fuel Efficiency.</Para></ListItem></ItemizedList></TCell>
+<TCell><ItemizedList><ListItem><Para>The signal wire is shorted.</Para></ListItem>
+<ListItem><Para>Wrongly fitted T5 sensor.</Para></ListItem>
+<ListItem><Para>T5 sensor is faulty.</Para></ListItem>
+<ListItem><Para>EATS harness faulty.</Para></ListItem></ItemizedList></TCell></TRow></TBody></TGroup></InformalTable></Sect2>
+<Sect2 InfoType="Descriptive"><Title>Component and Connector Information:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Component location</TCell>
+<TCell>Component view</TCell></TRow></THead><TBody><TRow><TCell>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430194.jpg"
+    entity="Graphic3" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="0" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell>
+<TCell><InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430195.jpg"
+    entity="Graphic4" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="0" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell></TRow>
+<TRow><TCell>Its located on muffler.</TCell><TCell>Its located on
+muffler.</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalTable><TGroup><THead><TRow><TCell>ECU K Connector</TCell>
+<TCell>Sensor Connector</TCell></TRow></THead><TBody><TRow><TCell>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430197.jpg"
+    entity="Graphic5" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell>
+<TCell><InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430198.jpg"
+    entity="Graphic6" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell></TRow></TBody></TGroup></InformalTable></Sect2>
+<Sect2 InfoType="Flowcharts"><Title>Troubleshooting Information:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>General Check Points</TCell></TRow></THead>
+<TBody><TRow><TCell>Check the T5 sensor connectors are properly
+connected and locked into position.</TCell></TRow><TRow><TCell>Check
+proper EATS hose line connection properly fitted and not to be interchanged.</TCell></TRow>
+<TRow><TCell>Check for any physical damage, leakage or Crystallization
+on the DPF inlet and outlet surface.</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430196.svg"
+    entity="Graphic7" impsize="7.018in 8.589in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="7.018in" height="8.589in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></Sect2>
+<Sect2 InfoType="Fault Isolation"><Title>Circuit Information:</Title>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430199.jpg"
+    entity="Graphic8" impsize="7.008in 4.134in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="7.008in" height="4.134in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<InformalTable Tableinfo="41430199"><TGroup><THead><TRow><TCell>From
+pin no</TCell><TCell>To pin no</TCell><TCell>Wiring color code</TCell>
+<TCell>Wiring function</TCell></TRow></THead><TBody><TRow><TCell>1</TCell>
+<TCell>ECU K:79</TCell><TCell>0.5 B/Y</TCell><TCell>Ground</TCell></TRow>
+<TRow><TCell>2</TCell><TCell>ECU K:64</TCell><TCell>0.5 W/O</TCell>
+<TCell>Supply</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalTable Tableinfo="41430199"><TGroup><THead><TRow><TCell>Type
+of inspection</TCell><TCell>Pre-condition</TCell><TCell>From pin
+no of 
+sensor</TCell><TCell>To pin no</TCell><TCell>Expected result</TCell></TRow></THead>
+<TBody><TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell>
+<TCell>1</TCell><TCell>ECU K:79</TCell><TCell>Beep from Multi meter</TCell></TRow>
+<TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>2</TCell>
+<TCell>ECU K:64</TCell><TCell>Beep from Multi meter</TCell></TRow>
+<TRow><TCell>Sensor voltage (Power circuit)</TCell><TCell>Ignition
+On</TCell><TCell>Pin 1</TCell><TCell>Vehicle ground</TCell><TCell>Ground</TCell></TRow>
+<TRow><TCell>Sensor voltage (Signal circuit)</TCell><TCell>Ignition
+On</TCell><TCell>Pin 2</TCell><TCell>Vehicle ground</TCell><TCell>0.25V
+to 4.75V</TCell></TRow><TRow><TCell>Resistance</TCell><TCell>Ignition
+Off</TCell><TCell>Pin 1</TCell><TCell>Pin 2</TCell><TCell>As per
+table</TCell></TRow></TBody></TGroup></InformalTable></Sect2></Sect1></Chapter>

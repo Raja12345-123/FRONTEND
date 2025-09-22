@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"UTF-8\"?><ck><di ky=\"0\" rd=\"Body_Building_6048/Body_Building_6048.htm|Body Building_6048\" ct=\"    Body Building Guidelines  6000 Series_Pro 6048 24.001. General Cautions First of all, Shut the i ...\" bc=\"\"/></ck>";

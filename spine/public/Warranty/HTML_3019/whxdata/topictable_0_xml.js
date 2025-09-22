@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"UTF-8\"?><ck><di ky=\"0\" rd=\"Warranty_Manual_3019/Warranty_Manual_3019.htm|Warranty Manual_3019\" ct=\"    Warranty Manual 3019 23.001. Warranty Policy EICHER TRUCKS  warrants each  EICHER  vehicle and i ...\" bc=\"\"/></ck>";

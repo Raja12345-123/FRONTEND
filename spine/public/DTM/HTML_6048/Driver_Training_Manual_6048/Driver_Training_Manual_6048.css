@@ -1,0 +1,3745 @@
+﻿p,div,span,table,object {
+                         clear:both;
+}
+img.imageSettings {
+                   border-left:!important;
+                   border-right:!important;
+                   border-top:!important;
+                   border-bottom:!important;
+                   max-width:100% !important;
+}
+object.imageSettings {
+                      border-left:!important;
+                      border-right:!important;
+                      border-top:!important;
+                      border-bottom:!important;
+}
+p.Manual_Discrip {
+                  margin-left:0.00pt;
+                  margin-right:0.00pt;
+                  margin-top:0.00pt;
+                  margin-bottom:0.00pt;
+                  text-align:left;
+                  text-indent:0.00pt;
+                  line-height:22.00pt;
+                  word-spacing:0.25em;
+                  hyphens:auto;
+                  direction:inherit;
+                  color:#ffffff;
+                  font-family:Calibri;
+                  font-size:18.00pt;
+                  font-weight:Bold;
+                  font-style:normal;
+                  background-color:transparent;
+                  text-decoration:none;
+                  letter-spacing:0.00em;
+                  font-stretch:normal;
+                  text-transform:none;
+                  font-kerning:normal;
+}
+p.OrderdList {
+              margin-left:19.84pt;
+              margin-right:0.00pt;
+              margin-top:12.00pt;
+              margin-bottom:12.00pt;
+              text-align:left;
+              text-indent:-19.84pt;
+              line-height:12.00pt;
+              word-spacing:0.25em;
+              hyphens:none;
+              direction:inherit;
+              color:#000000;
+              font-family:Calibri;
+              font-size:10.00pt;
+              font-weight:normal;
+              font-style:normal;
+              background-color:transparent;
+              text-decoration:none;
+              letter-spacing:0.00em;
+              font-stretch:normal;
+              text-transform:none;
+              font-kerning:normal;
+              counter-increment:M_1;
+}
+p.Numbered1 {
+             margin-left:18.00pt;
+             margin-right:0.00pt;
+             margin-top:0.00pt;
+             margin-bottom:0.00pt;
+             text-align:left;
+             text-indent:-18.00pt;
+             line-height:14.00pt;
+             word-spacing:0.25em;
+             hyphens:auto;
+             direction:inherit;
+             color:#000000;
+             font-family:Calibri;
+             font-size:12.00pt;
+             font-weight:normal;
+             font-style:normal;
+             background-color:transparent;
+             text-decoration:none;
+             letter-spacing:0.00em;
+             font-stretch:normal;
+             text-transform:none;
+             font-kerning:normal;
+             counter-reset:global_1 1 global_2;
+}
+p.Para_Danger {
+               margin-left:5.67pt;
+               margin-right:5.67pt;
+               margin-top:3.00pt;
+               margin-bottom:12.00pt;
+               text-align:left;
+               text-indent:0.00pt;
+               line-height:12.00pt;
+               word-spacing:0.25em;
+               hyphens:none;
+               direction:inherit;
+               color:#000000;
+               font-family:Calibri;
+               font-size:10.00pt;
+               font-weight:Bold;
+               font-style:normal;
+               background-color:transparent;
+               text-decoration:none;
+               letter-spacing:0.00em;
+               font-stretch:normal;
+               text-transform:none;
+               font-kerning:none;
+}
+p.Numbered {
+            margin-left:18.00pt;
+            margin-right:0.00pt;
+            margin-top:0.00pt;
+            margin-bottom:0.00pt;
+            text-align:left;
+            text-indent:-18.00pt;
+            line-height:14.00pt;
+            word-spacing:0.25em;
+            hyphens:auto;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:12.00pt;
+            font-weight:normal;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:none;
+            font-kerning:normal;
+            counter-reset:global_2;
+            counter-increment:global_1;
+}
+p.Para_Caution {
+                margin-left:0.00pt;
+                margin-right:0.00pt;
+                margin-top:3.00pt;
+                margin-bottom:13.00pt;
+                text-align:left;
+                text-indent:0.00pt;
+                line-height:13.00pt;
+                word-spacing:0.25em;
+                hyphens:none;
+                direction:inherit;
+                color:#000000;
+                font-family:Calibri;
+                font-size:11.00pt;
+                font-weight:Bold;
+                font-style:normal;
+                background-color:transparent;
+                text-decoration:none;
+                letter-spacing:0.00em;
+                font-stretch:normal;
+                text-transform:none;
+                font-kerning:none;
+}
+p.SectionTitle {
+                margin-left:0.00pt;
+                margin-right:0.00pt;
+                margin-top:21.00pt;
+                margin-bottom:7.00pt;
+                text-align:left;
+                text-indent:0.00pt;
+                line-height:17.00pt;
+                word-spacing:0.25em;
+                hyphens:none;
+                direction:inherit;
+                color:#000000;
+                font-family:Calibri;
+                font-size:14.00pt;
+                font-weight:Bold;
+                font-style:normal;
+                background-color:transparent;
+                text-decoration:none;
+                letter-spacing:0.00em;
+                font-stretch:normal;
+                text-transform:none;
+                font-kerning:normal;
+}
+p.Para_Note {
+             margin-left:0.00pt;
+             margin-right:0.00pt;
+             margin-top:0.00pt;
+             margin-bottom:0.00pt;
+             text-align:left;
+             text-indent:0.00pt;
+             line-height:13.00pt;
+             word-spacing:0.25em;
+             hyphens:none;
+             direction:inherit;
+             color:#000000;
+             font-family:Calibri;
+             font-size:10.00pt;
+             font-weight:Bold;
+             font-style:normal;
+             background-color:transparent;
+             text-decoration:none;
+             letter-spacing:0.00em;
+             font-stretch:normal;
+             text-transform:none;
+             font-kerning:none;
+}
+p.Title {
+         margin-left:0.00pt;
+         margin-right:0.00pt;
+         margin-top:24.00pt;
+         margin-bottom:12.00pt;
+         text-align:center;
+         text-indent:18.00pt;
+         line-height:24.00pt;
+         word-spacing:0.25em;
+         hyphens:none;
+         direction:inherit;
+         color:#000000;
+         font-family:Calibri;
+         font-size:18.00pt;
+         font-weight:Bold;
+         font-style:normal;
+         background-color:transparent;
+         text-decoration:none;
+         letter-spacing:0.00em;
+         font-stretch:normal;
+         text-transform:none;
+         font-kerning:normal;
+}
+p.Sect1Title {
+              margin-left:0.00pt;
+              margin-right:0.00pt;
+              margin-top:0.00pt;
+              margin-bottom:0.00pt;
+              text-align:left;
+              text-indent:0.00pt;
+              line-height:20.00pt;
+              word-spacing:0.25em;
+              hyphens:none;
+              direction:inherit;
+              color:#000000;
+              font-family:Calibri;
+              font-size:20.00pt;
+              font-weight:Bold;
+              font-style:normal;
+              background-color:transparent;
+              text-decoration:none;
+              letter-spacing:0.00em;
+              font-stretch:normal;
+              text-transform:none;
+              font-kerning:normal;
+}
+p.Sect5Title {
+              margin-left:0.00pt;
+              margin-right:0.00pt;
+              margin-top:6.00pt;
+              margin-bottom:0.00pt;
+              text-align:left;
+              text-indent:0.00pt;
+              line-height:12.00pt;
+              word-spacing:0.25em;
+              hyphens:none;
+              direction:inherit;
+              color:#000000;
+              font-family:Calibri;
+              font-size:10.00pt;
+              font-weight:Bold;
+              font-style:Italic;
+              background-color:transparent;
+              text-decoration:none;
+              letter-spacing:0.00em;
+              font-stretch:normal;
+              text-transform:none;
+              font-kerning:normal;
+              counter-reset:H_1 4;
+              counter-increment:H_2;
+}
+p.zCoverFooter {
+                margin-left:0.00pt;
+                margin-right:0.00pt;
+                margin-top:0.00pt;
+                margin-bottom:0.00pt;
+                text-align:left;
+                text-indent:0.00pt;
+                line-height:14.00pt;
+                word-spacing:0.25em;
+                hyphens:none;
+                direction:inherit;
+                color:#000000;
+                font-family:Calibri;
+                font-size:12.00pt;
+                font-weight:Bold;
+                font-style:normal;
+                background-color:transparent;
+                text-decoration:none;
+                letter-spacing:0.00em;
+                font-stretch:normal;
+                text-transform:none;
+                font-kerning:none;
+}
+p.Sect5TitleA {
+               margin-left:0.00pt;
+               margin-right:0.00pt;
+               margin-top:0.00pt;
+               margin-bottom:0.00pt;
+               text-align:justify;
+               text-indent:0.00pt;
+               line-height:14.00pt;
+               word-spacing:0.25em;
+               hyphens:none;
+               direction:inherit;
+               color:#000000;
+               font-family:Calibri;
+               font-size:12.00pt;
+               font-weight:normal;
+               font-style:normal;
+               background-color:transparent;
+               text-decoration:none;
+               letter-spacing:0.00em;
+               font-stretch:normal;
+               text-transform:none;
+               font-kerning:none;
+}
+p.NOTE {
+        margin-left:0.00pt;
+        margin-right:0.00pt;
+        margin-top:6.50pt;
+        margin-bottom:6.50pt;
+        text-align:left;
+        text-indent:0.00pt;
+        line-height:14.00pt;
+        word-spacing:0.25em;
+        hyphens:auto;
+        direction:inherit;
+        color:#000000;
+        font-family:Calibri;
+        font-size:11.00pt;
+        font-weight:Bold;
+        font-style:Italic;
+        background-color:transparent;
+        text-decoration:none;
+        letter-spacing:0.00em;
+        font-stretch:normal;
+        text-transform:none;
+        font-kerning:normal;
+}
+p.Tabletext {
+             margin-left:0.00pt;
+             margin-right:0.00pt;
+             margin-top:0.00pt;
+             margin-bottom:0.00pt;
+             text-align:left;
+             text-indent:0.00pt;
+             line-height:12.00pt;
+             word-spacing:0.25em;
+             hyphens:auto;
+             direction:inherit;
+             color:#000000;
+             font-family:Calibri;
+             font-size:10.00pt;
+             font-weight:normal;
+             font-style:normal;
+             background-color:transparent;
+             text-decoration:none;
+             letter-spacing:0.00em;
+             font-stretch:normal;
+             text-transform:none;
+             font-kerning:normal;
+}
+p.Body {
+        margin-left:0.00pt;
+        margin-right:0.00pt;
+        margin-top:0.00pt;
+        margin-bottom:0.00pt;
+        text-align:center;
+        text-indent:0.00pt;
+        line-height:17.00pt;
+        word-spacing:0.25em;
+        hyphens:auto;
+        direction:inherit;
+        color:#000000;
+        font-family:Calibri;
+        font-size:14.00pt;
+        font-weight:normal;
+        font-style:normal;
+        background-color:transparent;
+        text-decoration:none;
+        letter-spacing:0.00em;
+        font-stretch:normal;
+        text-transform:none;
+        font-kerning:normal;
+}
+p.Subtitle {
+            margin-left:0.00pt;
+            margin-right:0.00pt;
+            margin-top:36.00pt;
+            margin-bottom:0.00pt;
+            text-align:center;
+            text-indent:0.00pt;
+            line-height:14.00pt;
+            word-spacing:0.25em;
+            hyphens:none;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:12.00pt;
+            font-weight:Bold;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:none;
+            font-kerning:normal;
+}
+p.TableFootnote {
+                 margin-left:30.00pt;
+                 margin-right:18.00pt;
+                 margin-top:0.00pt;
+                 margin-bottom:0.00pt;
+                 text-align:left;
+                 text-indent:-12.00pt;
+                 line-height:12.00pt;
+                 word-spacing:0.25em;
+                 hyphens:none;
+                 direction:inherit;
+                 color:#000000;
+                 font-family:Calibri;
+                 font-size:10.00pt;
+                 font-weight:normal;
+                 font-style:normal;
+                 background-color:transparent;
+                 text-decoration:none;
+                 letter-spacing:0.00em;
+                 font-stretch:normal;
+                 text-transform:none;
+                 font-kerning:normal;
+}
+p.zRightPgFooter {
+                  margin-left:0.00pt;
+                  margin-right:0.00pt;
+                  margin-top:0.00pt;
+                  margin-bottom:0.00pt;
+                  text-align:left;
+                  text-indent:0.00pt;
+                  line-height:12.00pt;
+                  word-spacing:0.25em;
+                  hyphens:none;
+                  direction:inherit;
+                  color:#000000;
+                  font-family:Calibri;
+                  font-size:10.00pt;
+                  font-weight:normal;
+                  font-style:normal;
+                  background-color:transparent;
+                  text-decoration:none;
+                  letter-spacing:0.00em;
+                  font-stretch:normal;
+                  text-transform:none;
+                  font-kerning:none;
+}
+p.OrderedList_2_con {
+                     margin-left:14.17pt;
+                     margin-right:0.00pt;
+                     margin-top:12.00pt;
+                     margin-bottom:6.00pt;
+                     text-align:justify;
+                     text-indent:-14.17pt;
+                     line-height:13.00pt;
+                     word-spacing:0.25em;
+                     hyphens:none;
+                     direction:inherit;
+                     color:#000000;
+                     font-family:Calibri;
+                     font-size:11.00pt;
+                     font-weight:normal;
+                     font-style:normal;
+                     background-color:transparent;
+                     text-decoration:none;
+                     letter-spacing:0.00em;
+                     font-stretch:normal;
+                     text-transform:none;
+                     font-kerning:none;
+                     counter-increment:N_1;
+}
+p.ItemizedList {
+                margin-left:8.50pt;
+                margin-right:0.00pt;
+                margin-top:6.00pt;
+                margin-bottom:6.00pt;
+                text-align:justify;
+                text-indent:-8.50pt;
+                line-height:13.00pt;
+                word-spacing:0.25em;
+                hyphens:none;
+                direction:inherit;
+                color:#000000;
+                font-family:Calibri;
+                font-size:11.00pt;
+                font-weight:Bold;
+                font-style:normal;
+                background-color:transparent;
+                text-decoration:none;
+                letter-spacing:0.00em;
+                font-stretch:normal;
+                text-transform:none;
+                font-kerning:none;
+}
+p.Tab_head_Eicher {
+                   margin-left:0.00pt;
+                   margin-right:0.00pt;
+                   margin-top:0.00pt;
+                   margin-bottom:0.00pt;
+                   text-align:center;
+                   text-indent:0.00pt;
+                   line-height:11.00pt;
+                   word-spacing:0.25em;
+                   hyphens:auto;
+                   direction:inherit;
+                   color:#000000;
+                   font-family:Calibri;
+                   font-size:9.00pt;
+                   font-weight:Bold;
+                   font-style:normal;
+                   background-color:transparent;
+                   text-decoration:none;
+                   letter-spacing:0.00em;
+                   font-stretch:normal;
+                   text-transform:none;
+                   font-kerning:normal;
+}
+p.OrderedList_2 {
+                 margin-left:14.17pt;
+                 margin-right:0.00pt;
+                 margin-top:12.00pt;
+                 margin-bottom:6.00pt;
+                 text-align:justify;
+                 text-indent:-14.17pt;
+                 line-height:13.00pt;
+                 word-spacing:0.25em;
+                 hyphens:none;
+                 direction:inherit;
+                 color:#000000;
+                 font-family:Calibri;
+                 font-size:11.00pt;
+                 font-weight:normal;
+                 font-style:normal;
+                 background-color:transparent;
+                 text-decoration:none;
+                 letter-spacing:0.00em;
+                 font-stretch:normal;
+                 text-transform:none;
+                 font-kerning:none;
+                 counter-reset:N_1 1;
+}
+p._0 {
+      margin-left:0.00pt;
+      margin-right:0.00pt;
+      margin-top:0.00pt;
+      margin-bottom:0.00pt;
+      text-align:left;
+      text-indent:0.00pt;
+      line-height:3.00pt;
+      word-spacing:0.25em;
+      hyphens:auto;
+      direction:inherit;
+      color:#000000;
+      font-family:Calibri;
+      font-size:2.00pt;
+      font-weight:normal;
+      font-style:normal;
+      background-color:transparent;
+      text-decoration:none;
+      letter-spacing:0.00em;
+      font-stretch:normal;
+      text-transform:none;
+      font-kerning:normal;
+}
+p.Sect3Title {
+              margin-left:0.00pt;
+              margin-right:0.00pt;
+              margin-top:18.00pt;
+              margin-bottom:9.00pt;
+              text-align:left;
+              text-indent:0.00pt;
+              line-height:14.00pt;
+              word-spacing:0.25em;
+              hyphens:none;
+              direction:inherit;
+              color:#000000;
+              font-family:Calibri;
+              font-size:12.00pt;
+              font-weight:Bold;
+              font-style:normal;
+              background-color:transparent;
+              text-decoration:none;
+              letter-spacing:0.00em;
+              font-stretch:normal;
+              text-transform:none;
+              font-kerning:normal;
+              counter-increment:global_2;
+}
+p.TableTitle {
+              margin-left:0.00pt;
+              margin-right:0.00pt;
+              margin-top:15.00pt;
+              margin-bottom:0.00pt;
+              text-align:left;
+              text-indent:0.00pt;
+              line-height:13.00pt;
+              word-spacing:0.25em;
+              hyphens:none;
+              direction:inherit;
+              color:#000000;
+              font-family:Calibri;
+              font-size:11.00pt;
+              font-weight:Bold;
+              font-style:normal;
+              background-color:transparent;
+              text-decoration:none;
+              letter-spacing:0.00em;
+              font-stretch:normal;
+              text-transform:none;
+              font-kerning:normal;
+}
+p.BookTitle {
+             margin-left:0.00pt;
+             margin-right:0.00pt;
+             margin-top:0.00pt;
+             margin-bottom:0.00pt;
+             text-align:center;
+             text-indent:0.00pt;
+             line-height:43.00pt;
+             word-spacing:0.25em;
+             hyphens:auto;
+             direction:inherit;
+             color:#000000;
+             font-family:Calibri;
+             font-size:36.00pt;
+             font-weight:Bold;
+             font-style:normal;
+             background-color:transparent;
+             text-decoration:none;
+             letter-spacing:0.00em;
+             font-stretch:normal;
+             text-transform:none;
+             font-kerning:normal;
+}
+p.Caption1 {
+            margin-left:0.00pt;
+            margin-right:0.00pt;
+            margin-top:13.00pt;
+            margin-bottom:21.00pt;
+            text-align:center;
+            text-indent:0.00pt;
+            line-height:0.00pt;
+            word-spacing:0.25em;
+            hyphens:none;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:11.00pt;
+            font-weight:Bold;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:none;
+            font-kerning:normal;
+            counter-increment:F_1;
+}
+p.Callout {
+           margin-left:11.06pt;
+           margin-right:0.00pt;
+           margin-top:0.00pt;
+           margin-bottom:10.00pt;
+           text-align:left;
+           text-indent:-11.06pt;
+           line-height:12.00pt;
+           word-spacing:0.25em;
+           hyphens:none;
+           direction:inherit;
+           color:#000000;
+           font-family:Calibri;
+           font-size:10.00pt;
+           font-weight:normal;
+           font-style:normal;
+           background-color:transparent;
+           text-decoration:none;
+           letter-spacing:0.00em;
+           font-stretch:normal;
+           text-transform:none;
+           font-kerning:normal;
+}
+p.Body_text_2 {
+               margin-left:0.00pt;
+               margin-right:0.00pt;
+               margin-top:6.50pt;
+               margin-bottom:6.50pt;
+               text-align:left;
+               text-indent:0.00pt;
+               line-height:14.00pt;
+               word-spacing:0.25em;
+               hyphens:auto;
+               direction:inherit;
+               color:#000000;
+               font-family:Calibri;
+               font-size:11.00pt;
+               font-weight:normal;
+               font-style:normal;
+               background-color:transparent;
+               text-decoration:none;
+               letter-spacing:0.00em;
+               font-stretch:normal;
+               text-transform:none;
+               font-kerning:normal;
+}
+p.AccroPara {
+             margin-left:14.17pt;
+             margin-right:14.17pt;
+             margin-top:0.00pt;
+             margin-bottom:12.00pt;
+             text-align:left;
+             text-indent:0.00pt;
+             line-height:12.00pt;
+             word-spacing:0.25em;
+             hyphens:none;
+             direction:inherit;
+             color:#000000;
+             font-family:Calibri;
+             font-size:10.00pt;
+             font-weight:normal;
+             font-style:normal;
+             background-color:transparent;
+             text-decoration:none;
+             letter-spacing:0.00em;
+             font-stretch:normal;
+             text-transform:none;
+             font-kerning:normal;
+             counter-reset:global_2;
+}
+p.List_Paragraph {
+                  margin-left:0.00pt;
+                  margin-right:0.00pt;
+                  margin-top:0.00pt;
+                  margin-bottom:10.00pt;
+                  text-align:left;
+                  text-indent:0.00pt;
+                  line-height:14.00pt;
+                  word-spacing:0.25em;
+                  hyphens:none;
+                  direction:ltr;
+                  color:#000000;
+                  font-family:Calibri;
+                  font-size:11.00pt;
+                  font-weight:normal;
+                  font-style:normal;
+                  background-color:transparent;
+                  text-decoration:none;
+                  letter-spacing:0.00em;
+                  font-stretch:normal;
+                  text-transform:none;
+                  font-kerning:none;
+}
+p.Bulleted {
+            margin-left:18.00pt;
+            margin-right:0.00pt;
+            margin-top:0.00pt;
+            margin-bottom:0.00pt;
+            text-align:left;
+            text-indent:-18.00pt;
+            line-height:14.00pt;
+            word-spacing:0.25em;
+            hyphens:auto;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:12.00pt;
+            font-weight:normal;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:none;
+            font-kerning:normal;
+}
+p.Caption_1 {
+             margin-left:0.00pt;
+             margin-right:4.25pt;
+             margin-top:1.00pt;
+             margin-bottom:8.00pt;
+             text-align:right;
+             text-indent:0.00pt;
+             line-height:14.00pt;
+             word-spacing:0.25em;
+             hyphens:none;
+             direction:inherit;
+             color:#000000;
+             font-family:Calibri;
+             font-size:8.00pt;
+             font-weight:normal;
+             font-style:Italic;
+             background-color:transparent;
+             text-decoration:none;
+             letter-spacing:0.00em;
+             font-stretch:normal;
+             text-transform:none;
+             font-kerning:normal;
+             counter-increment:F_1;
+}
+p.OrderedList_1_con {
+                     margin-left:14.17pt;
+                     margin-right:0.00pt;
+                     margin-top:6.00pt;
+                     margin-bottom:6.00pt;
+                     text-align:justify;
+                     text-indent:-14.17pt;
+                     line-height:13.00pt;
+                     word-spacing:0.25em;
+                     hyphens:none;
+                     direction:inherit;
+                     color:#000000;
+                     font-family:Calibri;
+                     font-size:11.00pt;
+                     font-weight:normal;
+                     font-style:normal;
+                     background-color:transparent;
+                     text-decoration:none;
+                     letter-spacing:0.00em;
+                     font-stretch:normal;
+                     text-transform:none;
+                     font-kerning:none;
+                     counter-increment:N_1;
+}
+p.OrderedList {
+               margin-left:14.17pt;
+               margin-right:0.00pt;
+               margin-top:12.00pt;
+               margin-bottom:6.00pt;
+               text-align:justify;
+               text-indent:-14.17pt;
+               line-height:13.00pt;
+               word-spacing:0.25em;
+               hyphens:none;
+               direction:inherit;
+               color:#000000;
+               font-family:Calibri;
+               font-size:11.00pt;
+               font-weight:normal;
+               font-style:normal;
+               background-color:transparent;
+               text-decoration:none;
+               letter-spacing:0.00em;
+               font-stretch:normal;
+               text-transform:none;
+               font-kerning:none;
+               counter-increment:N_1;
+}
+p.CellBody {
+            margin-left:0.00pt;
+            margin-right:0.00pt;
+            margin-top:0.00pt;
+            margin-bottom:0.00pt;
+            text-align:center;
+            text-indent:0.00pt;
+            line-height:11.00pt;
+            word-spacing:0.25em;
+            hyphens:auto;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:9.00pt;
+            font-weight:normal;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:none;
+            font-kerning:normal;
+}
+p.Sect2Title {
+              margin-left:0.00pt;
+              margin-right:0.00pt;
+              margin-top:19.00pt;
+              margin-bottom:0.00pt;
+              text-align:left;
+              text-indent:0.00pt;
+              line-height:5.00pt;
+              word-spacing:0.25em;
+              hyphens:none;
+              direction:inherit;
+              color:#000000;
+              font-family:Calibri;
+              font-size:14.00pt;
+              font-weight:Bold;
+              font-style:normal;
+              background-color:transparent;
+              text-decoration:none;
+              letter-spacing:0.00em;
+              font-stretch:normal;
+              text-transform:none;
+              font-kerning:normal;
+              counter-reset:global_2;
+              counter-increment:global_1;
+}
+p.Tab_head {
+            margin-left:0.00pt;
+            margin-right:0.00pt;
+            margin-top:0.00pt;
+            margin-bottom:0.00pt;
+            text-align:center;
+            text-indent:0.00pt;
+            line-height:11.00pt;
+            word-spacing:0.25em;
+            hyphens:auto;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:9.00pt;
+            font-weight:Bold;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:none;
+            font-kerning:normal;
+}
+p.ItemizedList_1 {
+                  margin-left:14.17pt;
+                  margin-right:0.00pt;
+                  margin-top:5.00pt;
+                  margin-bottom:0.00pt;
+                  text-align:justify;
+                  text-indent:-11.34pt;
+                  line-height:10.00pt;
+                  word-spacing:0.25em;
+                  hyphens:none;
+                  direction:inherit;
+                  color:#000000;
+                  font-family:Calibri;
+                  font-size:10.00pt;
+                  font-weight:normal;
+                  font-style:normal;
+                  background-color:transparent;
+                  text-decoration:none;
+                  letter-spacing:0.00em;
+                  font-stretch:normal;
+                  text-transform:none;
+                  font-kerning:none;
+}
+p.Caption {
+           margin-left:0.00pt;
+           margin-right:0.00pt;
+           margin-top:1.00pt;
+           margin-bottom:7.00pt;
+           text-align:right;
+           text-indent:0.00pt;
+           line-height:12.00pt;
+           word-spacing:0.25em;
+           hyphens:none;
+           direction:inherit;
+           color:#000000;
+           font-family:Calibri;
+           font-size:8.00pt;
+           font-weight:normal;
+           font-style:Italic;
+           background-color:transparent;
+           text-decoration:none;
+           letter-spacing:0.00em;
+           font-stretch:normal;
+           text-transform:none;
+           font-kerning:normal;
+           counter-increment:F_1;
+}
+p.Para {
+        margin-left:0.00pt;
+        margin-right:0.00pt;
+        margin-top:6.00pt;
+        margin-bottom:6.00pt;
+        text-align:justify;
+        text-indent:0.00pt;
+        line-height:13.00pt;
+        word-spacing:0.25em;
+        hyphens:none;
+        direction:inherit;
+        color:#000000;
+        font-family:Calibri;
+        font-size:11.00pt;
+        font-weight:normal;
+        font-style:normal;
+        background-color:transparent;
+        text-decoration:none;
+        letter-spacing:0.00em;
+        font-stretch:normal;
+        text-transform:none;
+        font-kerning:none;
+}
+p.OrderedList_1 {
+                 margin-left:14.17pt;
+                 margin-right:0.00pt;
+                 margin-top:12.00pt;
+                 margin-bottom:6.00pt;
+                 text-align:justify;
+                 text-indent:-14.17pt;
+                 line-height:13.00pt;
+                 word-spacing:0.25em;
+                 hyphens:none;
+                 direction:inherit;
+                 color:#000000;
+                 font-family:Calibri;
+                 font-size:11.00pt;
+                 font-weight:normal;
+                 font-style:normal;
+                 background-color:transparent;
+                 text-decoration:none;
+                 letter-spacing:0.00em;
+                 font-stretch:normal;
+                 text-transform:none;
+                 font-kerning:none;
+}
+p.Para_Notice {
+               margin-left:5.67pt;
+               margin-right:5.67pt;
+               margin-top:0.00pt;
+               margin-bottom:0.00pt;
+               text-align:left;
+               text-indent:0.00pt;
+               line-height:12.00pt;
+               word-spacing:0.25em;
+               hyphens:none;
+               direction:inherit;
+               color:#000000;
+               font-family:Calibri;
+               font-size:10.00pt;
+               font-weight:Bold;
+               font-style:normal;
+               background-color:transparent;
+               text-decoration:none;
+               letter-spacing:0.00em;
+               font-stretch:normal;
+               text-transform:none;
+               font-kerning:none;
+}
+p.Para_Important {
+                  margin-left:57.60pt;
+                  margin-right:0.00pt;
+                  margin-top:0.00pt;
+                  margin-bottom:0.00pt;
+                  text-align:left;
+                  text-indent:-57.60pt;
+                  line-height:13.00pt;
+                  word-spacing:0.25em;
+                  hyphens:auto;
+                  direction:inherit;
+                  color:#000000;
+                  font-family:Calibri;
+                  font-size:11.00pt;
+                  font-weight:normal;
+                  font-style:normal;
+                  background-color:transparent;
+                  text-decoration:none;
+                  letter-spacing:0.00em;
+                  font-stretch:normal;
+                  text-transform:none;
+                  font-kerning:none;
+}
+p.Para_note_New {
+                 margin-left:34.89pt;
+                 margin-right:0.00pt;
+                 margin-top:0.00pt;
+                 margin-bottom:13.00pt;
+                 text-align:left;
+                 text-indent:-34.89pt;
+                 line-height:13.00pt;
+                 word-spacing:0.25em;
+                 hyphens:none;
+                 direction:inherit;
+                 color:#000000;
+                 font-family:Calibri;
+                 font-size:11.00pt;
+                 font-weight:normal;
+                 font-style:normal;
+                 background-color:transparent;
+                 text-decoration:none;
+                 letter-spacing:0.00em;
+                 font-stretch:normal;
+                 text-transform:none;
+                 font-kerning:none;
+}
+p.Para_Warning {
+                margin-left:0.00pt;
+                margin-right:0.00pt;
+                margin-top:3.00pt;
+                margin-bottom:13.00pt;
+                text-align:left;
+                text-indent:0.00pt;
+                line-height:13.00pt;
+                word-spacing:0.25em;
+                hyphens:none;
+                direction:inherit;
+                color:#000000;
+                font-family:Calibri;
+                font-size:11.00pt;
+                font-weight:Bold;
+                font-style:normal;
+                background-color:transparent;
+                text-decoration:none;
+                letter-spacing:0.00em;
+                font-stretch:normal;
+                text-transform:none;
+                font-kerning:none;
+}
+p.Sect2 {
+         margin-left:30.75pt;
+         margin-right:0.00pt;
+         margin-top:14.00pt;
+         margin-bottom:14.00pt;
+         text-align:left;
+         text-indent:-30.75pt;
+         line-height:14.00pt;
+         word-spacing:0.25em;
+         hyphens:none;
+         direction:inherit;
+         color:#000000;
+         font-family:Calibri;
+         font-size:14.00pt;
+         font-weight:Bold;
+         font-style:normal;
+         background-color:transparent;
+         text-decoration:none;
+         letter-spacing:0.00em;
+         font-stretch:normal;
+         text-transform:none;
+         font-kerning:normal;
+}
+p.Mapping_Table_Cell {
+                      margin-left:0.00pt;
+                      margin-right:0.00pt;
+                      margin-top:2.00pt;
+                      margin-bottom:2.00pt;
+                      text-align:left;
+                      text-indent:0.00pt;
+                      line-height:14.00pt;
+                      word-spacing:0.25em;
+                      hyphens:auto;
+                      direction:inherit;
+                      color:#000000;
+                      font-family:"Times New Roman";
+                      font-size:12.00pt;
+                      font-weight:normal;
+                      font-style:normal;
+                      background-color:transparent;
+                      text-decoration:none;
+                      letter-spacing:0.00em;
+                      font-stretch:normal;
+                      text-transform:none;
+                      font-kerning:none;
+}
+p.Para_nt {
+           margin-left:35.72pt;
+           margin-right:0.00pt;
+           margin-top:0.00pt;
+           margin-bottom:8.00pt;
+           text-align:left;
+           text-indent:-35.72pt;
+           line-height:13.00pt;
+           word-spacing:0.25em;
+           hyphens:none;
+           direction:inherit;
+           color:#000000;
+           font-family:Calibri;
+           font-size:11.00pt;
+           font-weight:normal;
+           font-style:normal;
+           background-color:transparent;
+           text-decoration:none;
+           letter-spacing:0.00em;
+           font-stretch:normal;
+           text-transform:none;
+           font-kerning:none;
+}
+p.Sect2TitleA {
+               margin-left:0.00pt;
+               margin-right:0.00pt;
+               margin-top:0.00pt;
+               margin-bottom:0.00pt;
+               text-align:justify;
+               text-indent:0.00pt;
+               line-height:14.00pt;
+               word-spacing:0.25em;
+               hyphens:none;
+               direction:inherit;
+               color:#000000;
+               font-family:Calibri;
+               font-size:12.00pt;
+               font-weight:normal;
+               font-style:normal;
+               background-color:transparent;
+               text-decoration:none;
+               letter-spacing:0.00em;
+               font-stretch:normal;
+               text-transform:none;
+               font-kerning:none;
+}
+p.sect31 {
+          margin-left:0.00pt;
+          margin-right:0.00pt;
+          margin-top:0.00pt;
+          margin-bottom:8.00pt;
+          text-align:left;
+          text-indent:0.00pt;
+          line-height:13.00pt;
+          word-spacing:0.25em;
+          hyphens:none;
+          direction:inherit;
+          color:#000000;
+          font-family:Calibri;
+          font-size:11.00pt;
+          font-weight:normal;
+          font-style:normal;
+          background-color:transparent;
+          text-decoration:none;
+          letter-spacing:0.00em;
+          font-stretch:normal;
+          text-transform:none;
+          font-kerning:none;
+}
+p.Sect3TitleA {
+               margin-left:0.00pt;
+               margin-right:0.00pt;
+               margin-top:0.00pt;
+               margin-bottom:0.00pt;
+               text-align:justify;
+               text-indent:0.00pt;
+               line-height:14.00pt;
+               word-spacing:0.25em;
+               hyphens:none;
+               direction:inherit;
+               color:#000000;
+               font-family:Calibri;
+               font-size:12.00pt;
+               font-weight:normal;
+               font-style:normal;
+               background-color:transparent;
+               text-decoration:none;
+               letter-spacing:0.00em;
+               font-stretch:normal;
+               text-transform:none;
+               font-kerning:none;
+}
+p.Sect4Title {
+              margin-left:0.00pt;
+              margin-right:0.00pt;
+              margin-top:0.00pt;
+              margin-bottom:10.00pt;
+              text-align:left;
+              text-indent:0.00pt;
+              line-height:14.00pt;
+              word-spacing:0.25em;
+              hyphens:none;
+              direction:inherit;
+              color:#000000;
+              font-family:Calibri;
+              font-size:12.00pt;
+              font-weight:Bold;
+              font-style:normal;
+              background-color:transparent;
+              text-decoration:none;
+              letter-spacing:0.00em;
+              font-stretch:normal;
+              text-transform:none;
+              font-kerning:normal;
+}
+p.Sect4TitleA {
+               margin-left:0.00pt;
+               margin-right:0.00pt;
+               margin-top:0.00pt;
+               margin-bottom:0.00pt;
+               text-align:justify;
+               text-indent:0.00pt;
+               line-height:14.00pt;
+               word-spacing:0.25em;
+               hyphens:none;
+               direction:inherit;
+               color:#000000;
+               font-family:Calibri;
+               font-size:12.00pt;
+               font-weight:normal;
+               font-style:normal;
+               background-color:transparent;
+               text-decoration:none;
+               letter-spacing:0.00em;
+               font-stretch:normal;
+               text-transform:none;
+               font-kerning:none;
+}
+p.Mapping_Table_Title {
+                       margin-left:0.00pt;
+                       margin-right:0.00pt;
+                       margin-top:2.00pt;
+                       margin-bottom:2.00pt;
+                       text-align:left;
+                       text-indent:0.00pt;
+                       line-height:16.00pt;
+                       word-spacing:0.25em;
+                       hyphens:auto;
+                       direction:inherit;
+                       color:#000000;
+                       font-family:"Times New Roman";
+                       font-size:14.00pt;
+                       font-weight:normal;
+                       font-style:normal;
+                       background-color:transparent;
+                       text-decoration:none;
+                       letter-spacing:0.00em;
+                       font-stretch:normal;
+                       text-transform:none;
+                       font-kerning:none;
+}
+p.Sect1TitleA {
+               margin-left:0.00pt;
+               margin-right:0.00pt;
+               margin-top:0.00pt;
+               margin-bottom:0.00pt;
+               text-align:justify;
+               text-indent:0.00pt;
+               line-height:14.00pt;
+               word-spacing:0.25em;
+               hyphens:none;
+               direction:inherit;
+               color:#000000;
+               font-family:Calibri;
+               font-size:12.00pt;
+               font-weight:normal;
+               font-style:normal;
+               background-color:transparent;
+               text-decoration:none;
+               letter-spacing:0.00em;
+               font-stretch:normal;
+               text-transform:none;
+               font-kerning:none;
+}
+p.Indented {
+            margin-left:18.00pt;
+            margin-right:0.00pt;
+            margin-top:0.00pt;
+            margin-bottom:0.00pt;
+            text-align:left;
+            text-indent:0.00pt;
+            line-height:14.00pt;
+            word-spacing:0.25em;
+            hyphens:none;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:12.00pt;
+            font-weight:normal;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:none;
+            font-kerning:normal;
+}
+p.Heading1 {
+            margin-left:0.00pt;
+            margin-right:0.00pt;
+            margin-top:13.00pt;
+            margin-bottom:4.00pt;
+            text-align:left;
+            text-indent:0.00pt;
+            line-height:14.00pt;
+            word-spacing:0.25em;
+            hyphens:none;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:13.00pt;
+            font-weight:Bold;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:none;
+            font-kerning:normal;
+}
+p.InfoTitle {
+             margin-left:0.00pt;
+             margin-right:0.00pt;
+             margin-top:12.00pt;
+             margin-bottom:14.00pt;
+             text-align:center;
+             text-indent:0.00pt;
+             line-height:14.00pt;
+             word-spacing:0.25em;
+             hyphens:none;
+             direction:inherit;
+             color:#000000;
+             font-family:Calibri;
+             font-size:12.00pt;
+             font-weight:normal;
+             font-style:Italic;
+             background-color:transparent;
+             text-decoration:none;
+             letter-spacing:0.00em;
+             font-stretch:normal;
+             text-transform:none;
+             font-kerning:normal;
+}
+p.Heading2 {
+            margin-left:0.00pt;
+            margin-right:0.00pt;
+            margin-top:12.00pt;
+            margin-bottom:3.00pt;
+            text-align:left;
+            text-indent:0.00pt;
+            line-height:14.00pt;
+            word-spacing:0.25em;
+            hyphens:none;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:12.00pt;
+            font-weight:normal;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:none;
+            font-kerning:normal;
+}
+p.Heading {
+           margin-left:0.00pt;
+           margin-right:0.00pt;
+           margin-top:13.00pt;
+           margin-bottom:4.00pt;
+           text-align:left;
+           text-indent:0.00pt;
+           line-height:14.00pt;
+           word-spacing:0.25em;
+           hyphens:none;
+           direction:inherit;
+           color:#000000;
+           font-family:Calibri;
+           font-size:13.00pt;
+           font-weight:Bold;
+           font-style:normal;
+           background-color:transparent;
+           text-decoration:none;
+           letter-spacing:0.00em;
+           font-stretch:normal;
+           text-transform:none;
+           font-kerning:normal;
+}
+p.HeadingRunIn {
+                margin-left:0.00pt;
+                margin-right:0.00pt;
+                margin-top:6.00pt;
+                margin-bottom:0.00pt;
+                text-align:left;
+                text-indent:0.00pt;
+                line-height:14.00pt;
+                word-spacing:0.25em;
+                hyphens:none;
+                direction:inherit;
+                color:#000000;
+                font-family:Calibri;
+                font-size:12.00pt;
+                font-weight:Bold;
+                font-style:normal;
+                background-color:transparent;
+                text-decoration:none;
+                letter-spacing:0.00em;
+                font-stretch:normal;
+                text-transform:none;
+                font-kerning:normal;
+}
+p.Chapter_ {
+            margin-left:0.00pt;
+            margin-right:0.00pt;
+            margin-top:0.00pt;
+            margin-bottom:0.00pt;
+            text-align:left;
+            text-indent:0.00pt;
+            line-height:14.00pt;
+            word-spacing:0.25em;
+            hyphens:auto;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:12.00pt;
+            font-weight:normal;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:none;
+            font-kerning:normal;
+}
+p.CellBody1 {
+             margin-left:0.00pt;
+             margin-right:0.00pt;
+             margin-top:0.00pt;
+             margin-bottom:0.00pt;
+             text-align:center;
+             text-indent:0.00pt;
+             line-height:13.00pt;
+             word-spacing:0.25em;
+             hyphens:auto;
+             direction:inherit;
+             color:#000000;
+             font-family:Calibri;
+             font-size:11.00pt;
+             font-weight:normal;
+             font-style:normal;
+             background-color:transparent;
+             text-decoration:none;
+             letter-spacing:0.00em;
+             font-stretch:normal;
+             text-transform:none;
+             font-kerning:normal;
+}
+p.Chapter_Head {
+                margin-left:0.00pt;
+                margin-right:0.00pt;
+                margin-top:0.00pt;
+                margin-bottom:0.00pt;
+                text-align:center;
+                text-indent:0.00pt;
+                line-height:30.00pt;
+                word-spacing:0.25em;
+                hyphens:auto;
+                direction:inherit;
+                color:#005495;
+                font-family:Calibri;
+                font-size:25.00pt;
+                font-weight:Bold;
+                font-style:normal;
+                background-color:transparent;
+                text-decoration:none;
+                letter-spacing:0.00em;
+                font-stretch:normal;
+                text-transform:none;
+                font-kerning:normal;
+}
+p.ChapterTitle {
+                margin-left:0.00pt;
+                margin-right:0.00pt;
+                margin-top:58.00pt;
+                margin-bottom:0.00pt;
+                text-align:center;
+                text-indent:0.00pt;
+                line-height:29.00pt;
+                word-spacing:0.25em;
+                hyphens:none;
+                direction:inherit;
+                color:#000000;
+                font-family:Calibri;
+                font-size:24.00pt;
+                font-weight:Bold;
+                font-style:normal;
+                background-color:transparent;
+                text-decoration:none;
+                letter-spacing:0.00em;
+                font-stretch:normal;
+                text-transform:none;
+                font-kerning:normal;
+}
+p.CellHeading {
+               margin-left:0.00pt;
+               margin-right:0.00pt;
+               margin-top:0.00pt;
+               margin-bottom:0.00pt;
+               text-align:center;
+               text-indent:0.00pt;
+               line-height:14.00pt;
+               word-spacing:0.25em;
+               hyphens:none;
+               direction:inherit;
+               color:#000000;
+               font-family:Calibri;
+               font-size:12.00pt;
+               font-weight:normal;
+               font-style:normal;
+               background-color:transparent;
+               text-decoration:none;
+               letter-spacing:0.00em;
+               font-stretch:normal;
+               text-transform:none;
+               font-kerning:normal;
+}
+p.Date {
+        margin-left:0.00pt;
+        margin-right:0.00pt;
+        margin-top:0.00pt;
+        margin-bottom:0.00pt;
+        text-align:justify;
+        text-indent:0.00pt;
+        line-height:19.00pt;
+        word-spacing:0.25em;
+        hyphens:auto;
+        direction:inherit;
+        color:#ffffff;
+        font-family:Calibri;
+        font-size:16.00pt;
+        font-weight:Bold;
+        font-style:normal;
+        background-color:transparent;
+        text-decoration:none;
+        letter-spacing:0.00em;
+        font-stretch:normal;
+        text-transform:none;
+        font-kerning:normal;
+}
+p.FigureTitle {
+               margin-left:0.00pt;
+               margin-right:0.00pt;
+               margin-top:26.00pt;
+               margin-bottom:6.50pt;
+               text-align:center;
+               text-indent:0.00pt;
+               line-height:13.00pt;
+               word-spacing:0.25em;
+               hyphens:none;
+               direction:inherit;
+               color:#000000;
+               font-family:Calibri;
+               font-size:11.00pt;
+               font-weight:Bold;
+               font-style:normal;
+               background-color:transparent;
+               text-decoration:none;
+               letter-spacing:0.00em;
+               font-stretch:normal;
+               text-transform:none;
+               font-kerning:none;
+               counter-reset:global_2;
+               counter-increment:global_1;
+}
+p.Header_1 {
+            margin-left:0.00pt;
+            margin-right:0.00pt;
+            margin-top:0.00pt;
+            margin-bottom:0.00pt;
+            text-align:left;
+            text-indent:0.00pt;
+            line-height:17.00pt;
+            word-spacing:0.25em;
+            hyphens:auto;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:14.00pt;
+            font-weight:Bold;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:uppercase;
+            font-kerning:normal;
+}
+p.Header_2 {
+            margin-left:0.00pt;
+            margin-right:0.00pt;
+            margin-top:0.00pt;
+            margin-bottom:0.00pt;
+            text-align:right;
+            text-indent:0.00pt;
+            line-height:17.00pt;
+            word-spacing:0.25em;
+            hyphens:auto;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:14.00pt;
+            font-weight:Bold;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:uppercase;
+            font-kerning:normal;
+}
+p.Footer {
+          margin-left:0.00pt;
+          margin-right:0.00pt;
+          margin-top:0.00pt;
+          margin-bottom:0.00pt;
+          text-align:left;
+          text-indent:0.00pt;
+          line-height:14.00pt;
+          word-spacing:0.25em;
+          hyphens:none;
+          direction:inherit;
+          color:#000000;
+          font-family:Calibri;
+          font-size:12.00pt;
+          font-weight:Bold;
+          font-style:normal;
+          background-color:transparent;
+          text-decoration:none;
+          letter-spacing:0.00em;
+          font-stretch:normal;
+          text-transform:none;
+          font-kerning:normal;
+}
+p.Footnote {
+            margin-left:30.00pt;
+            margin-right:18.00pt;
+            margin-top:0.00pt;
+            margin-bottom:0.00pt;
+            text-align:left;
+            text-indent:-12.00pt;
+            line-height:12.00pt;
+            word-spacing:0.25em;
+            hyphens:none;
+            direction:inherit;
+            color:#000000;
+            font-family:Calibri;
+            font-size:10.00pt;
+            font-weight:normal;
+            font-style:normal;
+            background-color:transparent;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:none;
+            font-kerning:normal;
+}
+p.Header {
+          margin-left:0.00pt;
+          margin-right:0.00pt;
+          margin-top:0.00pt;
+          margin-bottom:0.00pt;
+          text-align:left;
+          text-indent:0.00pt;
+          line-height:12.00pt;
+          word-spacing:0.25em;
+          hyphens:none;
+          direction:inherit;
+          color:#000000;
+          font-family:Calibri;
+          font-size:10.00pt;
+          font-weight:normal;
+          font-style:normal;
+          background-color:transparent;
+          text-decoration:none;
+          letter-spacing:0.00em;
+          font-stretch:normal;
+          text-transform:none;
+          font-kerning:normal;
+}
+span.Bold {
+           font-weight:Bold;
+}
+span.Caption {
+              font-style:normal;
+              color:#000000;
+              font-family:Calibri;
+              font-size:10.00pt;
+              font-weight:Bold;
+              text-decoration:none;
+              letter-spacing:0.00em;
+              font-stretch:normal;
+              text-transform:none;
+              font-kerning:normal;
+}
+span.ELink {
+            font-style:normal;
+            color:#2c3dbe;
+            font-family:Calibri;
+            font-size:11.00pt;
+            font-weight:normal;
+            text-decoration:none;
+            letter-spacing:0.00em;
+            font-stretch:normal;
+            text-transform:none;
+            font-kerning:none;
+}
+span.Emphasis {
+               font-style:Italic;
+               text-decoration:none;
+}
+span.EnigmaLink {
+                 font-style:normal;
+                 color:#2c3dbe;
+                 font-family:Calibri;
+                 font-size:11.00pt;
+                 font-weight:normal;
+                 text-decoration:none;
+                 letter-spacing:0.00em;
+                 font-stretch:normal;
+                 text-transform:none;
+                 font-kerning:none;
+}
+span.EquationVariables {
+                        font-style:Italic;
+}
+span.FSymbol {
+              font-style:normal;
+              color:#000000;
+              font-family:Symbol;
+              font-size:11.00pt;
+              font-weight:normal;
+              text-decoration:none;
+              letter-spacing:0.00em;
+              font-stretch:normal;
+              text-transform:none;
+              font-kerning:normal;
+}
+span.FmDingbats {
+                 font-family:Calibri;
+}
+span.FmSymbol {
+               font-family:Symbol;
+}
+span.Fmbats {
+             font-style:normal;
+             color:#000000;
+             font-family:Calibri;
+             font-size:11.00pt;
+             font-weight:normal;
+             text-decoration:none;
+             letter-spacing:0.00em;
+             font-stretch:normal;
+             text-transform:none;
+             font-kerning:normal;
+}
+span.HttpLink {
+               font-style:normal;
+               color:#0000ff;
+               font-family:Calibri;
+               font-size:11.00pt;
+               font-weight:normal;
+               text-decoration:underline;
+               letter-spacing:0.00em;
+               font-stretch:normal;
+               text-transform:none;
+               font-kerning:none;
+}
+span.Red {
+          font-style:Italic;
+          color:#0000ff;
+          font-family:Calibri;
+          font-size:11.00pt;
+          font-weight:normal;
+          text-decoration:none;
+          letter-spacing:0.00em;
+          font-stretch:normal;
+          text-transform:none;
+          font-kerning:none;
+}
+span.Red1 {
+           font-style:Italic;
+           color:#0000ff;
+           font-family:Calibri;
+           font-size:9.00pt;
+           font-weight:normal;
+           text-decoration:none;
+           letter-spacing:0.00em;
+           font-stretch:normal;
+           text-transform:none;
+           font-kerning:none;
+}
+span.Subscript {
+                font-style:normal;
+                text-decoration:none;
+}
+span.Superscript {
+                  font-style:normal;
+                  text-decoration:none;
+}
+table.Parts_Table {
+                   margin-top:12.00pt;
+                   margin-left:0.00pt;
+                   margin-bottom:12.00pt;
+                   margin-right:0.00pt;
+                   border-collapse:collapse;
+                   direction:inherit;
+                   border-top-width:0.5pt;
+                   border-top-style:solid;
+                   border-top-color:#000000;
+                   border-bottom-width:0.5pt;
+                   border-bottom-style:solid;
+                   border-bottom-color:#000000;
+                   border-left-width:0.5pt;
+                   border-left-style:solid;
+                   border-left-color:#000000;
+                   border-right-width:0.5pt;
+                   border-right-style:solid;
+                   border-right-color:#000000;
+}
+table.Parts_Table td , table.Parts_Table th {
+                                             padding-top:6.00pt;
+                                             padding-right:6.00pt;
+                                             padding-left:6.00pt;
+                                             padding-bottom:4.00pt;
+                                             border-right-width:0.5pt;
+                                             border-right-style:solid;
+                                             border-right-color:#000000;
+}
+table.Parts_Table caption {
+                           caption-side:initial;
+                           padding:6.00pt;
+}
+table.Parts_Table td {
+                      vertical-align:top;
+}
+table.Parts_Table thead tr {
+                            border-bottom-width:0.5pt;
+                            border-bottom-style:solid;
+                            border-bottom-color:#000000;
+                            background-color:#ffffff;
+}
+table.Parts_Table thead tr:last-child {
+                                       border-bottom-width:2pt;
+                                       border-bottom-style:solid;
+                                       border-bottom-color:#000000;
+}
+table.Parts_Table tr td:nth-child(1) , table.Parts_Table th:nth-child(1) {
+                                                                          border-right-width:0.5pt;
+                                                                          border-right-style:solid;
+                                                                          border-right-color:#000000;
+}
+table.Parts_Table tr td:last-child , table.Parts_Table tr th:last-child {
+                                                                         border-right-width:0;
+                                                                         border-right-style:none;
+                                                                         border-right-color:0;
+}
+table.Parts_Table tbody tr:nth-child(4n) {
+                                          border-bottom-width:0.5pt;
+                                          border-bottom-style:solid;
+                                          border-bottom-color:#000000;
+}
+table.Parts_Table tbody tr {
+                            border-bottom-width:0.5pt;
+                            border-bottom-style:solid;
+                            border-bottom-color:#000000;
+}
+table.Parts_Table tbody tr:last-child {
+                                       border-bottom-width:0;
+                                       border-bottom-style:none;
+                                       border-bottom-color:0;
+}
+table.Parts_Table tfoot tr {
+                            border-top-width:0.5pt;
+                            border-top-style:solid;
+                            border-top-color:#000000;
+                            background-color:#ffffff;
+}
+table.Parts_Table tfoot tr:first-child {
+                                        border-top-width:2pt;
+                                        border-top-style:solid;
+                                        border-top-color:#000000;
+}
+table.Parts_Table tfoot tr:last-child {
+                                       border-bottom-width:0;
+                                       border-bottom-style:none;
+                                       border-bottom-color:0;
+}
+table.Parts_Table tbody tr:nth-child(2n+1) {
+                                            background-color:#ffffff;
+}
+table.Parts_Table tbody tr:nth-child(2n-0) {
+                                            background-color:#ffffff;
+}
+table.StructMasterPageMaps {
+                            margin-top:6.00pt;
+                            margin-left:0.00pt;
+                            margin-bottom:6.00pt;
+                            margin-right:0.00pt;
+                            border-collapse:collapse;
+                            direction:inherit;
+                            border-top-width:0.5pt;
+                            border-top-style:solid;
+                            border-top-color:#000000;
+                            border-bottom-width:0.5pt;
+                            border-bottom-style:solid;
+                            border-bottom-color:#000000;
+                            border-left-width:0.5pt;
+                            border-left-style:solid;
+                            border-left-color:#000000;
+                            border-right-width:0.5pt;
+                            border-right-style:solid;
+                            border-right-color:#000000;
+}
+table.StructMasterPageMaps td , table.StructMasterPageMaps th {
+                                                               padding-top:3.00pt;
+                                                               padding-right:3.00pt;
+                                                               padding-left:3.00pt;
+                                                               padding-bottom:3.00pt;
+                                                               border-right-width:0.5pt;
+                                                               border-right-style:solid;
+                                                               border-right-color:#000000;
+}
+table.StructMasterPageMaps caption {
+                                    caption-side:top;
+                                    padding:4.00pt;
+}
+table.StructMasterPageMaps td {
+                               vertical-align:top;
+}
+table.StructMasterPageMaps thead tr {
+                                     border-bottom-width:0;
+                                     border-bottom-style:none;
+                                     border-bottom-color:0;
+                                     background-color:#ffffff;
+}
+table.StructMasterPageMaps thead tr:last-child {
+                                                border-bottom-width:2.5pt;
+                                                border-bottom-style:double;
+                                                border-bottom-color:#0000ff;
+}
+table.StructMasterPageMaps tr td:nth-child(1) , table.StructMasterPageMaps th:nth-child(1) {
+                                                                                            border-right-width:0.5pt;
+                                                                                            border-right-style:solid;
+                                                                                            border-right-color:#000000;
+}
+table.StructMasterPageMaps tr td:last-child , table.StructMasterPageMaps tr th:last-child {
+                                                                                           border-right-width:0;
+                                                                                           border-right-style:none;
+                                                                                           border-right-color:0;
+}
+table.StructMasterPageMaps tbody tr:nth-child(4n) {
+                                                   border-bottom-width:0.5pt;
+                                                   border-bottom-style:solid;
+                                                   border-bottom-color:#000000;
+}
+table.StructMasterPageMaps tbody tr {
+                                     border-bottom-width:0.5pt;
+                                     border-bottom-style:solid;
+                                     border-bottom-color:#000000;
+}
+table.StructMasterPageMaps tbody tr:last-child {
+                                                border-bottom-width:0;
+                                                border-bottom-style:none;
+                                                border-bottom-color:0;
+}
+table.StructMasterPageMaps tfoot tr {
+                                     border-top-width:0;
+                                     border-top-style:none;
+                                     border-top-color:0;
+                                     background-color:#ffffff;
+}
+table.StructMasterPageMaps tfoot tr:first-child {
+                                                 border-top-width:2.5pt;
+                                                 border-top-style:double;
+                                                 border-top-color:#0000ff;
+}
+table.StructMasterPageMaps tfoot tr:last-child {
+                                                border-bottom-width:0;
+                                                border-bottom-style:none;
+                                                border-bottom-color:0;
+}
+table.StructMasterPageMaps tbody tr:nth-child(4n+1),table.StructMasterPageMaps tbody tr:nth-child(4n+2),table.StructMasterPageMaps tbody tr:nth-child(4n+3),table.StructMasterPageMaps tbody tr:nth-child(4n+4) {
+                                                                                                                                                                                                                 background-color:#ffffff;
+}
+table.Border_Blue {
+                   margin-top:12.00pt;
+                   margin-left:0.00pt;
+                   margin-bottom:12.00pt;
+                   margin-right:0.00pt;
+                   border-collapse:collapse;
+                   direction:inherit;
+                   border-top-width:0.25pt;
+                   border-top-style:solid;
+                   border-top-color:#000000;
+                   border-bottom-width:0.25pt;
+                   border-bottom-style:solid;
+                   border-bottom-color:#000000;
+                   border-left-width:0.25pt;
+                   border-left-style:solid;
+                   border-left-color:#000000;
+                   border-right-width:0.25pt;
+                   border-right-style:solid;
+                   border-right-color:#000000;
+}
+table.Border_Blue td , table.Border_Blue th {
+                                             padding-top:6.00pt;
+                                             padding-right:6.00pt;
+                                             padding-left:6.00pt;
+                                             padding-bottom:4.00pt;
+                                             border-right-width:0.25pt;
+                                             border-right-style:solid;
+                                             border-right-color:#000000;
+}
+table.Border_Blue caption {
+                           caption-side:top;
+                           padding:6.00pt;
+}
+table.Border_Blue td {
+                      vertical-align:top;
+}
+table.Border_Blue thead tr {
+                            border-bottom-width:0.25pt;
+                            border-bottom-style:solid;
+                            border-bottom-color:#000000;
+                            background-color:#b7dbff;
+}
+table.Border_Blue thead tr:last-child {
+                                       border-bottom-width:0.25pt;
+                                       border-bottom-style:solid;
+                                       border-bottom-color:#000000;
+}
+table.Border_Blue tr td:nth-child(1) , table.Border_Blue th:nth-child(1) {
+                                                                          border-right-width:0.25pt;
+                                                                          border-right-style:solid;
+                                                                          border-right-color:#000000;
+}
+table.Border_Blue tr td:last-child , table.Border_Blue tr th:last-child {
+                                                                         border-right-width:0;
+                                                                         border-right-style:none;
+                                                                         border-right-color:0;
+}
+table.Border_Blue tbody tr:nth-child(4n) {
+                                          border-bottom-width:0.25pt;
+                                          border-bottom-style:solid;
+                                          border-bottom-color:#000000;
+}
+table.Border_Blue tbody tr {
+                            border-bottom-width:0.25pt;
+                            border-bottom-style:solid;
+                            border-bottom-color:#000000;
+}
+table.Border_Blue tbody tr:last-child {
+                                       border-bottom-width:0;
+                                       border-bottom-style:none;
+                                       border-bottom-color:0;
+}
+table.Border_Blue tfoot tr {
+                            border-top-width:0.25pt;
+                            border-top-style:solid;
+                            border-top-color:#000000;
+                            background-color:#b7dbff;
+}
+table.Border_Blue tfoot tr:first-child {
+                                        border-top-width:0.25pt;
+                                        border-top-style:solid;
+                                        border-top-color:#000000;
+}
+table.Border_Blue tfoot tr:last-child {
+                                       border-bottom-width:0;
+                                       border-bottom-style:none;
+                                       border-bottom-color:0;
+}
+table.First_Column_Blue {
+                         margin-top:12.00pt;
+                         margin-left:0.00pt;
+                         margin-bottom:12.00pt;
+                         margin-right:0.00pt;
+                         border-collapse:collapse;
+                         direction:inherit;
+                         border-top-width:0.25pt;
+                         border-top-style:solid;
+                         border-top-color:#000000;
+                         border-bottom-width:0.25pt;
+                         border-bottom-style:solid;
+                         border-bottom-color:#000000;
+                         border-left-width:0.25pt;
+                         border-left-style:solid;
+                         border-left-color:#000000;
+                         border-right-width:0.25pt;
+                         border-right-style:solid;
+                         border-right-color:#000000;
+}
+table.First_Column_Blue td , table.First_Column_Blue th {
+                                                         padding-top:6.00pt;
+                                                         padding-right:6.00pt;
+                                                         padding-left:6.00pt;
+                                                         padding-bottom:4.00pt;
+                                                         border-right-width:0.25pt;
+                                                         border-right-style:solid;
+                                                         border-right-color:#000000;
+}
+table.First_Column_Blue caption {
+                                 caption-side:top;
+                                 padding:6.00pt;
+}
+table.First_Column_Blue td {
+                            vertical-align:top;
+}
+table.First_Column_Blue thead tr {
+                                  border-bottom-width:0.25pt;
+                                  border-bottom-style:solid;
+                                  border-bottom-color:#000000;
+                                  background-color:#e7f3ff;
+}
+table.First_Column_Blue thead tr:last-child {
+                                             border-bottom-width:0.25pt;
+                                             border-bottom-style:solid;
+                                             border-bottom-color:#000000;
+}
+table.First_Column_Blue tr td:nth-child(1) , table.First_Column_Blue th:nth-child(1) {
+                                                                                      border-right-width:2pt;
+                                                                                      border-right-style:solid;
+                                                                                      border-right-color:#000000;
+}
+table.First_Column_Blue tr td:last-child , table.First_Column_Blue tr th:last-child {
+                                                                                     border-right-width:0;
+                                                                                     border-right-style:none;
+                                                                                     border-right-color:0;
+}
+table.First_Column_Blue tbody tr:nth-child(4n) {
+                                                border-bottom-width:0.25pt;
+                                                border-bottom-style:solid;
+                                                border-bottom-color:#000000;
+}
+table.First_Column_Blue tbody tr {
+                                  border-bottom-width:0.25pt;
+                                  border-bottom-style:solid;
+                                  border-bottom-color:#000000;
+}
+table.First_Column_Blue tbody tr:last-child {
+                                             border-bottom-width:0;
+                                             border-bottom-style:none;
+                                             border-bottom-color:0;
+}
+table.First_Column_Blue tfoot tr {
+                                  border-top-width:0.25pt;
+                                  border-top-style:solid;
+                                  border-top-color:#000000;
+                                  background-color:#e7f3ff;
+}
+table.First_Column_Blue tfoot tr:first-child {
+                                              border-top-width:0.25pt;
+                                              border-top-style:solid;
+                                              border-top-color:#000000;
+}
+table.First_Column_Blue tfoot tr:last-child {
+                                             border-bottom-width:0;
+                                             border-bottom-style:none;
+                                             border-bottom-color:0;
+}
+table.First_Column_Blue tbody tr td:nth-child(10n+1) {
+                                                      background-color:#b7dbff;
+}
+table.First_Column_Blue tbody tr td:nth-child(10n-0),table.First_Column_Blue tbody tr td:nth-child(10n-1),table.First_Column_Blue tbody tr td:nth-child(10n-2),table.First_Column_Blue tbody tr td:nth-child(10n-3),table.First_Column_Blue tbody tr td:nth-child(10n-4),table.First_Column_Blue tbody tr td:nth-child(10n-5),table.First_Column_Blue tbody tr td:nth-child(10n-6),table.First_Column_Blue tbody tr td:nth-child(10n-7),table.First_Column_Blue tbody tr td:nth-child(10n-8) {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              background-color:#ffffff;
+}
+table.Shaded_Blue {
+                   margin-top:12.00pt;
+                   margin-left:0.00pt;
+                   margin-bottom:12.00pt;
+                   margin-right:0.00pt;
+                   border-collapse:collapse;
+                   direction:inherit;
+                   border-top-width:0.5pt;
+                   border-top-style:solid;
+                   border-top-color:#000000;
+                   border-bottom-width:0.25pt;
+                   border-bottom-style:solid;
+                   border-bottom-color:#000000;
+                   border-left-width:0.5pt;
+                   border-left-style:solid;
+                   border-left-color:#000000;
+                   border-right-width:0.25pt;
+                   border-right-style:solid;
+                   border-right-color:#000000;
+}
+table.Shaded_Blue td , table.Shaded_Blue th {
+                                             padding-top:6.00pt;
+                                             padding-right:6.00pt;
+                                             padding-left:6.00pt;
+                                             padding-bottom:4.00pt;
+                                             border-right-width:0.25pt;
+                                             border-right-style:solid;
+                                             border-right-color:#000000;
+}
+table.Shaded_Blue caption {
+                           caption-side:top;
+                           padding:6.00pt;
+}
+table.Shaded_Blue td {
+                      vertical-align:top;
+}
+table.Shaded_Blue thead tr {
+                            border-bottom-width:0.25pt;
+                            border-bottom-style:solid;
+                            border-bottom-color:#000000;
+                            background-color:#88c4ff;
+}
+table.Shaded_Blue thead tr:last-child {
+                                       border-bottom-width:0.25pt;
+                                       border-bottom-style:solid;
+                                       border-bottom-color:#000000;
+}
+table.Shaded_Blue tr td:nth-child(1) , table.Shaded_Blue th:nth-child(1) {
+                                                                          border-right-width:0.25pt;
+                                                                          border-right-style:solid;
+                                                                          border-right-color:#000000;
+}
+table.Shaded_Blue tr td:last-child , table.Shaded_Blue tr th:last-child {
+                                                                         border-right-width:0;
+                                                                         border-right-style:none;
+                                                                         border-right-color:0;
+}
+table.Shaded_Blue tbody tr:nth-child(4n) {
+                                          border-bottom-width:0;
+                                          border-bottom-style:none;
+                                          border-bottom-color:0;
+}
+table.Shaded_Blue tbody tr {
+                            border-bottom-width:0;
+                            border-bottom-style:none;
+                            border-bottom-color:0;
+}
+table.Shaded_Blue tbody tr:last-child {
+                                       border-bottom-width:0;
+                                       border-bottom-style:none;
+                                       border-bottom-color:0;
+}
+table.Shaded_Blue tfoot tr {
+                            border-top-width:0.25pt;
+                            border-top-style:solid;
+                            border-top-color:#000000;
+                            background-color:#88c4ff;
+}
+table.Shaded_Blue tfoot tr:first-child {
+                                        border-top-width:0.25pt;
+                                        border-top-style:solid;
+                                        border-top-color:#000000;
+}
+table.Shaded_Blue tfoot tr:last-child {
+                                       border-bottom-width:0;
+                                       border-bottom-style:none;
+                                       border-bottom-color:0;
+}
+table.Shaded_Blue tbody tr:nth-child(2n+1) {
+                                            background-color:#ffffff;
+}
+table.Shaded_Blue tbody tr:nth-child(2n-0) {
+                                            background-color:#b7dbff;
+}
+table.First_Column_Grey {
+                         margin-top:12.00pt;
+                         margin-left:0.00pt;
+                         margin-bottom:12.00pt;
+                         margin-right:0.00pt;
+                         border-collapse:collapse;
+                         direction:inherit;
+                         border-top-width:0.25pt;
+                         border-top-style:solid;
+                         border-top-color:#000000;
+                         border-bottom-width:0.25pt;
+                         border-bottom-style:solid;
+                         border-bottom-color:#000000;
+                         border-left-width:0.25pt;
+                         border-left-style:solid;
+                         border-left-color:#000000;
+                         border-right-width:0.25pt;
+                         border-right-style:solid;
+                         border-right-color:#000000;
+}
+table.First_Column_Grey td , table.First_Column_Grey th {
+                                                         padding-top:6.00pt;
+                                                         padding-right:6.00pt;
+                                                         padding-left:6.00pt;
+                                                         padding-bottom:4.00pt;
+                                                         border-right-width:0.25pt;
+                                                         border-right-style:solid;
+                                                         border-right-color:#000000;
+}
+table.First_Column_Grey caption {
+                                 caption-side:top;
+                                 padding:6.00pt;
+}
+table.First_Column_Grey td {
+                            vertical-align:top;
+}
+table.First_Column_Grey thead tr {
+                                  border-bottom-width:0.25pt;
+                                  border-bottom-style:solid;
+                                  border-bottom-color:#000000;
+                                  background-color:#efefef;
+}
+table.First_Column_Grey thead tr:last-child {
+                                             border-bottom-width:0.25pt;
+                                             border-bottom-style:solid;
+                                             border-bottom-color:#000000;
+}
+table.First_Column_Grey tr td:nth-child(1) , table.First_Column_Grey th:nth-child(1) {
+                                                                                      border-right-width:2pt;
+                                                                                      border-right-style:solid;
+                                                                                      border-right-color:#000000;
+}
+table.First_Column_Grey tr td:last-child , table.First_Column_Grey tr th:last-child {
+                                                                                     border-right-width:0;
+                                                                                     border-right-style:none;
+                                                                                     border-right-color:0;
+}
+table.First_Column_Grey tbody tr:nth-child(4n) {
+                                                border-bottom-width:0.25pt;
+                                                border-bottom-style:solid;
+                                                border-bottom-color:#000000;
+}
+table.First_Column_Grey tbody tr {
+                                  border-bottom-width:0.25pt;
+                                  border-bottom-style:solid;
+                                  border-bottom-color:#000000;
+}
+table.First_Column_Grey tbody tr:last-child {
+                                             border-bottom-width:0;
+                                             border-bottom-style:none;
+                                             border-bottom-color:0;
+}
+table.First_Column_Grey tfoot tr {
+                                  border-top-width:0.25pt;
+                                  border-top-style:solid;
+                                  border-top-color:#000000;
+                                  background-color:#efefef;
+}
+table.First_Column_Grey tfoot tr:first-child {
+                                              border-top-width:0.25pt;
+                                              border-top-style:solid;
+                                              border-top-color:#000000;
+}
+table.First_Column_Grey tfoot tr:last-child {
+                                             border-bottom-width:0;
+                                             border-bottom-style:none;
+                                             border-bottom-color:0;
+}
+table.First_Column_Grey tbody tr td:nth-child(10n+1) {
+                                                      background-color:#d0d0d0;
+}
+table.First_Column_Grey tbody tr td:nth-child(10n-0),table.First_Column_Grey tbody tr td:nth-child(10n-1),table.First_Column_Grey tbody tr td:nth-child(10n-2),table.First_Column_Grey tbody tr td:nth-child(10n-3),table.First_Column_Grey tbody tr td:nth-child(10n-4),table.First_Column_Grey tbody tr td:nth-child(10n-5),table.First_Column_Grey tbody tr td:nth-child(10n-6),table.First_Column_Grey tbody tr td:nth-child(10n-7),table.First_Column_Grey tbody tr td:nth-child(10n-8) {
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              background-color:#ffffff;
+}
+table.Minimal_Grey {
+                    margin-top:12.00pt;
+                    margin-left:0.00pt;
+                    margin-bottom:12.00pt;
+                    margin-right:0.00pt;
+                    border-collapse:collapse;
+                    direction:inherit;
+                    border-top-width:0.25pt;
+                    border-top-style:solid;
+                    border-top-color:#000000;
+                    border-bottom-width:0.25pt;
+                    border-bottom-style:solid;
+                    border-bottom-color:#000000;
+                    border-left-width:0;
+                    border-left-style:none;
+                    border-left-color:0;
+                    border-right-width:0;
+                    border-right-style:none;
+                    border-right-color:0;
+}
+table.Minimal_Grey td , table.Minimal_Grey th {
+                                               padding-top:6.00pt;
+                                               padding-right:6.00pt;
+                                               padding-left:6.00pt;
+                                               padding-bottom:4.00pt;
+                                               border-right-width:0;
+                                               border-right-style:none;
+                                               border-right-color:0;
+}
+table.Minimal_Grey caption {
+                            caption-side:top;
+                            padding:6.00pt;
+}
+table.Minimal_Grey td {
+                       vertical-align:top;
+}
+table.Minimal_Grey thead tr {
+                             border-bottom-width:0.25pt;
+                             border-bottom-style:solid;
+                             border-bottom-color:#000000;
+                             background-color:#b2b2b2;
+}
+table.Minimal_Grey thead tr:last-child {
+                                        border-bottom-width:0.25pt;
+                                        border-bottom-style:solid;
+                                        border-bottom-color:#000000;
+}
+table.Minimal_Grey tr td:nth-child(1) , table.Minimal_Grey th:nth-child(1) {
+                                                                            border-right-width:0;
+                                                                            border-right-style:none;
+                                                                            border-right-color:0;
+}
+table.Minimal_Grey tr td:last-child , table.Minimal_Grey tr th:last-child {
+                                                                           border-right-width:0;
+                                                                           border-right-style:none;
+                                                                           border-right-color:0;
+}
+table.Minimal_Grey tbody tr:nth-child(4n) {
+                                           border-bottom-width:0;
+                                           border-bottom-style:none;
+                                           border-bottom-color:0;
+}
+table.Minimal_Grey tbody tr {
+                             border-bottom-width:0;
+                             border-bottom-style:none;
+                             border-bottom-color:0;
+}
+table.Minimal_Grey tbody tr:last-child {
+                                        border-bottom-width:0;
+                                        border-bottom-style:none;
+                                        border-bottom-color:0;
+}
+table.Minimal_Grey tfoot tr {
+                             border-top-width:0.25pt;
+                             border-top-style:solid;
+                             border-top-color:#000000;
+                             background-color:#b2b2b2;
+}
+table.Minimal_Grey tfoot tr:first-child {
+                                         border-top-width:0.25pt;
+                                         border-top-style:solid;
+                                         border-top-color:#000000;
+}
+table.Minimal_Grey tfoot tr:last-child {
+                                        border-bottom-width:0;
+                                        border-bottom-style:none;
+                                        border-bottom-color:0;
+}
+table.Minimal_Grey tbody tr:nth-child(2n+1) {
+                                             background-color:#ffffff;
+}
+table.Minimal_Grey tbody tr:nth-child(2n-0) {
+                                             background-color:#d0d0d0;
+}
+table.Shaded_Grey {
+                   margin-top:12.00pt;
+                   margin-left:0.00pt;
+                   margin-bottom:12.00pt;
+                   margin-right:0.00pt;
+                   border-collapse:collapse;
+                   direction:inherit;
+                   border-top-width:0.5pt;
+                   border-top-style:solid;
+                   border-top-color:#000000;
+                   border-bottom-width:0.25pt;
+                   border-bottom-style:solid;
+                   border-bottom-color:#000000;
+                   border-left-width:0.5pt;
+                   border-left-style:solid;
+                   border-left-color:#000000;
+                   border-right-width:0.25pt;
+                   border-right-style:solid;
+                   border-right-color:#000000;
+}
+table.Shaded_Grey td , table.Shaded_Grey th {
+                                             padding-top:6.00pt;
+                                             padding-right:6.00pt;
+                                             padding-left:6.00pt;
+                                             padding-bottom:4.00pt;
+                                             border-right-width:0.25pt;
+                                             border-right-style:solid;
+                                             border-right-color:#000000;
+}
+table.Shaded_Grey caption {
+                           caption-side:top;
+                           padding:6.00pt;
+}
+table.Shaded_Grey td {
+                      vertical-align:top;
+}
+table.Shaded_Grey thead tr {
+                            border-bottom-width:0.25pt;
+                            border-bottom-style:solid;
+                            border-bottom-color:#000000;
+                            background-color:#b2b2b2;
+}
+table.Shaded_Grey thead tr:last-child {
+                                       border-bottom-width:0.25pt;
+                                       border-bottom-style:solid;
+                                       border-bottom-color:#000000;
+}
+table.Shaded_Grey tr td:nth-child(1) , table.Shaded_Grey th:nth-child(1) {
+                                                                          border-right-width:0.25pt;
+                                                                          border-right-style:solid;
+                                                                          border-right-color:#000000;
+}
+table.Shaded_Grey tr td:last-child , table.Shaded_Grey tr th:last-child {
+                                                                         border-right-width:0;
+                                                                         border-right-style:none;
+                                                                         border-right-color:0;
+}
+table.Shaded_Grey tbody tr:nth-child(4n) {
+                                          border-bottom-width:0;
+                                          border-bottom-style:none;
+                                          border-bottom-color:0;
+}
+table.Shaded_Grey tbody tr {
+                            border-bottom-width:0;
+                            border-bottom-style:none;
+                            border-bottom-color:0;
+}
+table.Shaded_Grey tbody tr:last-child {
+                                       border-bottom-width:0;
+                                       border-bottom-style:none;
+                                       border-bottom-color:0;
+}
+table.Shaded_Grey tfoot tr {
+                            border-top-width:0.25pt;
+                            border-top-style:solid;
+                            border-top-color:#000000;
+                            background-color:#b2b2b2;
+}
+table.Shaded_Grey tfoot tr:first-child {
+                                        border-top-width:0.25pt;
+                                        border-top-style:solid;
+                                        border-top-color:#000000;
+}
+table.Shaded_Grey tfoot tr:last-child {
+                                       border-bottom-width:0;
+                                       border-bottom-style:none;
+                                       border-bottom-color:0;
+}
+table.Shaded_Grey tbody tr:nth-child(2n+1) {
+                                            background-color:#ffffff;
+}
+table.Shaded_Grey tbody tr:nth-child(2n-0) {
+                                            background-color:#d0d0d0;
+}
+table.Border_Grey {
+                   margin-top:12.00pt;
+                   margin-left:0.00pt;
+                   margin-bottom:12.00pt;
+                   margin-right:0.00pt;
+                   border-collapse:collapse;
+                   direction:inherit;
+                   border-top-width:0.25pt;
+                   border-top-style:solid;
+                   border-top-color:#000000;
+                   border-bottom-width:0.25pt;
+                   border-bottom-style:solid;
+                   border-bottom-color:#000000;
+                   border-left-width:0.25pt;
+                   border-left-style:solid;
+                   border-left-color:#000000;
+                   border-right-width:0.25pt;
+                   border-right-style:solid;
+                   border-right-color:#000000;
+}
+table.Border_Grey td , table.Border_Grey th {
+                                             padding-top:6.00pt;
+                                             padding-right:6.00pt;
+                                             padding-left:6.00pt;
+                                             padding-bottom:4.00pt;
+                                             border-right-width:0.25pt;
+                                             border-right-style:solid;
+                                             border-right-color:#000000;
+}
+table.Border_Grey caption {
+                           caption-side:top;
+                           padding:6.00pt;
+}
+table.Border_Grey td {
+                      vertical-align:top;
+}
+table.Border_Grey thead tr {
+                            border-bottom-width:0.25pt;
+                            border-bottom-style:solid;
+                            border-bottom-color:#000000;
+                            background-color:#d0d0d0;
+}
+table.Border_Grey thead tr:last-child {
+                                       border-bottom-width:0.25pt;
+                                       border-bottom-style:solid;
+                                       border-bottom-color:#000000;
+}
+table.Border_Grey tr td:nth-child(1) , table.Border_Grey th:nth-child(1) {
+                                                                          border-right-width:0.25pt;
+                                                                          border-right-style:solid;
+                                                                          border-right-color:#000000;
+}
+table.Border_Grey tr td:last-child , table.Border_Grey tr th:last-child {
+                                                                         border-right-width:0;
+                                                                         border-right-style:none;
+                                                                         border-right-color:0;
+}
+table.Border_Grey tbody tr:nth-child(4n) {
+                                          border-bottom-width:0.25pt;
+                                          border-bottom-style:solid;
+                                          border-bottom-color:#000000;
+}
+table.Border_Grey tbody tr {
+                            border-bottom-width:0.25pt;
+                            border-bottom-style:solid;
+                            border-bottom-color:#000000;
+}
+table.Border_Grey tbody tr:last-child {
+                                       border-bottom-width:0;
+                                       border-bottom-style:none;
+                                       border-bottom-color:0;
+}
+table.Border_Grey tfoot tr {
+                            border-top-width:0.25pt;
+                            border-top-style:solid;
+                            border-top-color:#000000;
+                            background-color:#d0d0d0;
+}
+table.Border_Grey tfoot tr:first-child {
+                                        border-top-width:0.25pt;
+                                        border-top-style:solid;
+                                        border-top-color:#000000;
+}
+table.Border_Grey tfoot tr:last-child {
+                                       border-bottom-width:0;
+                                       border-bottom-style:none;
+                                       border-bottom-color:0;
+}
+table.Minimal_Blue {
+                    margin-top:12.00pt;
+                    margin-left:0.00pt;
+                    margin-bottom:12.00pt;
+                    margin-right:0.00pt;
+                    border-collapse:collapse;
+                    direction:inherit;
+                    border-top-width:0.25pt;
+                    border-top-style:solid;
+                    border-top-color:#000000;
+                    border-bottom-width:0.25pt;
+                    border-bottom-style:solid;
+                    border-bottom-color:#000000;
+                    border-left-width:0;
+                    border-left-style:none;
+                    border-left-color:0;
+                    border-right-width:0;
+                    border-right-style:none;
+                    border-right-color:0;
+}
+table.Minimal_Blue td , table.Minimal_Blue th {
+                                               padding-top:6.00pt;
+                                               padding-right:6.00pt;
+                                               padding-left:6.00pt;
+                                               padding-bottom:4.00pt;
+                                               border-right-width:0;
+                                               border-right-style:none;
+                                               border-right-color:0;
+}
+table.Minimal_Blue caption {
+                            caption-side:top;
+                            padding:6.00pt;
+}
+table.Minimal_Blue td {
+                       vertical-align:top;
+}
+table.Minimal_Blue thead tr {
+                             border-bottom-width:0.25pt;
+                             border-bottom-style:solid;
+                             border-bottom-color:#000000;
+                             background-color:#88c4ff;
+}
+table.Minimal_Blue thead tr:last-child {
+                                        border-bottom-width:0.25pt;
+                                        border-bottom-style:solid;
+                                        border-bottom-color:#000000;
+}
+table.Minimal_Blue tr td:nth-child(1) , table.Minimal_Blue th:nth-child(1) {
+                                                                            border-right-width:0;
+                                                                            border-right-style:none;
+                                                                            border-right-color:0;
+}
+table.Minimal_Blue tr td:last-child , table.Minimal_Blue tr th:last-child {
+                                                                           border-right-width:0;
+                                                                           border-right-style:none;
+                                                                           border-right-color:0;
+}
+table.Minimal_Blue tbody tr:nth-child(4n) {
+                                           border-bottom-width:0;
+                                           border-bottom-style:none;
+                                           border-bottom-color:0;
+}
+table.Minimal_Blue tbody tr {
+                             border-bottom-width:0;
+                             border-bottom-style:none;
+                             border-bottom-color:0;
+}
+table.Minimal_Blue tbody tr:last-child {
+                                        border-bottom-width:0;
+                                        border-bottom-style:none;
+                                        border-bottom-color:0;
+}
+table.Minimal_Blue tfoot tr {
+                             border-top-width:0.25pt;
+                             border-top-style:solid;
+                             border-top-color:#000000;
+                             background-color:#88c4ff;
+}
+table.Minimal_Blue tfoot tr:first-child {
+                                         border-top-width:0.25pt;
+                                         border-top-style:solid;
+                                         border-top-color:#000000;
+}
+table.Minimal_Blue tfoot tr:last-child {
+                                        border-bottom-width:0;
+                                        border-bottom-style:none;
+                                        border-bottom-color:0;
+}
+table.Minimal_Blue tbody tr:nth-child(2n+1) {
+                                             background-color:#ffffff;
+}
+table.Minimal_Blue tbody tr:nth-child(2n-0) {
+                                             background-color:#b7dbff;
+}
+table.Format_B {
+                margin-top:12.00pt;
+                margin-left:0.00pt;
+                margin-bottom:12.00pt;
+                margin-right:0.00pt;
+                border-collapse:collapse;
+                direction:inherit;
+                border-top-width:2pt;
+                border-top-style:solid;
+                border-top-color:#000000;
+                border-bottom-width:0.5pt;
+                border-bottom-style:solid;
+                border-bottom-color:#000000;
+                border-left-width:0;
+                border-left-style:none;
+                border-left-color:0;
+                border-right-width:0;
+                border-right-style:none;
+                border-right-color:0;
+}
+table.Format_B td , table.Format_B th {
+                                       padding-top:6.00pt;
+                                       padding-right:6.00pt;
+                                       padding-left:6.00pt;
+                                       padding-bottom:4.00pt;
+                                       border-right-width:0.5pt;
+                                       border-right-style:solid;
+                                       border-right-color:#000000;
+}
+table.Format_B caption {
+                        caption-side:top;
+                        padding:6.00pt;
+}
+table.Format_B td {
+                   vertical-align:top;
+}
+table.Format_B thead tr {
+                         border-bottom-width:0.5pt;
+                         border-bottom-style:solid;
+                         border-bottom-color:#000000;
+                         background-color:#ffffff;
+}
+table.Format_B thead tr:last-child {
+                                    border-bottom-width:2pt;
+                                    border-bottom-style:solid;
+                                    border-bottom-color:#000000;
+}
+table.Format_B tr td:nth-child(1) , table.Format_B th:nth-child(1) {
+                                                                    border-right-width:0.5pt;
+                                                                    border-right-style:solid;
+                                                                    border-right-color:#000000;
+}
+table.Format_B tr td:last-child , table.Format_B tr th:last-child {
+                                                                   border-right-width:0;
+                                                                   border-right-style:none;
+                                                                   border-right-color:0;
+}
+table.Format_B tbody tr:nth-child(4n) {
+                                       border-bottom-width:0.5pt;
+                                       border-bottom-style:solid;
+                                       border-bottom-color:#000000;
+}
+table.Format_B tbody tr {
+                         border-bottom-width:0.5pt;
+                         border-bottom-style:solid;
+                         border-bottom-color:#000000;
+}
+table.Format_B tbody tr:last-child {
+                                    border-bottom-width:0;
+                                    border-bottom-style:none;
+                                    border-bottom-color:0;
+}
+table.Format_B tfoot tr {
+                         border-top-width:0.5pt;
+                         border-top-style:solid;
+                         border-top-color:#000000;
+                         background-color:#ffffff;
+}
+table.Format_B tfoot tr:first-child {
+                                     border-top-width:2pt;
+                                     border-top-style:solid;
+                                     border-top-color:#000000;
+}
+table.Format_B tfoot tr:last-child {
+                                    border-bottom-width:0;
+                                    border-bottom-style:none;
+                                    border-bottom-color:0;
+}
+table.Format_B tbody tr:nth-child(4n+1),table.Format_B tbody tr:nth-child(4n+2) {
+                                                                                 background-color:#ffffff;
+}
+table.Format_B tbody tr:nth-child(4n-0),table.Format_B tbody tr:nth-child(4n-1) {
+                                                                                 background-color:#ffffff;
+}
+table.NoRules {
+               margin-top:12.00pt;
+               margin-left:0.00pt;
+               margin-bottom:12.00pt;
+               margin-right:0.00pt;
+               border-collapse:collapse;
+               direction:inherit;
+               border-top-width:0;
+               border-top-style:none;
+               border-top-color:0;
+               border-bottom-width:0;
+               border-bottom-style:none;
+               border-bottom-color:0;
+               border-left-width:0;
+               border-left-style:none;
+               border-left-color:0;
+               border-right-width:0;
+               border-right-style:none;
+               border-right-color:0;
+}
+table.NoRules td , table.NoRules th {
+                                     padding-top:6.00pt;
+                                     padding-right:6.00pt;
+                                     padding-left:6.00pt;
+                                     padding-bottom:4.00pt;
+                                     border-right-width:0;
+                                     border-right-style:none;
+                                     border-right-color:0;
+}
+table.NoRules caption {
+                       caption-side:initial;
+                       padding:6.00pt;
+}
+table.NoRules td {
+                  vertical-align:top;
+}
+table.NoRules thead tr {
+                        border-bottom-width:0.5pt;
+                        border-bottom-style:solid;
+                        border-bottom-color:#000000;
+                        background-color:#ffffff;
+}
+table.NoRules thead tr:last-child {
+                                   border-bottom-width:2.5pt;
+                                   border-bottom-style:double;
+                                   border-bottom-color:#0000ff;
+}
+table.NoRules tr td:nth-child(1) , table.NoRules th:nth-child(1) {
+                                                                  border-right-width:0;
+                                                                  border-right-style:none;
+                                                                  border-right-color:0;
+}
+table.NoRules tr td:last-child , table.NoRules tr th:last-child {
+                                                                 border-right-width:0;
+                                                                 border-right-style:none;
+                                                                 border-right-color:0;
+}
+table.NoRules tbody tr:nth-child(4n) {
+                                      border-bottom-width:0;
+                                      border-bottom-style:none;
+                                      border-bottom-color:0;
+}
+table.NoRules tbody tr {
+                        border-bottom-width:0;
+                        border-bottom-style:none;
+                        border-bottom-color:0;
+}
+table.NoRules tbody tr:last-child {
+                                   border-bottom-width:0;
+                                   border-bottom-style:none;
+                                   border-bottom-color:0;
+}
+table.NoRules tfoot tr {
+                        border-top-width:0.5pt;
+                        border-top-style:solid;
+                        border-top-color:#000000;
+                        background-color:#ffffff;
+}
+table.NoRules tfoot tr:first-child {
+                                    border-top-width:2.5pt;
+                                    border-top-style:double;
+                                    border-top-color:#0000ff;
+}
+table.NoRules tfoot tr:last-child {
+                                   border-bottom-width:0;
+                                   border-bottom-style:none;
+                                   border-bottom-color:0;
+}
+table.NoRules tbody tr:nth-child(4n+1),table.NoRules tbody tr:nth-child(4n+2) {
+                                                                               background-color:#ffffff;
+}
+table.NoRules tbody tr:nth-child(4n-0),table.NoRules tbody tr:nth-child(4n-1) {
+                                                                               background-color:#ffffff;
+}
+table.Mapping_Table {
+                     margin-top:6.00pt;
+                     margin-left:0.00pt;
+                     margin-bottom:6.00pt;
+                     margin-right:0.00pt;
+                     border-collapse:collapse;
+                     direction:inherit;
+                     border-top-width:0.5pt;
+                     border-top-style:solid;
+                     border-top-color:#000000;
+                     border-bottom-width:0.5pt;
+                     border-bottom-style:solid;
+                     border-bottom-color:#000000;
+                     border-left-width:0.5pt;
+                     border-left-style:solid;
+                     border-left-color:#000000;
+                     border-right-width:0.5pt;
+                     border-right-style:solid;
+                     border-right-color:#000000;
+}
+table.Mapping_Table td , table.Mapping_Table th {
+                                                 padding-top:2.00pt;
+                                                 padding-right:2.00pt;
+                                                 padding-left:2.00pt;
+                                                 padding-bottom:2.00pt;
+                                                 border-right-width:0.5pt;
+                                                 border-right-style:solid;
+                                                 border-right-color:#000000;
+}
+table.Mapping_Table caption {
+                             caption-side:top;
+                             padding:4.00pt;
+}
+table.Mapping_Table td {
+                        vertical-align:top;
+}
+table.Mapping_Table thead tr {
+                              border-bottom-width:0.5pt;
+                              border-bottom-style:solid;
+                              border-bottom-color:#000000;
+                              background-color:#ffffff;
+}
+table.Mapping_Table thead tr:last-child {
+                                         border-bottom-width:2.5pt;
+                                         border-bottom-style:double;
+                                         border-bottom-color:#0000ff;
+}
+table.Mapping_Table tr td:nth-child(1) , table.Mapping_Table th:nth-child(1) {
+                                                                              border-right-width:0.5pt;
+                                                                              border-right-style:solid;
+                                                                              border-right-color:#000000;
+}
+table.Mapping_Table tr td:last-child , table.Mapping_Table tr th:last-child {
+                                                                             border-right-width:0;
+                                                                             border-right-style:none;
+                                                                             border-right-color:0;
+}
+table.Mapping_Table tbody tr:nth-child(4n) {
+                                            border-bottom-width:0.5pt;
+                                            border-bottom-style:solid;
+                                            border-bottom-color:#000000;
+}
+table.Mapping_Table tbody tr {
+                              border-bottom-width:0.5pt;
+                              border-bottom-style:solid;
+                              border-bottom-color:#000000;
+}
+table.Mapping_Table tbody tr:last-child {
+                                         border-bottom-width:0;
+                                         border-bottom-style:none;
+                                         border-bottom-color:0;
+}
+table.Mapping_Table tfoot tr {
+                              border-top-width:0.5pt;
+                              border-top-style:solid;
+                              border-top-color:#000000;
+                              background-color:#ffffff;
+}
+table.Mapping_Table tfoot tr:first-child {
+                                          border-top-width:2.5pt;
+                                          border-top-style:double;
+                                          border-top-color:#0000ff;
+}
+table.Mapping_Table tfoot tr:last-child {
+                                         border-bottom-width:0;
+                                         border-bottom-style:none;
+                                         border-bottom-color:0;
+}
+table.Mapping_Table tbody tr:nth-child(4n+1),table.Mapping_Table tbody tr:nth-child(4n+2),table.Mapping_Table tbody tr:nth-child(4n+3),table.Mapping_Table tbody tr:nth-child(4n+4) {
+                                                                                                                                                                                     background-color:#ffffff;
+}
+table.Caution {
+               margin-top:0.00pt;
+               margin-left:0.00pt;
+               margin-bottom:0.00pt;
+               margin-right:0.00pt;
+               border-collapse:collapse;
+               direction:inherit;
+               border-top-width:0.5pt;
+               border-top-style:solid;
+               border-top-color:#000000;
+               border-bottom-width:0.5pt;
+               border-bottom-style:solid;
+               border-bottom-color:#000000;
+               border-left-width:0.5pt;
+               border-left-style:solid;
+               border-left-color:#000000;
+               border-right-width:0.5pt;
+               border-right-style:solid;
+               border-right-color:#000000;
+}
+table.Caution td , table.Caution th {
+                                     padding-top:5.50pt;
+                                     padding-right:6.00pt;
+                                     padding-left:6.00pt;
+                                     padding-bottom:3.50pt;
+                                     border-right-width:0.5pt;
+                                     border-right-style:solid;
+                                     border-right-color:#000000;
+}
+table.Caution caption {
+                       caption-side:initial;
+                       padding:6.00pt;
+}
+table.Caution td {
+                  vertical-align:top;
+}
+table.Caution thead tr {
+                        border-bottom-width:0.5pt;
+                        border-bottom-style:solid;
+                        border-bottom-color:#000000;
+                        background-color:#e5e5e5;
+}
+table.Caution thead tr:last-child {
+                                   border-bottom-width:0.5pt;
+                                   border-bottom-style:solid;
+                                   border-bottom-color:#000000;
+}
+table.Caution tr td:nth-child(1) , table.Caution th:nth-child(1) {
+                                                                  border-right-width:0.5pt;
+                                                                  border-right-style:solid;
+                                                                  border-right-color:#000000;
+}
+table.Caution tr td:last-child , table.Caution tr th:last-child {
+                                                                 border-right-width:0;
+                                                                 border-right-style:none;
+                                                                 border-right-color:0;
+}
+table.Caution tbody tr:nth-child(4n) {
+                                      border-bottom-width:0.5pt;
+                                      border-bottom-style:solid;
+                                      border-bottom-color:#000000;
+}
+table.Caution tbody tr {
+                        border-bottom-width:0.5pt;
+                        border-bottom-style:solid;
+                        border-bottom-color:#000000;
+}
+table.Caution tbody tr:last-child {
+                                   border-bottom-width:0;
+                                   border-bottom-style:none;
+                                   border-bottom-color:0;
+}
+table.Caution tfoot tr {
+                        border-top-width:0.5pt;
+                        border-top-style:solid;
+                        border-top-color:#000000;
+                        background-color:#e5e5e5;
+}
+table.Caution tfoot tr:first-child {
+                                    border-top-width:0.5pt;
+                                    border-top-style:solid;
+                                    border-top-color:#000000;
+}
+table.Caution tfoot tr:last-child {
+                                   border-bottom-width:0;
+                                   border-bottom-style:none;
+                                   border-bottom-color:0;
+}
+table.Caution tbody tr:nth-child(2n+1) {
+                                        background-color:#ffffff;
+}
+table.Caution tbody tr:nth-child(2n-0) {
+                                        background-color:#e5e5e5;
+}
+table.SWITCH_DIS {
+                  margin-top:0.00pt;
+                  margin-left:0.00pt;
+                  margin-bottom:0.00pt;
+                  margin-right:0.00pt;
+                  border-collapse:collapse;
+                  direction:inherit;
+                  border-top-width:0.5pt;
+                  border-top-style:solid;
+                  border-top-color:#000000;
+                  border-bottom-width:0.5pt;
+                  border-bottom-style:solid;
+                  border-bottom-color:#000000;
+                  border-left-width:0.5pt;
+                  border-left-style:solid;
+                  border-left-color:#000000;
+                  border-right-width:0.5pt;
+                  border-right-style:solid;
+                  border-right-color:#000000;
+}
+table.SWITCH_DIS td , table.SWITCH_DIS th {
+                                           padding-top:18.00pt;
+                                           padding-right:3.00pt;
+                                           padding-left:0.00pt;
+                                           padding-bottom:0.00pt;
+                                           border-right-width:0.5pt;
+                                           border-right-style:solid;
+                                           border-right-color:#000000;
+}
+table.SWITCH_DIS caption {
+                          caption-side:initial;
+                          padding:6.00pt;
+}
+table.SWITCH_DIS td {
+                     vertical-align:top;
+}
+table.SWITCH_DIS thead tr {
+                           border-bottom-width:0.5pt;
+                           border-bottom-style:solid;
+                           border-bottom-color:#000000;
+                           background-color:#e5e5e5;
+}
+table.SWITCH_DIS thead tr:last-child {
+                                      border-bottom-width:2.5pt;
+                                      border-bottom-style:double;
+                                      border-bottom-color:#0000ff;
+}
+table.SWITCH_DIS tr td:nth-child(1) , table.SWITCH_DIS th:nth-child(1) {
+                                                                        border-right-width:0.5pt;
+                                                                        border-right-style:solid;
+                                                                        border-right-color:#000000;
+}
+table.SWITCH_DIS tr td:last-child , table.SWITCH_DIS tr th:last-child {
+                                                                       border-right-width:0;
+                                                                       border-right-style:none;
+                                                                       border-right-color:0;
+}
+table.SWITCH_DIS tbody tr:nth-child(4n) {
+                                         border-bottom-width:0.5pt;
+                                         border-bottom-style:solid;
+                                         border-bottom-color:#000000;
+}
+table.SWITCH_DIS tbody tr {
+                           border-bottom-width:0.5pt;
+                           border-bottom-style:solid;
+                           border-bottom-color:#000000;
+}
+table.SWITCH_DIS tbody tr:last-child {
+                                      border-bottom-width:0;
+                                      border-bottom-style:none;
+                                      border-bottom-color:0;
+}
+table.SWITCH_DIS tfoot tr {
+                           border-top-width:0.5pt;
+                           border-top-style:solid;
+                           border-top-color:#000000;
+                           background-color:#e5e5e5;
+}
+table.SWITCH_DIS tfoot tr:first-child {
+                                       border-top-width:2.5pt;
+                                       border-top-style:double;
+                                       border-top-color:#0000ff;
+}
+table.SWITCH_DIS tfoot tr:last-child {
+                                      border-bottom-width:0;
+                                      border-bottom-style:none;
+                                      border-bottom-color:0;
+}
+table.SWITCH_DIS tbody tr:nth-child(2n+1) {
+                                           background-color:#ffffff;
+}
+table.SWITCH_DIS tbody tr:nth-child(2n-0) {
+                                           background-color:#e5e5e5;
+}
+table.Format_A {
+                margin-top:6.00pt;
+                margin-left:0.00pt;
+                margin-bottom:12.00pt;
+                margin-right:0.00pt;
+                border-collapse:collapse;
+                direction:inherit;
+                border-top-width:0.5pt;
+                border-top-style:solid;
+                border-top-color:#000000;
+                border-bottom-width:0.5pt;
+                border-bottom-style:solid;
+                border-bottom-color:#000000;
+                border-left-width:0.5pt;
+                border-left-style:solid;
+                border-left-color:#000000;
+                border-right-width:0.5pt;
+                border-right-style:solid;
+                border-right-color:#000000;
+}
+table.Format_A td , table.Format_A th {
+                                       padding-top:5.50pt;
+                                       padding-right:6.00pt;
+                                       padding-left:6.00pt;
+                                       padding-bottom:3.50pt;
+                                       border-right-width:0.5pt;
+                                       border-right-style:solid;
+                                       border-right-color:#000000;
+}
+table.Format_A caption {
+                        caption-side:initial;
+                        padding:6.00pt;
+}
+table.Format_A td {
+                   vertical-align:top;
+}
+table.Format_A thead tr {
+                         border-bottom-width:0.5pt;
+                         border-bottom-style:solid;
+                         border-bottom-color:#000000;
+                         background-color:#e5e5e5;
+}
+table.Format_A thead tr:last-child {
+                                    border-bottom-width:0.5pt;
+                                    border-bottom-style:solid;
+                                    border-bottom-color:#000000;
+}
+table.Format_A tr td:nth-child(1) , table.Format_A th:nth-child(1) {
+                                                                    border-right-width:0.5pt;
+                                                                    border-right-style:solid;
+                                                                    border-right-color:#000000;
+}
+table.Format_A tr td:last-child , table.Format_A tr th:last-child {
+                                                                   border-right-width:0;
+                                                                   border-right-style:none;
+                                                                   border-right-color:0;
+}
+table.Format_A tbody tr:nth-child(4n) {
+                                       border-bottom-width:0.5pt;
+                                       border-bottom-style:solid;
+                                       border-bottom-color:#000000;
+}
+table.Format_A tbody tr {
+                         border-bottom-width:0.5pt;
+                         border-bottom-style:solid;
+                         border-bottom-color:#000000;
+}
+table.Format_A tbody tr:last-child {
+                                    border-bottom-width:0;
+                                    border-bottom-style:none;
+                                    border-bottom-color:0;
+}
+table.Format_A tfoot tr {
+                         border-top-width:0.5pt;
+                         border-top-style:solid;
+                         border-top-color:#000000;
+                         background-color:#e5e5e5;
+}
+table.Format_A tfoot tr:first-child {
+                                     border-top-width:0.5pt;
+                                     border-top-style:solid;
+                                     border-top-color:#000000;
+}
+table.Format_A tfoot tr:last-child {
+                                    border-bottom-width:0;
+                                    border-bottom-style:none;
+                                    border-bottom-color:0;
+}
+table.Format_A tbody tr:nth-child(2n+1) {
+                                         background-color:#ffffff;
+}
+table.Format_A tbody tr:nth-child(2n-0) {
+                                         background-color:#e5e5e5;
+}
+table.Note {
+            margin-top:6.00pt;
+            margin-left:0.00pt;
+            margin-bottom:6.00pt;
+            margin-right:0.00pt;
+            border-collapse:collapse;
+            direction:inherit;
+            border-top-width:0.5pt;
+            border-top-style:solid;
+            border-top-color:#000000;
+            border-bottom-width:0.5pt;
+            border-bottom-style:solid;
+            border-bottom-color:#000000;
+            border-left-width:0.5pt;
+            border-left-style:solid;
+            border-left-color:#000000;
+            border-right-width:0.5pt;
+            border-right-style:solid;
+            border-right-color:#000000;
+}
+table.Note td , table.Note th {
+                               padding-top:5.50pt;
+                               padding-right:6.00pt;
+                               padding-left:6.00pt;
+                               padding-bottom:3.50pt;
+                               border-right-width:0.5pt;
+                               border-right-style:solid;
+                               border-right-color:#000000;
+}
+table.Note caption {
+                    caption-side:initial;
+                    padding:6.00pt;
+}
+table.Note td {
+               vertical-align:top;
+}
+table.Note thead tr {
+                     border-bottom-width:0.5pt;
+                     border-bottom-style:solid;
+                     border-bottom-color:#000000;
+                     background-color:#e5e5e5;
+}
+table.Note thead tr:last-child {
+                                border-bottom-width:0.5pt;
+                                border-bottom-style:solid;
+                                border-bottom-color:#000000;
+}
+table.Note tr td:nth-child(1) , table.Note th:nth-child(1) {
+                                                            border-right-width:0.5pt;
+                                                            border-right-style:solid;
+                                                            border-right-color:#000000;
+}
+table.Note tr td:last-child , table.Note tr th:last-child {
+                                                           border-right-width:0;
+                                                           border-right-style:none;
+                                                           border-right-color:0;
+}
+table.Note tbody tr:nth-child(4n) {
+                                   border-bottom-width:0.5pt;
+                                   border-bottom-style:solid;
+                                   border-bottom-color:#000000;
+}
+table.Note tbody tr {
+                     border-bottom-width:0.5pt;
+                     border-bottom-style:solid;
+                     border-bottom-color:#000000;
+}
+table.Note tbody tr:last-child {
+                                border-bottom-width:0;
+                                border-bottom-style:none;
+                                border-bottom-color:0;
+}
+table.Note tfoot tr {
+                     border-top-width:0.5pt;
+                     border-top-style:solid;
+                     border-top-color:#000000;
+                     background-color:#e5e5e5;
+}
+table.Note tfoot tr:first-child {
+                                 border-top-width:0.5pt;
+                                 border-top-style:solid;
+                                 border-top-color:#000000;
+}
+table.Note tfoot tr:last-child {
+                                border-bottom-width:0;
+                                border-bottom-style:none;
+                                border-bottom-color:0;
+}
+table.Note tbody tr:nth-child(2n+1) {
+                                     background-color:#ffffff;
+}
+table.Note tbody tr:nth-child(2n-0) {
+                                     background-color:#e5e5e5;
+}
+table.t {
+         margin-top:0.00pt;
+         margin-left:0.00pt;
+         margin-bottom:6.00pt;
+         margin-right:0.00pt;
+         border-collapse:collapse;
+         direction:inherit;
+         border-top-width:0.5pt;
+         border-top-style:solid;
+         border-top-color:#000000;
+         border-bottom-width:0.5pt;
+         border-bottom-style:solid;
+         border-bottom-color:#000000;
+         border-left-width:0.5pt;
+         border-left-style:solid;
+         border-left-color:#000000;
+         border-right-width:0.5pt;
+         border-right-style:solid;
+         border-right-color:#000000;
+}
+table.t td , table.t th {
+                         padding-top:3.00pt;
+                         padding-right:3.00pt;
+                         padding-left:3.00pt;
+                         padding-bottom:3.00pt;
+                         border-right-width:0.5pt;
+                         border-right-style:solid;
+                         border-right-color:#000000;
+}
+table.t caption {
+                 caption-side:initial;
+                 padding:0.00pt;
+}
+table.t td {
+            vertical-align:top;
+}
+table.t thead tr {
+                  border-bottom-width:0.5pt;
+                  border-bottom-style:solid;
+                  border-bottom-color:#000000;
+                  background-color:#e5e5e5;
+}
+table.t thead tr:last-child {
+                             border-bottom-width:2.5pt;
+                             border-bottom-style:double;
+                             border-bottom-color:#0000ff;
+}
+table.t tr td:nth-child(1) , table.t th:nth-child(1) {
+                                                      border-right-width:0.25pt;
+                                                      border-right-style:solid;
+                                                      border-right-color:#000000;
+}
+table.t tr td:last-child , table.t tr th:last-child {
+                                                     border-right-width:0;
+                                                     border-right-style:none;
+                                                     border-right-color:0;
+}
+table.t tbody tr:nth-child(4n) {
+                                border-bottom-width:0.5pt;
+                                border-bottom-style:solid;
+                                border-bottom-color:#000000;
+}
+table.t tbody tr {
+                  border-bottom-width:0.5pt;
+                  border-bottom-style:solid;
+                  border-bottom-color:#000000;
+}
+table.t tbody tr:last-child {
+                             border-bottom-width:0;
+                             border-bottom-style:none;
+                             border-bottom-color:0;
+}
+table.t tfoot tr {
+                  border-top-width:0.5pt;
+                  border-top-style:solid;
+                  border-top-color:#000000;
+                  background-color:#e5e5e5;
+}
+table.t tfoot tr:first-child {
+                              border-top-width:2.5pt;
+                              border-top-style:double;
+                              border-top-color:#0000ff;
+}
+table.t tfoot tr:last-child {
+                             border-bottom-width:0;
+                             border-bottom-style:none;
+                             border-bottom-color:0;
+}
+table.t tbody tr:nth-child(2n+1) {
+                                  background-color:#ffffff;
+}
+table.t tbody tr:nth-child(2n-0) {
+                                  background-color:#e5e5e5;
+}
+table.Note_1 {
+              margin-top:6.00pt;
+              margin-left:0.00pt;
+              margin-bottom:6.00pt;
+              margin-right:0.00pt;
+              border-collapse:collapse;
+              direction:inherit;
+              border-top-width:0.5pt;
+              border-top-style:solid;
+              border-top-color:#000000;
+              border-bottom-width:0.5pt;
+              border-bottom-style:solid;
+              border-bottom-color:#000000;
+              border-left-width:0.5pt;
+              border-left-style:solid;
+              border-left-color:#000000;
+              border-right-width:0.5pt;
+              border-right-style:solid;
+              border-right-color:#000000;
+}
+table.Note_1 td , table.Note_1 th {
+                                   padding-top:5.50pt;
+                                   padding-right:6.00pt;
+                                   padding-left:6.00pt;
+                                   padding-bottom:3.50pt;
+                                   border-right-width:0.5pt;
+                                   border-right-style:solid;
+                                   border-right-color:#000000;
+}
+table.Note_1 caption {
+                      caption-side:initial;
+                      padding:6.00pt;
+}
+table.Note_1 td {
+                 vertical-align:top;
+}
+table.Note_1 thead tr {
+                       border-bottom-width:0.5pt;
+                       border-bottom-style:solid;
+                       border-bottom-color:#000000;
+                       background-color:#e5e5e5;
+}
+table.Note_1 thead tr:last-child {
+                                  border-bottom-width:0.5pt;
+                                  border-bottom-style:solid;
+                                  border-bottom-color:#000000;
+}
+table.Note_1 tr td:nth-child(1) , table.Note_1 th:nth-child(1) {
+                                                                border-right-width:0.5pt;
+                                                                border-right-style:solid;
+                                                                border-right-color:#000000;
+}
+table.Note_1 tr td:last-child , table.Note_1 tr th:last-child {
+                                                               border-right-width:0;
+                                                               border-right-style:none;
+                                                               border-right-color:0;
+}
+table.Note_1 tbody tr:nth-child(4n) {
+                                     border-bottom-width:0.5pt;
+                                     border-bottom-style:solid;
+                                     border-bottom-color:#000000;
+}
+table.Note_1 tbody tr {
+                       border-bottom-width:0.5pt;
+                       border-bottom-style:solid;
+                       border-bottom-color:#000000;
+}
+table.Note_1 tbody tr:last-child {
+                                  border-bottom-width:0;
+                                  border-bottom-style:none;
+                                  border-bottom-color:0;
+}
+table.Note_1 tfoot tr {
+                       border-top-width:0.5pt;
+                       border-top-style:solid;
+                       border-top-color:#000000;
+                       background-color:#e5e5e5;
+}
+table.Note_1 tfoot tr:first-child {
+                                   border-top-width:0.5pt;
+                                   border-top-style:solid;
+                                   border-top-color:#000000;
+}
+table.Note_1 tfoot tr:last-child {
+                                  border-bottom-width:0;
+                                  border-bottom-style:none;
+                                  border-bottom-color:0;
+}
+table.Note_1 tbody tr:nth-child(2n+1) {
+                                       background-color:#ffffff;
+}
+table.Note_1 tbody tr:nth-child(2n-0) {
+                                       background-color:#e5e5e5;
+}
+table.table {
+             margin-top:10.00pt;
+             margin-left:0.00pt;
+             margin-bottom:12.00pt;
+             margin-right:0.00pt;
+             border-collapse:collapse;
+             direction:inherit;
+             border-top-width:0.5pt;
+             border-top-style:solid;
+             border-top-color:#000000;
+             border-bottom-width:0.5pt;
+             border-bottom-style:solid;
+             border-bottom-color:#000000;
+             border-left-width:0.5pt;
+             border-left-style:solid;
+             border-left-color:#000000;
+             border-right-width:0.5pt;
+             border-right-style:solid;
+             border-right-color:#000000;
+}
+table.table td , table.table th {
+                                 padding-top:5.50pt;
+                                 padding-right:6.00pt;
+                                 padding-left:6.00pt;
+                                 padding-bottom:3.50pt;
+                                 border-right-width:0.5pt;
+                                 border-right-style:solid;
+                                 border-right-color:#000000;
+}
+table.table caption {
+                     caption-side:initial;
+                     padding:6.00pt;
+}
+table.table td {
+                vertical-align:top;
+}
+table.table thead tr {
+                      border-bottom-width:0.5pt;
+                      border-bottom-style:solid;
+                      border-bottom-color:#000000;
+                      background-color:#e5e5e5;
+}
+table.table thead tr:last-child {
+                                 border-bottom-width:2.5pt;
+                                 border-bottom-style:double;
+                                 border-bottom-color:#0000ff;
+}
+table.table tr td:nth-child(1) , table.table th:nth-child(1) {
+                                                              border-right-width:0.5pt;
+                                                              border-right-style:solid;
+                                                              border-right-color:#000000;
+}
+table.table tr td:last-child , table.table tr th:last-child {
+                                                             border-right-width:0;
+                                                             border-right-style:none;
+                                                             border-right-color:0;
+}
+table.table tbody tr:nth-child(4n) {
+                                    border-bottom-width:0.5pt;
+                                    border-bottom-style:solid;
+                                    border-bottom-color:#000000;
+}
+table.table tbody tr {
+                      border-bottom-width:0.5pt;
+                      border-bottom-style:solid;
+                      border-bottom-color:#000000;
+}
+table.table tbody tr:last-child {
+                                 border-bottom-width:0;
+                                 border-bottom-style:none;
+                                 border-bottom-color:0;
+}
+table.table tfoot tr {
+                      border-top-width:0.5pt;
+                      border-top-style:solid;
+                      border-top-color:#000000;
+                      background-color:#e5e5e5;
+}
+table.table tfoot tr:first-child {
+                                  border-top-width:2.5pt;
+                                  border-top-style:double;
+                                  border-top-color:#0000ff;
+}
+table.table tfoot tr:last-child {
+                                 border-bottom-width:0;
+                                 border-bottom-style:none;
+                                 border-bottom-color:0;
+}
+table.table tbody tr:nth-child(2n+1) {
+                                      background-color:#ffffff;
+}
+table.table tbody tr:nth-child(2n-0) {
+                                      background-color:#e5e5e5;
+}
+body {
+      counter-reset:global_1 global_2 F_1 H_1 H_2 M_1 N_1;
+}

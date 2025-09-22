@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"UTF-8\"?><cki><ck fm=\"P200C-85\" to=\"P200C-85\" num=\"1\"/></cki>";

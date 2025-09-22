@@ -1,0 +1,1261 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?Fm Condition InformationOnly Blue STRIKETHROUGH show AsIs?>
+<?Fm BoolCondExpr "Comment"OR"InformationOnly" State 0?>
+<Chapter ManualType="21" InfoType="Descriptive" Aggregate="43"
+    AggregateType="ET140S9" Language="EN" Version="1.0"
+    Date="20-08-2025"><Sect1><Title>Transmission</Title>
+<Subtitle>Transmission_ET140s9</Subtitle>
+<Model>Pro 6031T, Pro 6037H, Pro 6042H, Pro 6048H, Pro 6048 T, Pro
+6046TT, Pro 6049TT, Pro 6054TT, Pro 6055TT, Pro 6028T, Pro 6042HT,
+Pro 6035TM, Pro 8028XC, Pro 8028XM, Pro 8035XM, Pro 8055TT</Model>
+<Sect2 InfoType="Specification"><Title>Specifications</Title>
+<Sect3><Title>Specifications (AMT)</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Description</TCell><TCell>Specification</TCell></TRow></THead>
+<TBody><TRow><TCell>Gear Shift Unit</TCell><TCell></TCell></TRow><TRow>
+<TCell>Degree of movement</TCell><TCell>Up shift - 12° ± 2°, Down
+shift - 12° ± 2°</TCell></TRow><TRow><TCell>Thermal range of application</TCell>
+<TCell>30°C to +75° C</TCell></TRow><TRow><TCell>Heat resistance</TCell>
+<TCell>30°C to +90° C</TCell></TRow><TRow><TCell>X-Y Actuator</TCell>
+<TCell></TCell></TRow><TRow><TCell>Working pressure/Medium</TCell>
+<TCell>6.5 bar – 8.5 bar (max. 8.5 bar)/ Compressed air</TCell></TRow>
+<TRow><TCell>Overpressure inside gear box</TCell><TCell>0.1 bar
+(max.)</TCell></TRow><TRow><TCell>Voltage</TCell><TCell>24 V</TCell></TRow>
+<TRow><TCell>Thermal range of application</TCell><TCell>-30°C to
++120°C (-22°F to +248°F)</TCell></TRow><TRow><TCell>Pneumatic Clutch
+Actuator (PCA)</TCell><TCell></TCell></TRow><TRow><TCell>Working
+pressure</TCell><TCell>6.5 bar – 8.5 bar (max. 8.5 bar)</TCell></TRow>
+<TRow><TCell>Voltage</TCell><TCell>24 V</TCell></TRow><TRow><TCell>Solenoid
+valve</TCell><TCell>Directional control, close without current</TCell></TRow>
+<TRow><TCell>Thermal range of application</TCell><TCell>-30°C to
++90°C (-22°F to +194°F)</TCell></TRow><TRow><TCell>Permissible misalignment
+of push rod in all direction</TCell><TCell>5° max.</TCell></TRow><TRow>
+<TCell>Pneumatic diameter</TCell><TCell>76.2 mm</TCell></TRow><TRow>
+<TCell>Pneumatic connections</TCell><TCell>Push fit</TCell></TRow>
+<TRow><TCell>PCA sensors</TCell><TCell></TCell></TRow><TRow><TCell>Measuring
+principle</TCell><TCell>Inductive</TCell></TRow><TRow><TCell>Precision
+after calibration</TCell><TCell>+ 5% full scale</TCell></TRow><TRow>
+<TCell>Ohmic resistance</TCell><TCell>72 Ω + 5%</TCell></TRow><TRow>
+<TCell>Current consumption</TCell><TCell>90 mA (Max.)</TCell></TRow>
+<TRow><TCell>Air Filter Regulator</TCell><TCell></TCell></TRow><TRow>
+<TCell>Inlet/Outlet pressure</TCell><TCell>6.0 bar – 10.5 bar/ 2.5±
+0.5 bar</TCell></TRow><TRow><TCell>Filter rate</TCell><TCell>40
+micron</TCell></TRow><TRow><TCell>Active Speed Sensor</TCell><TCell></TCell></TRow>
+<TRow><TCell>Air gap</TCell><TCell>0.2 to 1.88 mm</TCell></TRow><TRow>
+<TCell>Passive Speed Sensor</TCell><TCell></TCell></TRow><TRow><TCell>Air
+gap</TCell><TCell>0.2 to 0.7 mm</TCell></TRow></TBody></TGroup></InformalTable></Sect3>
+<Sect3><Title>Service Specifications</Title>
+<Table><TGroup><TBody><TRow><TCell>Transmission Type</TCell><TCell>ET140S9</TCell></TRow>
+<TRow><TCell>Gear ratio</TCell><TCell>Specifications</TCell></TRow>
+<TRow><TCell>1st</TCell><TCell>9.52/
+7.05</TCell></TRow><TRow><TCell>2nd</TCell><TCell>6.75/5.00</TCell></TRow>
+<TRow><TCell>3rd</TCell><TCell>4.95/3.67</TCell></TRow><TRow><TCell>4th</TCell>
+<TCell>3.67/2.72</TCell></TRow><TRow><TCell>5th</TCell><TCell>2.60/1.92</TCell></TRow>
+<TRow><TCell>6th</TCell><TCell>1.84/1.36</TCell></TRow><TRow><TCell>7th</TCell>
+<TCell>1.35/’1.00</TCell></TRow><TRow><TCell>8th</TCell><TCell>1.00/0.74</TCell></TRow>
+<TRow><TCell>Reverse</TCell><TCell>13.41/9.94</TCell></TRow><TRow>
+<TCell>Crawler</TCell><TCell>14.68</TCell></TRow><TRow><TCell>Main
+Shaft</TCell><TCell></TCell></TRow><TRow><TCell>1st</TCell><TCell>41</TCell></TRow>
+<TRow><TCell>2nd</TCell><TCell>37</TCell></TRow><TRow><TCell>3rd</TCell>
+<TCell>31/28</TCell></TRow><TRow><TCell>4th</TCell><TCell>28/31</TCell></TRow>
+<TRow><TCell>5th</TCell><TCell>41</TCell></TRow><TRow><TCell>6th</TCell>
+<TCell>37</TCell></TRow><TRow><TCell>7th</TCell><TCell>31/28</TCell></TRow>
+<TRow><TCell>8th</TCell><TCell>28/31</TCell></TRow><TRow><TCell>Crawler</TCell>
+<TCell>46</TCell></TRow><TRow><TCell>Reverse</TCell><TCell>42</TCell></TRow>
+<TRow><TCell>Counter Shaft</TCell><TCell></TCell></TRow><TRow><TCell>1st</TCell>
+<TCell>22</TCell></TRow><TRow><TCell>2nd</TCell><TCell>28</TCell></TRow>
+<TRow><TCell>3rd</TCell><TCell>32/39</TCell></TRow><TRow><TCell>4th</TCell>
+<TCell>39/32</TCell></TRow><TRow><TCell>5th</TCell><TCell>22</TCell></TRow>
+<TRow><TCell>6th</TCell><TCell>28</TCell></TRow><TRow><TCell>7th</TCell>
+<TCell>32/39</TCell></TRow><TRow><TCell>8th</TCell><TCell>39/32</TCell></TRow>
+<TRow><TCell>Crawler</TCell><TCell>16</TCell></TRow><TRow><TCell>Reverse</TCell>
+<TCell>42</TCell></TRow><TRow><TCell>Transmission Type</TCell><TCell>ET140S9</TCell></TRow>
+<TRow><TCell>Reverse Idler Gear</TCell><TCell>26/26</TCell></TRow>
+<TRow><TCell>Oil Quantity in litres SAE 80W9</TCell><TCell></TCell></TRow>
+<TRow><TCell>With PTO</TCell><TCell>13.5</TCell></TRow><TRow><TCell>Without
+PTO</TCell><TCell>13</TCell></TRow></TBody></TGroup></Table></Sect3></Sect2>
+<Sect2 InfoType="Standards"><Title>Service Standards</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Transmission Type</TCell>
+<TCell>ET140S9</TCell><TCell>ET140S9</TCell></TRow><TRow><TCell>TIGHTENING
+TORQUE TABLE</TCell><TCell>Thread size dia
+x pitch (mm)</TCell><TCell>Tightening torque
+Nm and (kgf m)</TCell></TRow></THead><TBody><TRow><TCell>Transmission
+(Clutch housing) &amp; Engine (flywheel housing mounting bolt)</TCell>
+<TCell>M10 X 1.5</TCell><TCell>65 to 75 (6.5 to 7.5)</TCell></TRow>
+<TRow><TCell>Backup Lamp switch installation</TCell><TCell>-</TCell>
+<TCell>20 to 23 (2.0 to 2.3)</TCell></TRow><TRow><TCell>Drain plug
+and inspection plug</TCell><TCell>M 20 X 1.5</TCell><TCell>55 to
+85 (5.5 to 8.5)</TCell></TRow><TRow><TCell>Rear cover mounting bolt</TCell>
+<TCell>M6x1</TCell><TCell>20 to 30 (2 to 3)</TCell></TRow><TRow><TCell>Main
+shaft rear lock nut</TCell><TCell>M55x1.5</TCell><TCell>400 to 500
+(40 to 50)</TCell></TRow><TRow><TCell>Clutch housing and transmission
+case
+mounting bolt</TCell><TCell>M45x1.5</TCell><TCell>300 to 400 (30
+to 40)</TCell></TRow><TRow><TCell>Release arm mounting bolt</TCell>
+<TCell>M10x1.5</TCell><TCell>30 to 50 (3 to 5)</TCell></TRow><TRow>
+<TCell>Rev. Gear cover</TCell><TCell>M10x1.5</TCell><TCell>35 to
+50 (3.5 to 5.0)</TCell></TRow><TRow><TCell>Idler shaft lock plate</TCell>
+<TCell>M10x1.5</TCell><TCell>35 to 50 (3.5 to 5.0)</TCell></TRow><TRow>
+<TCell>Bolt case upper</TCell><TCell>M10x1.5</TCell><TCell>70 to
+90 (7 to 9)</TCell></TRow><TRow><TCell>Detent bolt mounting on rear
+hsg. In horizontal position</TCell><TCell>M34x2</TCell><TCell>55
+to 85 (5.5 to 8.5)</TCell></TRow><TRow><TCell>Companion flange lock
+plate 
+mounting bolt</TCell><TCell>M12x1.25</TCell><TCell>130 to 150 (13
+to 15)</TCell></TRow><TRow><TCell>Interlock pin bolt</TCell><TCell>M12X1.5</TCell>
+<TCell>173 to 259 (17.3 to 25.9)</TCell></TRow><TRow><TCell>Plug
+screw</TCell><TCell>M20X1.5</TCell><TCell>190 to 260 (19 to 26)</TCell></TRow>
+<TRow><TCell>Detent select bolt</TCell><TCell>M34x2</TCell><TCell>200
+to 300 (20 to 30)</TCell></TRow><TRow><TCell>Mounting bolt rear
+housing to 
+middle housing</TCell><TCell>M10x1.5</TCell><TCell>40 to 50 (4 to
+5)</TCell></TRow><TRow><TCell>Mounting bolt middle housing to front
+housing</TCell><TCell>M10x1.5</TCell><TCell>40 to 50 (4 to 5)</TCell></TRow>
+<TRow><TCell>Clutch quill mounting bolt</TCell><TCell>M10x1.25</TCell>
+<TCell>40 to 50 (4 to 5)</TCell></TRow><TRow><TCell>PTO cover and
+tighten mounting bolts torque</TCell><TCell>M12x1.25</TCell><TCell>40
+to 50 (4 to 5)</TCell></TRow><TRow><TCell>Pneumatic assembly - piston
+ring, O ring, cover with mounting bolts</TCell><TCell>M10x1.25</TCell>
+<TCell>35 to 55 (3.5 to 5.5)</TCell></TRow><TRow><TCell>Clutch release
+shaft by bolt</TCell><TCell>M10x1.25</TCell><TCell>45 to 60 (4.5
+to 6.0)</TCell></TRow><TRow><TCell>Upper case assy with locating
+by dowel pins</TCell><TCell>M10x1.5</TCell><TCell>76 to 114 (7.6
+to 11.4)</TCell></TRow><TRow><TCell>Interlock cover mounting bolts</TCell>
+<TCell>M6x1</TCell><TCell>45 to 60 (4.5 to 6.0)</TCell></TRow><TRow>
+<TCell>Rear sub assembly lock plate 
+mounting bolts</TCell><TCell>M12x1.25</TCell><TCell>130 to 150 (13
+to 15)</TCell></TRow><TRow><TCell>Upper case plug screw cross over bolt</TCell>
+<TCell>M20X1.5</TCell><TCell>40 to 60 (4.0 to 6.0)</TCell></TRow><TRow>
+<TCell>Upper case interlock pin bolt</TCell><TCell>M12X1.5</TCell>
+<TCell>30 to 50 (3.0 to 5.0)</TCell></TRow><TRow><TCell>Shift lever
+bolt</TCell><TCell>M10X1.25</TCell><TCell>19 to 28 (1.9 to 2.8)</TCell></TRow>
+<TRow><TCell>DHV mounting bolt</TCell><TCell>M6X1</TCell><TCell>4
+to 6 (0.4 to 0.6)</TCell></TRow><TRow><TCell>Filter regulator bolt</TCell>
+<TCell>M6X1</TCell><TCell>4 to 6 (0.4 to 0.6)</TCell></TRow><TRow>
+<TCell>PTO Housing Stud</TCell><TCell>M12x1.75</TCell><TCell>30
+to 40 (3 to 4)</TCell></TRow><TRow><TCell>PTO Rear plate nut</TCell>
+<TCell>-</TCell><TCell>40 to 50 (4 to 5)</TCell></TRow><TRow><TCell>PTO
+drain plug</TCell><TCell>M12x1.5</TCell><TCell>20 to 40 (2 to 4)</TCell></TRow>
+<TRow><TCell>PTO level plug</TCell><TCell>M20x1.5</TCell><TCell>40
+to 80 (4 to 8)</TCell></TRow><TRow><TCell>PTO back lamp switch</TCell>
+<TCell>-</TCell><TCell>20 to 30 (2 to 3)</TCell></TRow><TRow><TCell>Plug
+level</TCell><TCell>-</TCell><TCell>-</TCell></TRow><TRow><TCell>Jaw
+Lock Bolt</TCell><TCell>-</TCell><TCell>-</TCell></TRow><TRow><TCell>Rail
+Locking Bolt</TCell><TCell>-</TCell><TCell>-</TCell></TRow><TRow>
+<TCell>Hub Lock nut</TCell><TCell>-</TCell><TCell>-</TCell></TRow>
+<TRow><TCell>Sensor Cover</TCell><TCell>-</TCell><TCell>-</TCell></TRow>
+<TRow><TCell>Rev. Switch sensor</TCell><TCell>-</TCell><TCell>-</TCell></TRow>
+<TRow><TCell>OP Pin for OD Fork</TCell><TCell>-</TCell><TCell>-</TCell></TRow>
+<TRow><TCell>GSU mounting bolt</TCell><TCell>M8x1.25</TCell><TCell>17
+to 26 (1.7 to 2.6)</TCell></TRow><TRow><TCell>X-Y Actuator mounting
+bolt</TCell><TCell>M8x1.25</TCell><TCell>5 to 7 (0.5 to 0.7)</TCell></TRow>
+<TRow><TCell>X-Y Actuator adapter plate socket head bolt</TCell><TCell>M10X1.5</TCell>
+<TCell>35 to 45 (3.5 to 4.5)</TCell></TRow><TRow><TCell>Pneumatic
+clutch actuator cover bolt</TCell><TCell>M6X1</TCell><TCell>8 to
+12 (0.8 to 1.2)</TCell></TRow><TRow><TCell>Pneumatic Clutch Actuator
+mounting bolt</TCell><TCell>M8X1.25</TCell><TCell>17 to 26 (1.7
+to 2.6)</TCell></TRow><TRow><TCell>CSB - Solenoid valve &amp; T/M
+housing top inspection cover mounting bolt</TCell><TCell>M8X1.25</TCell>
+<TCell>15 to 20 (1.5 to 2)</TCell></TRow><TRow><TCell>CSB - Solenoid
+valve &amp; T/M housing top inspection cover connecting adaptor</TCell>
+<TCell>M16</TCell><TCell>40 to 50 (4 to 5)</TCell></TRow><TRow><TCell>Clutch
+Quill mounting bolt</TCell><TCell>M10X1.25</TCell><TCell>40 to 40
+(4 to 5)</TCell></TRow><TRow><TCell>Counter Shaft Brake (CSB) mounting bolt</TCell>
+<TCell>M10X1.25</TCell><TCell>40 to 40 (4 to 5)</TCell></TRow><TRow>
+<TCell>Interlock cover mounting bolt</TCell><TCell>M6X1.0</TCell>
+<TCell>5 to 7 (0.5 to 0.7)</TCell></TRow><TRow><TCell>Shift dent
+mounting bolt &amp; backup lamp switch</TCell><TCell>M12X1.5</TCell>
+<TCell>20 to 30 (2 to 3)</TCell></TRow><TRow><TCell>Idler shaft
+cover mounting bolt</TCell><TCell>M10X1.5</TCell><TCell>40 to 40
+(4 to 5)</TCell></TRow><TRow><TCell>Range cylinder cover mounting
+bolt</TCell><TCell>M10X1.5</TCell><TCell>40 to 40 (4 to 5)</TCell></TRow>
+<TRow><TCell>Flange nut pneumatic piston</TCell><TCell>M16X1.5</TCell>
+<TCell>30 to 50 (3 to 5)</TCell></TRow><TRow><TCell>Inductive and
+active speed sensor mounting bolt</TCell><TCell>M6X1</TCell><TCell>5
+to 6 (0.5 to 0.6)</TCell></TRow><TRow><TCell>Reverse gear cover
+mounting bolt</TCell><TCell>M10X1.5</TCell><TCell>40 to 40 (4 to
+5)</TCell></TRow><TRow><TCell>PRV filter regulator mounting bolt</TCell>
+<TCell>M6X1</TCell><TCell>-</TCell></TRow><TRow><TCell>TM housing
+top inspection cover mounting bolt</TCell><TCell>M8X1.25</TCell><TCell>-</TCell></TRow>
+<TRow><TCell>Middle housing, Rear housing &amp; Clutch control unit
+housing
+mounting bolt</TCell><TCell>M10X1.5</TCell><TCell>-</TCell></TRow>
+<TRow><TCell>Clutch release fork assy. mounting bolt</TCell><TCell>M10X30</TCell>
+<TCell>-</TCell></TRow><TRow><TCell>Drain plug &amp; Level plug</TCell>
+<TCell>M20 X 1.5</TCell><TCell>-</TCell></TRow><TRow><TCell>Strainer
+plug</TCell><TCell>-</TCell><TCell>-</TCell></TRow><TRow><TCell>Swivel
+connector or elbow adaptor</TCell><TCell>-</TCell><TCell>-</TCell></TRow>
+<TRow><TCell>Main shaft rear lock nut</TCell><TCell>M55x1.5</TCell>
+<TCell>-</TCell></TRow></TBody></TGroup></InformalTable></Sect2>
+<Sect2 InfoType="Tools &#x0026; Equipment"><Title>Service tools</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Tool Description</TCell>
+<TCell>Current Tool 
+Number</TCell><TCell>Shape</TCell><TCell>Purpose</TCell></TRow></THead>
+<TBody><TRow><TCell>Universal 
+Transmission Stand</TCell><TCell>ST000211M</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430008.jpg"
+    entity="Graphic1" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>To mount
+the  transmission while 
+dismantling</TCell></TRow><TRow><TCell>Gear sleeve installer</TCell>
+<TCell>452202</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430009.jpg"
+    entity="Graphic2" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>To install
+2nd Gear sleeve</TCell></TRow><TRow><TCell>Rear Housing ball bearing
+remover</TCell><TCell>ST000217M</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430010.jpg"
+    entity="Graphic3" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>To remove
+rear housing
+ball bearing</TCell></TRow><TRow><TCell>Rear Oil seal installer</TCell>
+<TCell>ST000218M</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430011.jpg"
+    entity="Graphic4" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>To install
+rear oil seal for 100mm Dia.</TCell></TRow><TRow><TCell>Rear Oil
+seal installer</TCell><TCell>ST000136</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430012.jpg"
+    entity="Graphic19" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>To install
+rear oil seal for 95mm Dia.</TCell></TRow><TRow><TCell>Bearing Sleeve
+Main Shaft Installer</TCell><TCell>ST000215M</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430013.jpg"
+    entity="Graphic21" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>To install
+main shaft bearing sleeve</TCell></TRow><TRow><TCell>Main shaft
+Pilot 
+bearing puller</TCell><TCell>003 27 01 /
+ST127118</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430014.jpg"
+    entity="Graphic31" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>To remove
+main shaft pilot 
+bearing</TCell></TRow><TRow><TCell>Upper Case Bush Remover
+&amp; installer</TCell><TCell>ST000219M</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430015.jpg"
+    entity="Graphic36" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>To install
+and removal of upper case</TCell></TRow><TRow><TCell>Outer cage
+pilot 
+bearing
+remover</TCell><TCell>ST000216M</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430016.jpg"
+    entity="Graphic37" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>To remove
+outer cage pilot 
+bearing</TCell></TRow><TRow><TCell>Companion Flange Remover</TCell>
+<TCell>ST000209M</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430017.jpg"
+    entity="Graphic39" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>To remove
+companion flange</TCell></TRow><TRow><TCell>Main shaft 
+Lifting tool</TCell><TCell>ST000097</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430018.jpg"
+    entity="Graphic50" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>To remove
+main shaft</TCell></TRow><TRow><TCell>Flange locking tool</TCell>
+<TCell>ST127616</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430019.jpg"
+    entity="Graphic51" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>For locking
+main shaft flange</TCell></TRow><TRow><TCell>Transmission 
+assembly 
+overhauling stand</TCell><TCell>ST000125</TCell><TCell>
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\Illustrations\6048\21430020.jpg"
+    entity="Graphic52" impsize="1.969in 0.945in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="1.969in" height="0.945in"
+    angle="0.000" nsoffset="0.000in"/></TCell><TCell>For overhauling
+transmission</TCell></TRow></TBody></TGroup></InformalTable></Sect2>
+<Sect2 InfoType="Procedural"><Title>Service Procedure</Title>
+<Sect3><Title>Transmission Assembly Gear End Play and Backlash</Title>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430301.jpg"
+    entity="Graphic53" impsize="6.958in 4.803in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="6.958in" height="4.803in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<InformalTable Tableinfo="21430301"><TGroup><THead><TRow><TCell>Reference</TCell>
+<TCell>Description</TCell><TCell>Values</TCell><TCell>Reference</TCell>
+<TCell>Description</TCell><TCell>Values</TCell></TRow></THead><TBody>
+<TRow><TCell>A</TCell><TCell>Reverse gear backlash</TCell><TCell>NV
+0.05 to 0.25</TCell><TCell>G</TCell><TCell>2nd/6th gear end play</TCell>
+<TCell>NV 0.25 to 0.40</TCell></TRow><TRow><TCell>B</TCell><TCell>Crawler
+gear backlash</TCell><TCell>NV 0.06 to 0.26</TCell><TCell>H</TCell>
+<TCell>1st/5th gear end play</TCell><TCell>NV 0.25 to 0.40</TCell></TRow>
+<TRow><TCell>C</TCell><TCell>1st/5th gear backlash</TCell><TCell>NV
+0.05 to 0.24</TCell><TCell>I</TCell><TCell>Crawler gear end play</TCell>
+<TCell>NV 0.25 to 0.40</TCell></TRow><TRow><TCell>D</TCell><TCell>2nd/6th
+gear backlash</TCell><TCell>NV 0.05 to 0.25</TCell><TCell>J</TCell>
+<TCell>Rev. gear end play</TCell><TCell>NV 0.25 to 0.40</TCell></TRow>
+<TRow><TCell>E</TCell><TCell>3rd/7th gear backlash</TCell><TCell>NV
+0.05 to 0.24</TCell><TCell>K</TCell><TCell>Sun, Ring, Planet gear
+backlash</TCell><TCell>NV 0.14 to 0.47</TCell></TRow><TRow><TCell>F</TCell>
+<TCell>3rd/7th gear end play</TCell><TCell>NV 0.25 to 0.40</TCell>
+<TCell></TCell><TCell></TCell><TCell></TCell></TRow></TBody></TGroup></InformalTable></Sect3>
+<Sect3><Title>Idler Gear - Disassembly and Assembly</Title>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430302.jpg"
+    entity="Graphic54" impsize="6.958in 4.803in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="6.958in" height="4.803in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<InformalTable Tableinfo="21430302"><TGroup><THead><TRow><TCell>Reference</TCell>
+<TCell>Description</TCell><TCell>Reference</TCell><TCell>Description</TCell></TRow></THead>
+<TBody><TRow><TCell>1</TCell><TCell>Bolt and stud</TCell><TCell>5</TCell>
+<TCell>Lock Washer</TCell></TRow><TRow><TCell>2</TCell><TCell>Locking
+plate</TCell><TCell>6</TCell><TCell>Idler gear</TCell></TRow><TRow>
+<TCell>3</TCell><TCell>Idler shaft</TCell><TCell>7</TCell><TCell>Lock
+Washer</TCell></TRow><TRow><TCell>4</TCell><TCell>Bearings</TCell>
+<TCell>8</TCell><TCell>Sealing Cap</TCell></TRow></TBody></TGroup></InformalTable>
+<Sect4><Title>Disassembly Procedure</Title>
+<InformalTable><TGroup><THead><TRow><TCell> Warning</TCell></TRow></THead>
+<TBody><TRow><TCell><SimPara>Ensure the transmission is mounted
+securely on the overhauling stand before starting work. Insecure
+mounting can cause personal injury and component damage.</SimPara></TCell></TRow></TBody></TGroup></InformalTable>
+<OrderedList InheritNum="ignore" continuation="restarts"><ListItem>
+<Para>Remove the bolts and studs (1) securing the idler gear assembly
+(6) using the appropriate socket and ratchet.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430317.jpg"
+    entity="Graphic55" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the locking plate (2) from the housing.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430303.jpg"
+    entity="Graphic56" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the lock washer (5) on the opposite end.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430304.jpg"
+    entity="Graphic57" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the lock washer (7) on the shaft end.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430305.jpg"
+    entity="Graphic58" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the sealing cap (8) from the housing using
+a soft-faced mallet if necessary.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430306.jpg"
+    entity="Graphic63" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the idler shaft (3) from the housing.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430307.jpg"
+    entity="Graphic64" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the bearings (4) from the idler shaft (3) using
+the bearing puller.</Para>
+<Para>Remove the lock washer (5) from the shaft end.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430308.jpg"
+    entity="Graphic69" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the idler gear (6) from the housing.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430309.jpg"
+    entity="Graphic72" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem></OrderedList></Sect4>
+<Sect4><Title>Assembly Procedure</Title>
+<OrderedList InheritNum="ignore" continuation="restarts"><ListItem>
+<Para>Install the idler gear (6) into the housing.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430309.jpg"
+    entity="Graphic72" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the bearings (4) onto the idler gear (6)
+using the bearing installer.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430314.jpg"
+    entity="Graphic74" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Insert the idler shaft (3) into the housing through the
+bearings (4).</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430315.jpg"
+    entity="Graphic76" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the sealing cap (8) onto the housing.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430306.jpg"
+    entity="Graphic63" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the lock washer (7) on the shaft end.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430305.jpg"
+    entity="Graphic58" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the lock washer (5) on the opposite end.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430304.jpg"
+    entity="Graphic57" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the locking plate (2) over the bolt holes.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430316.jpg"
+    entity="Graphic80" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the bolts and studs (1) to secure the idler
+gear assembly (6) using the correct socket and ratchet.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430317.jpg"
+    entity="Graphic55" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Torque the bolts (1) between XX Nm and XX Nm using
+a torque wrench and the matching socket.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Idler Gear - R&#x0026;I\21430318.jpg"
+    entity="Graphic81" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></ListItem></OrderedList></Sect4></Sect3>
+<Sect3><Title>Counter Shaft - Disassembly and Assembly</Title>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430330.jpg"
+    entity="Graphic82" impsize="6.958in 4.803in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="6.958in" height="4.803in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<InformalTable Tableinfo="21430330"><TGroup><THead><TRow><TCell>Reference</TCell>
+<TCell>Description</TCell><TCell>Reference</TCell><TCell>Description</TCell></TRow></THead>
+<TBody><TRow><TCell>1</TCell><TCell>Hub synchro</TCell><TCell>4</TCell>
+<TCell>Shifting key spring</TCell></TRow><TRow><TCell>2</TCell><TCell>Shifting
+key</TCell><TCell>5</TCell><TCell>Synchronizer ring</TCell></TRow>
+<TRow><TCell>3</TCell><TCell>Sliding sleeve</TCell><TCell></TCell>
+<TCell></TCell></TRow></TBody></TGroup></InformalTable>
+<Sect4><Title>Disassembly Procedure</Title>
+<OrderedList InheritNum="ignore" continuation="restarts"><ListItem>
+<Para>Remove the lock ring (1) from the counter shaft (5) using
+internal cir clip pliers.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430331.jpg"
+    entity="Graphic83" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the roller bearing (2) from the counter shaft
+(5) using a hydraulic press.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430332.jpg"
+    entity="Graphic84" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Press the 5th gear (3) of the counter shaft (5)
+while maintaining a removal load between 19000 and 20000 kgfm using
+a hydraulic press.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430333.jpg"
+    entity="Graphic85" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Press the 6th gear (4) (constant mesh gear) of the counter
+shaft (5) while maintaining a removal load between 19000 and 20000
+kgfm using a hydraulic press.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430334.jpg"
+    entity="Graphic86" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the counter shaft (5) from the transmission housing
+by hand.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430335.jpg"
+    entity="Graphic87" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem></OrderedList></Sect4>
+<Sect4><Title>Assembly Procedure</Title>
+<OrderedList InheritNum="ignore" continuation="restarts"><ListItem>
+<Para>Place the counter shaft (5) in the transmission housing by
+hand, ensuring proper seating.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430335.jpg"
+    entity="Graphic87" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Press the 6th gear (4) (constant mesh gear) onto
+the counter shaft (5) while maintaining a press load between 15000
+and 20000 kgfm using a hydraulic press.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430334.jpg"
+    entity="Graphic86" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Torque tightens the retaining fastener for the 6th gear
+(4) to the specified value of 80 Nm using a torque wrench.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430336.jpg"
+    entity="Graphic88" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Press the 5th gear (3) onto the counter shaft (5) while
+maintaining a press load between 14000 and 18000 kgfm using a hydraulic
+press.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430333.jpg"
+    entity="Graphic85" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Torque tighten the retaining fastener for the 5th gear
+(3) to the specified value of 75 Nm using a torque wrench.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430337.jpg"
+    entity="Graphic89" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the roller bearing (2) on the counter shaft
+(5) until fully seated using a hydraulic press.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430332.jpg"
+    entity="Graphic84" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the lock ring (1) in the groove on the counter shaft
+(5) using internal cir clip pliers. Ensure the lock ring is fully
+seated.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\Counter Shaft - R&#x0026;I\21430331.jpg"
+    entity="Graphic83" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem></OrderedList></Sect4></Sect3>
+<Sect3><Title>Double Cone Synchronizer - Disassembly and Assembly</Title>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430319.jpg"
+    entity="Graphic90" impsize="6.958in 4.842in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="6.958in" height="4.842in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<InformalTable Tableinfo="21430319"><TGroup><THead><TRow><TCell>Reference</TCell>
+<TCell>Description</TCell><TCell>Reference</TCell><TCell>Description</TCell></TRow></THead>
+<TBody><TRow><TCell>1</TCell><TCell>Hub synchro</TCell><TCell>7</TCell>
+<TCell>Sliding sleeve</TCell></TRow><TRow><TCell>2</TCell><TCell>Block</TCell>
+<TCell>8</TCell><TCell>Inner ring</TCell></TRow><TRow><TCell>3</TCell>
+<TCell>Lower pin ball</TCell><TCell>9</TCell><TCell>Clutch Cone</TCell></TRow>
+<TRow><TCell>4</TCell><TCell>Spring</TCell><TCell>10</TCell><TCell>Ring
+synchronizer</TCell></TRow><TRow><TCell>5</TCell><TCell>Upper pin
+ball</TCell><TCell>11</TCell><TCell>Clutch body ring</TCell></TRow>
+<TRow><TCell>6</TCell><TCell>Poppet</TCell><TCell></TCell><TCell></TCell></TRow></TBody></TGroup></InformalTable>
+<InformalTable><TGroup><THead><TRow><TCell>Note</TCell></TRow></THead>
+<TBody><TRow><TCell>If a gear slip off occurs, check the synchronizer
+cone of each gear assembly and synchronizer sleeve spline and chamfered
+portions and replace defective parts.</TCell></TRow></TBody></TGroup></InformalTable>
+<Sect4><Title>Disassembly Procedure</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Caution</TCell></TRow></THead>
+<TBody><TRow><TCell>Do not use excessive force during disassembly
+to avoid damaging synchronizer components.</TCell></TRow></TBody></TGroup></InformalTable>
+<Para></Para>
+<OrderedList InheritNum="ignore" continuation="restarts"><ListItem>
+<Para>Remove the clutch body ring (11) using a ratchet and appropriate
+socket size.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430320.jpg"
+    entity="Graphic91" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the ring synchronizer (10) using a flat-head screwdriver
+as a gentle lever.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430321.jpg"
+    entity="Graphic92" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the clutch cone (9) from the hub synchro (1).</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430322.jpg"
+    entity="Graphic93" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Slide out the sliding sleeve (7) by hand while supporting
+the hub synchro (1).</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430323.jpg"
+    entity="Graphic94" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></ListItem>
+<ListItem><Para>Remove the poppet (6) using a small magnet tool
+to prevent spring loss.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430324.jpg"
+    entity="Graphic95" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the upper pin ball (5) by lifting it from
+its seat with gloved hands.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430325.jpg"
+    entity="Graphic96" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the spring (4) using long-nose pliers.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430326.jpg"
+    entity="Graphic97" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the lower pin ball (3) using the small magnet
+tool.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430327.jpg"
+    entity="Graphic98" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the block (2) and inner ring (8) by sliding them
+off the hub synchro.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430328.jpg"
+    entity="Graphic99" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the hub synchro (1) from the shaft using the
+hydraulic press and hub alignment fixture.</Para>
+<Para>Clean all removed components with the parts cleaning machine.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430329.jpg"
+    entity="Graphic100" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></ListItem></OrderedList></Sect4>
+<Sect4><Title>Assembly Procedure</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Caution</TCell></TRow></THead>
+<TBody><TRow><TCell>Install components in correct sequence to avoid damage.</TCell></TRow></TBody></TGroup></InformalTable>
+<Para></Para>
+<OrderedList InheritNum="ignore" continuation="restarts"><ListItem>
+<Para>Install the hub synchro (1) to the shaft using the hydraulic
+press and hub alignment fixture.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430329.jpg"
+    entity="Graphic100" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the block (2) and inner ring (8) by sliding
+them off the hub synchro.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430328.jpg"
+    entity="Graphic99" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the lower pin ball (3) using the small magnet tool.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430327.jpg"
+    entity="Graphic98" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the spring (4) using long-nose pliers.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430326.jpg"
+    entity="Graphic97" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the upper pin ball (5) by lifting it to
+its seat with gloved hands.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430325.jpg"
+    entity="Graphic96" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the poppet (6) using a small magnet tool
+to prevent spring loss.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430324.jpg"
+    entity="Graphic95" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Slide In the sliding sleeve (7) by hand while supporting
+the hub synchro (1).</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430323.jpg"
+    entity="Graphic94" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the clutch cone (9) from the hub synchro
+(1).</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430322.jpg"
+    entity="Graphic93" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the ring synchronizer (10) using a flat-head screwdriver
+as a gentle lever.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430321.jpg"
+    entity="Graphic92" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Install the clutch body ring (11) using a ratchet
+and appropriate socket size.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\DOUBLE CONE SYNCHRONIZER MECHANISM-R&#x0026;I\21430320.jpg"
+    entity="Graphic91" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem></OrderedList></Sect4></Sect3>
+<Sect3><Title>X-Y Actuator – Removal And Installation</Title>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430338.jpg"
+    entity="Graphic101" impsize="6.958in 4.842in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="6.958in" height="4.842in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<InformalTable Tableinfo="21430338"><TGroup><THead><TRow><TCell>Reference</TCell>
+<TCell>Description</TCell><TCell>Reference</TCell><TCell>Description</TCell></TRow></THead>
+<TBody><TRow><TCell>1</TCell><TCell>X4 actuator connector</TCell>
+<TCell>7</TCell><TCell>XY actuator</TCell></TRow><TRow><TCell>2</TCell>
+<TCell>X2 actuator connector</TCell><TCell>8</TCell><TCell>Gasket</TCell></TRow>
+<TRow><TCell>3</TCell><TCell>X1 actuator connector</TCell><TCell>9</TCell>
+<TCell>Adapter plate socket head bolt</TCell></TRow><TRow><TCell>4</TCell>
+<TCell>X3 actuator connector</TCell><TCell>10</TCell><TCell>Adapter
+plate</TCell></TRow><TRow><TCell>5</TCell><TCell>Pneumatic supply
+pipes</TCell><TCell>11</TCell><TCell>Gasket</TCell></TRow><TRow><TCell>6</TCell>
+<TCell>XY actuator bolt</TCell><TCell></TCell><TCell></TCell></TRow></TBody></TGroup></InformalTable>
+<Sect4><Title>Removal Procedure</Title>
+<OrderedList InheritNum="ignore" continuation="restarts"><ListItem>
+<Para>Disconnect all electrical connectors (1) and pneumatic hoses
+(2) from the X-Y actuator (3) by pulling the connectors and hoses
+straight out using gloved hands.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430339.jpg"
+    entity="Graphic102" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Loosen the four mounting bolts (1) securing the
+X-Y actuator (2) to the transmission housing (3) by using a 15 mm
+socket and ratchet handle.</Para>
+<Para>Remove the four mounting bolts (1) from the X-Y actuator assembly
+(2).</Para>
+<Para>Remove the X-Y actuator assembly (1) from the transmission
+housing (2) by lifting it carefully using gloved hands.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430340.jpg"
+    entity="Graphic103" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Loosen the four bolts (1) securing solenoid valve
+X1 (2) by using a 13 mm socket and ratchet handle.</Para>
+<Para>Remove the four bolts (1) from solenoid valve X1(2).</Para>
+<Para>Remove solenoid valve X1 (2) by pulling it straight out using
+gloved hands.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430341.jpg"
+    entity="Graphic111" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Loosen the four bolts (1) securing solenoid valve
+X2 (2) by using a 13 mm socket and ratchet handle.</Para>
+<Para>Remove the four bolts (1) from solenoid valve X2 (2).</Para>
+<Para>Remove solenoid valve X2 (2) by pulling it straight out using
+gloved hands.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430342.jpg"
+    entity="Graphic119" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Loosen the four bolts (1) securing solenoid valve
+X3 (2) by using a 13 mm socket and ratchet handle.</Para>
+<Para>Remove the four bolts (1) from solenoid valve X3 (2).</Para>
+<Para>Remove solenoid valve X3 (2) by pulling it straight out using
+gloved hands.</Para>
+<InformalTable><TGroup><THead><TRow><TCell> Note</TCell></TRow></THead>
+<TBody><TRow><TCell>Solenoid valve X1 has a single dot mark. Solenoid valves
+X2 and X3 have double dot marks. X2 differs in construction from
+X3. Mark each valve carefully during removal to avoid incorrect
+installation.</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430343.jpg"
+    entity="Graphic120" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Loosen bolts (1) securing two guide plates, two locking
+pieces, guiding pieces, a lever, and lock bolt with springs by using
+a 13 mm socket and ratchet handle.</Para>
+<Para>Remove bolts (1) securing the guide plates and related components.</Para>
+<Para>Remove the two guide plates (2), two locking pieces (3), guiding
+pieces (4), lever (5), and lock bolt (6) with springs (7) carefully
+using gloved hands.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430344.jpg"
+    entity="Graphic121" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Loosen bolts (1) securing two distance select sensors
+with O-rings on the rail piston assembly and gear piston assembly
+by using a 13 mm socket and ratchet handle.d hands.</Para>
+<Para>Remove bolts (1) securing the two different distance select
+sensors (2).</Para>
+<Para>Remove the two distance select sensors (2) with 
+O-rings (3) carefully using gloved hands.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430345.jpg"
+    entity="Graphic122" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Loosen the four bolts (1) securing the gear piston assembly
+(2) by using a 15 mm socket and ratchet handle.</Para>
+<Para>Remove the four bolts (1) securing the gear piston assembly
+(2).</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430346.jpg"
+    entity="Graphic123" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Remove the gear piston assembly (1) carefully using gloved
+hands.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430347.jpg"
+    entity="Graphic124" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Loosen the four bolts (1) securing the rail piston assembly
+(2) by using a 15 mm socket and ratchet handle.</Para>
+<Para>Remove the four bolts (1) securing the rail piston assembly
+(2).</Para>
+<Para>Remove the rail piston assembly (2) carefully using gloved
+hands.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430348.jpg"
+    entity="Graphic125" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></ListItem></OrderedList></Sect4>
+<Sect4><Title>Installation Procedure</Title>
+<OrderedList InheritNum="ignore" continuation="restarts"><ListItem>
+<Para>Position the rail piston assembly (3) onto the mounting surface
+of the transmission housing (2).</Para>
+<Para>Install the four mounting bolts (1) to secure the rail piston
+assembly (3) by using a 15 mm socket and ratchet handle.</Para>
+<Para>Torque tighten the four mounting bolts (1) to 35–40 Nm by
+using a torque wrench with a 15 mm socket.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430349.jpg"
+    entity="Graphic126" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Position the gear piston assembly (2) onto the mounting
+surface above the rail piston assembly.</Para>
+<Para>Install the four mounting bolts (1) to secure the gear piston
+assembly (2) by using a 15 mm socket and ratchet handle.</Para>
+<Para>Torque tightens the four mounting bolts (1) to 35–40 N·m by
+using a torque wrench with a 15 mm socket.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430350.jpg"
+    entity="Graphic127" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Position the two distance select sensors (2) with
+O-rings (3) onto the rail piston assembly (4) and gear piston assembly
+(5).</Para>
+<Para>Install the bolts (1) to secure each distance select sensor
+(2) by using a 13 mm socket and ratchet handle.</Para>
+<Para>Torque tightens the bolts (1) securing the distance select
+sensors (2) to 10–12 Nm by using a torque wrench with a 13 mm socket.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430351.jpg"
+    entity="Graphic128" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Position the two guide plates (2), two locking pieces (3),
+guiding pieces (4), lever (5), and lock bolt (7) with springs (6)
+onto their respective mounting locations.</Para>
+<Para>Install the bolts (1) to secure the guide plates (2), locking
+pieces (3), guiding pieces (4), lever (5), and lock bolt (7) by
+using a 13 mm socket and ratchet handle.</Para>
+<Para>Torque tightens the bolts (1) securing the guide plates (2)
+and related components to 15–18 Nm by using a torque wrench with
+a 13 mm socket.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430344.jpg"
+    entity="Graphic121" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Position the solenoid valve X1 (1) into its mounting port
+on the X-Y actuator.</Para>
+<Para>Install the four mounting bolts (2) to secure solenoid valve
+X1 (1) by using a 13 mm socket and ratchet handle.</Para>
+<Para>Torque tightens the mounting bolts (2) for solenoid valve
+X1 (1) to 15–18 Nm by using a torque wrench with a 13 mm socket.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430352.jpg"
+    entity="Graphic129" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Position the solenoid valve X2 (2) into its mounting port
+on the X-Y actuator.</Para>
+<Para>Install the four mounting bolts (1) to secure solenoid valve
+X2 (2) by using a 13 mm socket and ratchet handle.</Para>
+<Para>Torque tightens the mounting bolts (1) for solenoid valve
+X2 (2) to 15–18 Nm by using a torque wrench with a 13 mm socket.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430353.jpg"
+    entity="Graphic130" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Position the solenoid valve X3 (1) into its mounting port
+on the X-Y actuator.</Para>
+<Para>Install the four mounting bolts (2) to secure solenoid valve
+X3 (1) by using a 13 mm socket and ratchet handle.</Para>
+<Para>Torque tightens the mounting bolts (2) for solenoid valve
+X3 (1) to 15–18 Nm by using a torque wrench with a 13 mm socket.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430354.jpg"
+    entity="Graphic131" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Mount the X-Y actuator assembly (2) onto the transmission
+housing (3) by aligning the mounting holes</Para>
+<Para>Install the four mounting bolts (1) to secure the X-Y actuator
+assembly (2) by using a 15 mm socket and ratchet handle.</Para>
+<Para>Torque tightens the four mounting bolts (1) securing the X-Y
+actuator (2) to 40–45 N·m by using a torque wrench with a 15 mm
+socket.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430340.jpg"
+    entity="Graphic103" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<Para></Para></ListItem>
+<ListItem><Para>Connect all electrical connectors (1) and pneumatic hoses
+(2) to the X-Y actuator (3) by pushing the connectors and hoses
+firmly until fully seated using gloved hands.</Para>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\02 Shop Manual\6048\Inputs\6048_ TRansmission_Service procedure\Illustrations\XY-Actuator R&#x0026;I\21430339.jpg"
+    entity="Graphic102" impsize="3.268in 2.008in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.268in" height="2.008in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></ListItem></OrderedList></Sect4></Sect3></Sect2></Sect1></Chapter>

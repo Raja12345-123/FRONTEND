@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"utf-8\"?><cki><ck fm=\"#\" to=\"24000101\"/><ck fm=\"24000102\" to=\"b\"/><ck fm=\"balata\" to=\"disturb\"/><ck fm=\"do\" to=\"lateral\"/><ck fm=\"layout\" to=\"plac\"/><ck fm=\"placement\" to=\"the\"/><ck fm=\"them\" to=\"•\"/></cki>";

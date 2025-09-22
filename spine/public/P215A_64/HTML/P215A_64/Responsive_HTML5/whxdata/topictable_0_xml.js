@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"UTF-8\"?><ck><di ky=\"0\" rd=\"P215A-64/P215A-64.htm|P215A-64\" ct=\"    Diagnostic Manual TRANSMISSION 6000 Series_Pro 6048 P215A-64  Vehicle Speed - Signal Plausibilit ...\" bc=\"\"/></ck>";

@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"utf-8\"?><cki><ck fm=\"&amp;\" to=\"card\"/><ck fm=\"cargo\" to=\"inter\"/><ck fm=\"interval\" to=\"r\"/><ck fm=\"race\" to=\"with\"/><ck fm=\"within\" to=\"“total\"/></cki>";

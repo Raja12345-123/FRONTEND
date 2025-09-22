@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"UTF-8\"?><cki><ck fm=\"Operator Manual_New\" to=\"Operator Manual_New\" num=\"1\"/></cki>";

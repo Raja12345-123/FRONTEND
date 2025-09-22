@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"UTF-8\"?><ck><di ky=\"0\" rd=\"Operator_Manual_New/Operator_Manual_New.htm|Operator Manual_New\" ct=\"    Know Your Vehicle  3019 22.001. Technical Specifications PARAMETERS PARAMETERS Pro 3019 Pro 3019 ...\" bc=\"\"/></ck>";

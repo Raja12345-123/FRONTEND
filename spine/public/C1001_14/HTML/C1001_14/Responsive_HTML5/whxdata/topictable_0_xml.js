@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"UTF-8\"?><ck><di ky=\"0\" rd=\"C1001-14/C1001-14.htm|C1001-14\" ct=\"    Diagnostic Manual TRANSMISSION 6000 Series_Pro 6048 C1001-14 PTO Valve circuit short to ground o ...\" bc=\"\"/></ck>";

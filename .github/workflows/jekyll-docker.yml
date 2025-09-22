@@ -1,0 +1,83 @@
+name: Build frontend
+
+on:
+  workflow_dispatch:
+    inputs:
+      image_tag:
+        description: "Image version to tag and deploy (e.g. v0.001)"
+        required: true
+      branch:
+        description: "Git branch to checkout (e.g. main, dev)"
+        required: true
+        default: "main"
+
+jobs:
+  docker-build-push:
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.inputs.branch }}
+          fetch-depth: 0
+
+      - name: Authenticate Docker with GCP Artifact Registry
+        run: |
+          echo "🔐 Authenticating with Artifact Registry..."
+          gcloud auth configure-docker asia-south1-docker.pkg.dev --quiet
+
+      - name: Set environment variables
+        run: |
+          echo "IMAGE_NAME=frontend-microservice" >> $GITHUB_ENV
+          echo "IMAGE_TAG=${{ github.event.inputs.image_tag }}" >> $GITHUB_ENV
+          echo "PROJECT_ID=spine-qa" >> $GITHUB_ENV
+          echo "REGION=asia-south1" >> $GITHUB_ENV
+          echo "REPO=spine-qa-frontend" >> $GITHUB_ENV
+
+      - name: Build Docker image
+        run: |
+          echo "🔨 Building image..."
+          docker build \
+            --build-arg VITE_API_BASE_URL="${{ vars.VITE_API_BASE_URL }}" \
+            -f /home/ext_sumeet_capitalnumbers_com/action-front/_work/frontend-portal/frontend-portal/spine/Dockerfile \
+            -t $IMAGE_NAME:$IMAGE_TAG \
+            /home/ext_sumeet_capitalnumbers_com/action-front/_work/frontend-portal/frontend-portal/spine/
+
+      - name: Tag Docker image for GCP Artifact Registry
+        run: |
+          REMOTE_IMAGE="asia-south1-docker.pkg.dev/spine-qa/spine-qa-frontend/frontend-microservice:${{ github.event.inputs.image_tag }}"
+          echo "REMOTE_IMAGE=$REMOTE_IMAGE" >> $GITHUB_ENV
+          echo "🏷️ Tagging image..."
+          docker tag frontend-microservice:${{ github.event.inputs.image_tag }} $REMOTE_IMAGE
+
+      - name: Push Docker image to GCP
+        run: |
+          echo "🚀 Pushing to Artifact Registry..."
+          docker push $REMOTE_IMAGE
+          echo "✅ Image successfully pushed: $REMOTE_IMAGE"
+
+      - name: Clean up all local Docker images
+        run: |
+          echo "🧹 Cleaning up local Docker images..."
+          docker rmi -f $(docker images -q)
+
+      - name: Cleanup Docker and workspace
+        run: |
+          echo "🧹 Cleaning up Docker and workspace..."
+          docker container prune -f
+          docker image prune -af
+          docker volume prune -f
+          rm -rf "$GITHUB_WORKSPACE"/*
+
+      - name: Update image in runner-hosted deployment.yaml
+        run: |
+          DEPLOY_FILE="/home/ext_sumeet_capitalnumbers_com/deployment/frontend/deployment.yaml"
+          echo "📝 Updating image version in $DEPLOY_FILE..."
+          sed -i "s|\(image: .*/$IMAGE_NAME:\).*|\1$IMAGE_TAG|" "$DEPLOY_FILE"
+
+      - name: Deploy from runner-hosted deployment.yaml
+        run: |
+          DEPLOY_FILE="/home/ext_sumeet_capitalnumbers_com/deployment/frontend/deployment.yaml"
+          echo "🚀 Deploying to GKE from $DEPLOY_FILE..."
+          kubectl apply -f "$DEPLOY_FILE"

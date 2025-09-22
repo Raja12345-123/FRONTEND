@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"UTF-8\"?><ck><di ky=\"0\" rd=\"Technical_Training_Manual_6048/Technical_Training_Manual_6048.htm|Technical Training Manual_6048\" ct=\"    TECHNICAL TRAINING MANUAL Transmission Pro 6031T, Pro 6037H, Pro 6042H, Pro 6048H, Pro 6048 T, P ...\" bc=\"\"/></ck>";

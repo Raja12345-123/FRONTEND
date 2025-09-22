@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?Fm Condition InformationOnly Blue STRIKETHROUGH show AsIs?>
+<?Fm BoolCondExpr "Comment"OR"InformationOnly" State 0?>
+<Chapter ManualType="41" InfoType="Descriptive" Aggregate="43"
+    AggregateType="ET140 S9" Language="EN" Version="1.0"
+    Date="29-07-2025"><ChapterInfo><Title>Diagnostic Manual</Title></ChapterInfo>
+<Sect1><Title>TRANSMISSION
+
+
+</Title>
+<Model>6000 Series_Pro 6048</Model>
+<InformalTable><TGroup><TBody><TRow><TCell>C1001-12</TCell><TCell>PTO
+Valve circuit short to battery.</TCell><TCell>PTO Valve</TCell></TRow></TBody></TGroup></InformalTable>
+<Sect2 InfoType="General Information"><Title>Overview:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Error occurring 
+Condition</TCell><TCell>Effect on the  vehicle</TCell><TCell>Probable
+causes</TCell><TCell>Remedial Actions</TCell></TRow></THead><TBody>
+<TRow><TCell><ItemizedList><ListItem><Para>Error occurs if, voltage
+at pin IECU Pin PA:19 is greater than 5V</Para></ListItem></ItemizedList></TCell>
+<TCell><ItemizedList><ListItem><Para>PTO cannot be deactivated</Para></ListItem>
+<ListItem><Para>Slow and laborious engine starting</Para></ListItem>
+<ListItem><Para>Engine stall at start-up</Para></ListItem>
+<ListItem><Para>Engine drivability issues</Para></ListItem></ItemizedList></TCell>
+<TCell><ItemizedList><ListItem><Para>Faulty PTO switch.</Para></ListItem>
+<ListItem><Para>Wiring harness short to battery.</Para></ListItem>
+<ListItem><Para>VECU faulty</Para></ListItem></ItemizedList></TCell>
+<TCell><ItemizedList><ListItem><Para>Check that the connectors are properly
+connected and locked into position.</Para></ListItem>
+<ListItem><Para>Visually check that wiring harness is not damaged.</Para></ListItem>
+<ListItem><Para>Check dust and rust on pin.</Para></ListItem>
+<ListItem><Para>Connect breakout box &amp; harness as per below
+connection table.</Para></ListItem>
+<ListItem><Para>Check the continuity between sensor connector and
+VECU connector according to the given Circuit Diagram.</Para></ListItem>
+<ListItem><Para>Check the voltage between Sensor connector pins
+and vehicle ground.</Para></ListItem>
+<ListItem><Para>Change the component.</Para></ListItem>
+<ListItem><Para>if problem not solved replace VECU.</Para></ListItem></ItemizedList></TCell></TRow></TBody></TGroup></InformalTable></Sect2>
+<Sect2 InfoType="Descriptive"><Title>Component and Connectors
+Information:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Component location</TCell></TRow></THead>
+<TBody><TRow><TCell><InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430141.jpg"
+    entity="Graphic3" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="0" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell></TRow>
+<TRow><TCell>It is located on the transmission &amp; lever beside
+the driver seat.</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalTable><TGroup><THead><TRow><TCell>VECU-PA connector</TCell>
+<TCell>Sensor connector</TCell></TRow></THead><TBody><TRow><TCell>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430142.jpg"
+    entity="Graphic4" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell>
+<TCell><InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430143.jpg"
+    entity="Graphic5" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell></TRow></TBody></TGroup></InformalTable></Sect2>
+<Sect2 InfoType="Flowchart"><Title>Troubleshooting Information:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>General Check Points</TCell></TRow></THead>
+<TBody><TRow><TCell>Check the supply module connectors are properly
+connected and locked into position.</TCell></TRow><TRow><TCell>Check
+for dust and rust on supply module connector, if found clean the
+connector.</TCell></TRow><TRow><TCell>Check for all I/C are properly
+connected &amp; no wire back out.</TCell></TRow><TRow><TCell>Open
+all I/C connector &amp; check one by one for any damage, rusting
+if found clean &amp; refit the connector.</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430146.svg"
+    entity="Graphic6" impsize="7.018in 8.537in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="7.018in" height="8.537in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430147.svg"
+    entity="Graphic7" impsize="7.047in 8.740in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="7.047in" height="8.740in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></Sect2>
+<Sect2 InfoType="Fault Isolation"><Title>Circuit Information:</Title>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430144.jpg"
+    entity="Graphic8" impsize="7.023in 4.669in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="aleft" cropped="1"
+    float="0" width="7.023in" height="4.669in" angle="0.000"
+    nsoffset="0.000in"/></InformalFigure>
+<InformalTable Tableinfo="41430144"><TGroup><THead><TRow><TCell>From
+pin no</TCell><TCell>To pin no</TCell><TCell>Wiring color code</TCell>
+<TCell>Wiring function</TCell></TRow></THead><TBody><TRow><TCell>01</TCell>
+<TCell>ATO fuse</TCell><TCell>0.75P</TCell><TCell>Supply</TCell></TRow>
+<TRow><TCell>02</TCell><TCell>Cabin earth</TCell><TCell>0.5BR</TCell>
+<TCell>Ground</TCell></TRow><TRow><TCell>03</TCell><TCell>01:PTO
+sensor</TCell><TCell>0.75BR/B</TCell><TCell>Signal</TCell></TRow><TRow>
+<TCell>06</TCell><TCell>BF5</TCell><TCell>0.5W/L</TCell><TCell>Supply</TCell></TRow>
+<TRow><TCell>08</TCell><TCell>BF5</TCell><TCell>0.5W/L</TCell><TCell>Supply</TCell></TRow>
+<TRow><TCell>07</TCell><TCell>CN1:19</TCell><TCell>0.5O/Y</TCell>
+<TCell>Signal</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalTable Tableinfo="41430144"><TGroup><THead><TRow><TCell>Type
+of inspection</TCell><TCell>Pre-condition</TCell><TCell>From pin
+no.</TCell><TCell>To pin no. ACM</TCell><TCell>Expected result</TCell></TRow></THead>
+<TBody><TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell>
+<TCell>01</TCell><TCell>ATO fuse</TCell><TCell>Beep sound by multimeter</TCell></TRow>
+<TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>02</TCell>
+<TCell>Cabin earth</TCell><TCell>Beep sound by multimeter</TCell></TRow>
+<TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>03</TCell>
+<TCell>01:PTO sensor</TCell><TCell>Beep sound by multimeter</TCell></TRow>
+<TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>06</TCell>
+<TCell>BF5</TCell><TCell>Beep sound by multimeter</TCell></TRow><TRow>
+<TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>08</TCell>
+<TCell>BF5</TCell><TCell>Beep sound by multimeter</TCell></TRow><TRow>
+<TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>07</TCell>
+<TCell>CN1:19</TCell><TCell>Beep sound by multimeter</TCell></TRow>
+<TRow><TCell>Voltage</TCell><TCell>Ignition On</TCell><TCell>07</TCell>
+<TCell>Ground</TCell><TCell>0.5-4.75V</TCell></TRow><TRow><TCell>Voltage</TCell>
+<TCell>Ignition On</TCell><TCell>06</TCell><TCell>Ground</TCell><TCell>24V</TCell></TRow>
+<TRow><TCell>Voltage</TCell><TCell>Ignition On</TCell><TCell>08</TCell>
+<TCell>Ground</TCell><TCell>24V</TCell></TRow><TRow><TCell>Voltage</TCell>
+<TCell>Ignition On</TCell><TCell>03</TCell><TCell>Ground</TCell><TCell>0.2-0.5V</TCell></TRow></TBody></TGroup></InformalTable>
+<Sect3><Title>Breakout Connection:</Title>
+<InformalFigure Value="0">
+<Graphic
+    entityref="Z:\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430145.jpg"
+    entity="Graphic9" impsize="7.008in 3.606in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="7.008in" height="3.606in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></Sect3></Sect2></Sect1></Chapter>

@@ -1,0 +1,1 @@
+gXMLBuffer ="<?xml version=\"1.0\" encoding=\"utf-8\" ?><data ><item name=\"C1001-14\" url=\"C1001-14/C1001-14.htm\" /></data>";

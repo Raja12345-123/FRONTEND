@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?Fm Condition InformationOnly Blue STRIKETHROUGH show AsIs?>
+<?Fm BoolCondExpr "Comment"OR"InformationOnly" State 0?>
+<Chapter ManualType="41" InfoType="Descriptive" Aggregate="36"
+    AggregateType="MDE8" Language="EN" Version="1.0"
+    Date="28-07-2025"><ChapterInfo><Title>Diagnostic Manual</Title></ChapterInfo>
+<Sect1><Title>EATS_BSVI_ACM</Title>
+<Model>3000 Series_Pro 3019</Model>
+<InformalTable><TGroup><TBody><TRow><TCell>P05EE-F1</TCell><TCell>Urea
+Pump motor Actuation Failure </TCell><TCell>Viscous Fan</TCell></TRow></TBody></TGroup></InformalTable>
+<Sect2 InfoType="General Information"><Title>Overview:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Error occurring 
+Condition</TCell><TCell>Effect on the vehicle</TCell><TCell>Probable
+causes</TCell></TRow></THead><TBody><TRow><TCell><Para>Error occurs
+if, </Para>
+<ItemizedList><ListItem><Para>The urea  pump motor failed to actuate.</Para></ListItem></ItemizedList></TCell>
+<TCell><ItemizedList><ListItem><Para>Lamp status: MIL: ON.</Para></ListItem>
+<ListItem><Para>Reduced Engine Performance.</Para></ListItem>
+<ListItem><Para>Lower Fuel Efficiency.</Para></ListItem></ItemizedList></TCell>
+<TCell><ItemizedList><ListItem><Para>Lose connection between connector
+&amp; component.</Para></ListItem>
+<ListItem><Para>Supply module faulty.</Para></ListItem>
+<ListItem><Para>EATS Wiring Harness faulty.</Para></ListItem>
+<ListItem><Para>EMS faulty.</Para></ListItem></ItemizedList></TCell></TRow></TBody></TGroup></InformalTable></Sect2>
+<Sect2 InfoType="Descriptive"><Title>Component and Connector Information:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Component location</TCell>
+<TCell>Component view</TCell></TRow></THead><TBody><TRow><TCell>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430188.jp"
+    entity="Graphic3" impsize="3.346in 2.480in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="0" float="0" width="3.346in" height="2.480in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell>
+<TCell><InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430189.jpg"
+    entity="Graphic4" impsize="3.346in 2.480in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="0" float="0" width="3.346in" height="2.480in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell></TRow>
+<TRow><TCell>It is located on near back side of Ad blue tank.</TCell>
+<TCell>It is located on near back side of Ad blue tank.</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalTable><TGroup><THead><TRow><TCell>ECU A Connector</TCell>
+<TCell>Sensor Connector</TCell></TRow></THead><TBody><TRow><TCell>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430191.jpg"
+    entity="Graphic5" impsize="3.346in 2.480in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.346in" height="2.480in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell>
+<TCell><InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430192.jpg"
+    entity="Graphic6" impsize="3.346in 2.480in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.346in" height="2.480in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell></TRow></TBody></TGroup></InformalTable></Sect2>
+<Sect2 InfoType="Flowcharts"><Title>Troubleshooting Information:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>General Check Points</TCell></TRow></THead>
+<TBody><TRow><TCell>Check the supply module connectors are properly
+connected and locked into position.</TCell></TRow><TRow><TCell>Check
+for dust and rust on supply module connector, if found clean the
+connector.</TCell></TRow><TRow><TCell>Check for all I/C are properly
+connected &amp; no wire back out.</TCell></TRow><TRow><TCell>Open
+all I/C connector &amp; check one by one for any damage, rusting
+if found clean &amp; refit the connector.</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430190.svg"
+    entity="Graphic7" impsize="7.018in 8.815in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="aleft" cropped="1"
+    float="0" width="7.018in" height="8.815in" angle="0.000"
+    nsoffset="0.000in"/></InformalFigure></Sect2>
+<Sect2 InfoType="Fault Isolation"><Title>Circuit Information:</Title>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\3019\Illustration\41430193.jpg"
+    entity="Graphic8" impsize="7.008in 4.134in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="aleft" cropped="1"
+    float="0" width="7.008in" height="4.134in" angle="0.000"
+    nsoffset="0.000in"/></InformalFigure>
+<InformalTable Tableinfo="41430193"><TGroup><THead><TRow><TCell>Component</TCell>
+<TCell>ECU -K</TCell><TCell>Wiring color code</TCell><TCell>Wiring
+function</TCell></TRow></THead><TBody><TRow><TCell>8</TCell><TCell>K07</TCell>
+<TCell>0.75 V</TCell><TCell>Ground</TCell></TRow><TRow><TCell>9</TCell>
+<TCell>K71</TCell><TCell>0.75 LG</TCell><TCell>Supply</TCell></TRow>
+<TRow><TCell>10</TCell><TCell>K09</TCell><TCell>0.75 O</TCell><TCell>Signal</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalTable Tableinfo="41430193"><TGroup><THead><TRow><TCell>Type
+of inspection</TCell><TCell>Pre-condition</TCell><TCell>From pin
+no of 
+sensor</TCell><TCell>To pin no</TCell><TCell>Expected result</TCell></TRow></THead>
+<TBody><TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell>
+<TCell>8</TCell><TCell>K07</TCell><TCell>Beep from Multi meter</TCell></TRow>
+<TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>9</TCell>
+<TCell>K71</TCell><TCell>Beep from Multi meter</TCell></TRow><TRow>
+<TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>10</TCell>
+<TCell>K09</TCell><TCell>Beep from Multi meter</TCell></TRow><TRow>
+<TCell>Supply Voltage</TCell><TCell>Ignition On</TCell><TCell>9</TCell>
+<TCell>Ground</TCell><TCell>12V or 24V</TCell></TRow><TRow><TCell>Signal
+Voltage</TCell><TCell>Ignition On</TCell><TCell>10</TCell><TCell>Ground</TCell>
+<TCell>0.25 to 4.75V</TCell></TRow></TBody></TGroup></InformalTable></Sect2></Sect1></Chapter>

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?Fm Condition InformationOnly Blue STRIKETHROUGH show AsIs?>
+<?Fm BoolCondExpr "Comment"OR"InformationOnly" State 0?>
+<Chapter ManualType="41" InfoType="Descriptive" Aggregate="36"
+    AggregateType="MDE8" Language="EN" Version="1.0"
+    Date="28-07-2025"><ChapterInfo><Title>Diagnostic Manual</Title></ChapterInfo>
+<Sect1><Title>EATS_BSVI_ACM
+
+
+</Title>
+<Model>6000 Series_Pro 6048</Model>
+<InformalTable><TGroup><TBody><TRow><TCell>P10CE-97 </TCell><TCell>Reductant
+Return No Flow Detected-Component or System Operation Obstructed
+or Blocked. </TCell><TCell>Dosing Module / Ad-blue pump </TCell></TRow></TBody></TGroup></InformalTable>
+<Sect2 InfoType="General Information"><Title>Overview:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Error occurring 
+Condition</TCell><TCell>Effect on the vehicle</TCell><TCell>Probable
+causes</TCell><TCell>Remedial Actions</TCell></TRow></THead><TBody>
+<TRow><TCell><Para>Error occurs if, </Para>
+<ItemizedList><ListItem><Para>Ad-blue return pipe blocked or operation obstructed</Para></ListItem>
+<ListItem><Para>Urea Pressure above 1100 Kpa.</Para></ListItem></ItemizedList></TCell>
+<TCell><ItemizedList><ListItem><Para>MIL On.</Para></ListItem>
+<ListItem><Para>Improper dosing.</Para></ListItem>
+<ListItem><Para>Engine de-rates.</Para></ListItem>
+<ListItem><Para>Poor NOx conversion efficiency.</Para></ListItem></ItemizedList></TCell>
+<TCell><ItemizedList><ListItem><Para>Faulty Connector.</Para></ListItem>
+<ListItem><Para>Damage in the Wiring harness.</Para></ListItem>
+<ListItem><Para>Restricted orifice in the after treatment fuel manifold.</Para></ListItem>
+<ListItem><Para>Broken hoses and/or Connections</Para></ListItem>
+<ListItem><Para>Blocked return line (damaged or Frozen).</Para></ListItem>
+<ListItem><Para>Ad-blue pump</Para></ListItem>
+<ListItem><Para>After treatment Control Module (ACM).</Para></ListItem></ItemizedList></TCell>
+<TCell><ItemizedList><ListItem><Para>Check that the connectors are properly
+connected and locked into position.</Para></ListItem>
+<ListItem><Para>Visually check that wiring harness is not damaged.</Para></ListItem>
+<ListItem><Para>Check dust and rust on pin.</Para></ListItem>
+<ListItem><Para>Check the hoses pipes &amp; replace if required.</Para></ListItem>
+<ListItem><Para>Connect break box &amp; harness.</Para></ListItem>
+<ListItem><Para>Check the continuity between Ad Blue pump connector
+and ACM connector according to the given Circuit Diagram.</Para></ListItem>
+<ListItem><Para>Check the voltage between connector and vehicle
+ground.</Para></ListItem>
+<ListItem><Para>Change the Ad Blue Pump</Para></ListItem>
+<ListItem><Para>Connect diagnostic tool &amp; perform SCR system
+test &amp; check Urea Pressure Test.</Para></ListItem>
+<ListItem><Para>If problem not solved replace ACM.</Para></ListItem></ItemizedList></TCell></TRow></TBody></TGroup></InformalTable></Sect2>
+<Sect2 InfoType="Descriptive"><Title>Component and Connectors
+Information:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>Component location</TCell>
+<TCell>Component view</TCell></TRow></THead><TBody><TRow><TCell>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430101.jpg"
+    entity="Graphic3" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="0" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell>
+<TCell><InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430102.jpg"
+    entity="Graphic4" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="0" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell></TRow>
+<TRow><TCell>It is located above the Ad-blue tank.</TCell><TCell>It
+is located above the Ad-blue tank.</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalTable><TGroup><THead><TRow><TCell>ACM ECU Connector</TCell>
+<TCell>Component Connector</TCell></TRow></THead><TBody><TRow><TCell>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430103.jpg"
+    entity="Graphic5" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell>
+<TCell><InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430104.jpg"
+    entity="Graphic6" impsize="3.374in 2.495in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="3.374in" height="2.495in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></TCell></TRow></TBody></TGroup></InformalTable></Sect2>
+<Sect2 InfoType="Flowchart"><Title>Troubleshooting Information:</Title>
+<InformalTable><TGroup><THead><TRow><TCell>General Check Points</TCell></TRow></THead>
+<TBody><TRow><TCell>Check the supply module connectors are properly
+connected and locked into position.</TCell></TRow><TRow><TCell>Check
+for dust and rust on supply module connector, if found clean the
+connector.</TCell></TRow><TRow><TCell>Check for all I/C are properly
+connected &amp; no wire back out.</TCell></TRow><TRow><TCell>Open
+all I/C connector &amp; check one by one for any damage, rusting
+if found clean &amp; refit the connector.</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430148.svg"
+    entity="Graphic7" impsize="7.018in 6.808in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="7.018in" height="6.808in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430149.svg"
+    entity="Graphic8" impsize="7.047in 8.740in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="7.047in" height="8.740in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></Sect2>
+<Sect2 InfoType="Fault Isolation"><Title>Circuit Information:</Title>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430105.jpg"
+    entity="Graphic9" impsize="7.023in 4.669in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="aleft" cropped="1"
+    float="0" width="7.023in" height="4.669in" angle="0.000"
+    nsoffset="0.000in"/></InformalFigure>
+<InformalTable Tableinfo="41430105"><TGroup><THead><TRow><TCell>From
+component pin no.</TCell><TCell>To pin no. ACM</TCell><TCell>Wiring
+color code</TCell><TCell>Wiring function</TCell></TRow></THead><TBody>
+<TRow><TCell>2</TCell><TCell>51</TCell><TCell>0.5 R/BR</TCell><TCell>Signal</TCell></TRow>
+<TRow><TCell>3</TCell><TCell>30</TCell><TCell>0.5 BR/W</TCell><TCell>Signal</TCell></TRow>
+<TRow><TCell>4</TCell><TCell>54</TCell><TCell>0.5 B/W</TCell><TCell>Ground</TCell></TRow>
+<TRow><TCell>8</TCell><TCell>8</TCell><TCell>1.0 V</TCell><TCell>Signal</TCell></TRow>
+<TRow><TCell>9</TCell><TCell>62</TCell><TCell>1.0 LG</TCell><TCell>Supply</TCell></TRow>
+<TRow><TCell>11</TCell><TCell>62</TCell><TCell>1.0 LG</TCell><TCell>Supply</TCell></TRow>
+<TRow><TCell>10</TCell><TCell>7</TCell><TCell>0.75 O</TCell><TCell>Signal</TCell></TRow>
+<TRow><TCell>12</TCell><TCell>12</TCell><TCell>1.0 G/B</TCell><TCell>Signal</TCell></TRow></TBody></TGroup></InformalTable>
+<InformalTable Tableinfo="41430105"><TGroup><THead><TRow><TCell>Type
+of inspection</TCell><TCell>Pre-condition</TCell><TCell>From pin
+no.</TCell><TCell>To pin no. ACM</TCell><TCell>Expected result</TCell></TRow></THead>
+<TBody><TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell>
+<TCell>2</TCell><TCell>51</TCell><TCell>Beep from multimeter</TCell></TRow>
+<TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>3</TCell>
+<TCell>30</TCell><TCell>Beep from multimeter</TCell></TRow><TRow>
+<TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>4</TCell>
+<TCell>54</TCell><TCell>Beep from multimeter</TCell></TRow><TRow>
+<TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>8</TCell>
+<TCell>8</TCell><TCell>Beep from multimeter</TCell></TRow><TRow><TCell>Continuity</TCell>
+<TCell>Ignition Off</TCell><TCell>9</TCell><TCell>62</TCell><TCell>Beep
+from multimeter</TCell></TRow><TRow><TCell>Continuity</TCell><TCell>Ignition
+Off</TCell><TCell>11</TCell><TCell>62</TCell><TCell>Beep from multimeter</TCell></TRow>
+<TRow><TCell>Continuity</TCell><TCell>Ignition Off</TCell><TCell>10</TCell>
+<TCell>7</TCell><TCell>Beep from multimeter</TCell></TRow><TRow><TCell>Continuity</TCell>
+<TCell>Ignition Off</TCell><TCell>12</TCell><TCell>12</TCell><TCell>Beep
+from multimeter</TCell></TRow><TRow><TCell>Voltage</TCell><TCell>Ignition
+On</TCell><TCell>2</TCell><TCell>Vehicle ground</TCell><TCell>5V</TCell></TRow>
+<TRow><TCell>Voltage</TCell><TCell>Ignition On</TCell><TCell>3</TCell>
+<TCell>Vehicle ground</TCell><TCell>0.818V</TCell></TRow><TRow><TCell>Voltage</TCell>
+<TCell>Ignition On</TCell><TCell>4</TCell><TCell>Vehicle ground</TCell>
+<TCell>0.004V (Grnd)</TCell></TRow><TRow><TCell>Voltage</TCell><TCell>Ignition
+On</TCell><TCell>8</TCell><TCell>Vehicle ground</TCell><TCell>0.028V</TCell></TRow>
+<TRow><TCell>Voltage</TCell><TCell>Ignition On</TCell><TCell>9</TCell>
+<TCell>Vehicle ground</TCell><TCell>24.5V</TCell></TRow><TRow><TCell>Voltage</TCell>
+<TCell>Ignition On</TCell><TCell>11</TCell><TCell>Vehicle ground</TCell>
+<TCell>24.5V</TCell></TRow><TRow><TCell>Voltage</TCell><TCell>Ignition
+On</TCell><TCell>10</TCell><TCell>Vehicle ground</TCell><TCell>0.5V-8.5V</TCell></TRow>
+<TRow><TCell>Voltage</TCell><TCell>Ignition On</TCell><TCell>12</TCell>
+<TCell>Vehicle ground</TCell><TCell>0.005V</TCell></TRow></TBody></TGroup></InformalTable>
+<Sect3><Title>Breakout Connection:</Title>
+<InformalFigure Value="0">
+<Graphic
+    entityref="\172.22.1.17\TPS-Projects\VECV\SPINE\08 Pilot-work\04 Diagnostic Manual\EPS\Illustrations\41430106.jpg"
+    entity="Graphic10" impsize="7.008in 3.606in" impby="ref"
+    sideways="0" impang="0.000" xoffset="0.000in"
+    yoffset="0.000in" position="below" align="acenter"
+    cropped="1" float="0" width="7.008in" height="3.606in"
+    angle="0.000" nsoffset="0.000in"/></InformalFigure></Sect3></Sect2></Sect1></Chapter>

@@ -1,0 +1,1 @@
+gXMLBuffer="<?xml version=\"1.0\" encoding=\"UTF-8\"?><ck><di ky=\"0\" rd=\"Driver_Training_Manual-3019/Driver_Training_Manual-3019.htm|Driver Training Manual-3019\" ct=\"    Driver Training Manual EATS Pro 6031T, Pro 6037H, Pro 6042H, Pro 6048H, Pro 6048 T, Pro 6046TT,  ...\" bc=\"\"/></ck>";
